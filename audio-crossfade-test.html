@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Audio crossfade test</title>
+  <link rel="stylesheet" href="resources/tools.css">
+  <style>
+    .tool-shell {
+      max-width: 640px;
+    }
+
+    .test-intro {
+      color: var(--tool-muted);
+      margin-bottom: 24px;
+    }
+
+    .test-settings {
+      margin-bottom: 8px;
+    }
+
+    .interval-field {
+      max-width: 14rem;
+    }
+
+    .cue-option {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      margin-top: 12px;
+      cursor: pointer;
+    }
+
+    .cue-option input {
+      flex: none;
+      margin: 0;
+    }
+
+    .test-actions {
+      flex-wrap: wrap;
+    }
+
+    .test-status {
+      margin: 16px 0;
+      font-weight: 600;
+    }
+
+    .test-results {
+      margin-top: 24px;
+      border-top: 1px solid var(--tool-border);
+    }
+
+    .test-log {
+      min-height: 4rem;
+      margin: 0;
+      padding: 12px;
+      background: var(--tool-subtle);
+      font-size: 14px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+  </style>
+</head>
+<body>
+  <nav class="tool-nav" aria-label="Tools">
+    <a class="tool-brand" href="index.html">Personal tools</a>
+    <a class="tool-home" href="index.html">All tools</a>
+  </nav>
+
+  <main class="tool-shell">
+    <header>
+      <h1>Audio crossfade test</h1>
+      <p class="test-intro">
+        Check whether two generated audio loops keep switching with a two-second crossfade
+        while your iPhone is locked.
+      </p>
+    </header>
+
+    <fieldset class="test-settings">
+      <legend>Test settings</legend>
+      <div class="field-row-stacked interval-field">
+        <label for="interval">Switch interval</label>
+        <select id="interval">
+          <option value="15">15 seconds</option>
+          <option value="30">30 seconds</option>
+          <option value="60">60 seconds</option>
+        </select>
+      </div>
+      <label class="cue-option">
+        <input type="checkbox" id="cue" checked>
+        <span>Coaching cue (three tones while the music gets quieter)</span>
+      </label>
+    </fieldset>
+
+    <p>
+      Set a comfortable volume, start the test, then lock your phone for at least five minutes.
+      Listen for regular changes. After unlocking, check the log for timer delays.
+    </p>
+    <div class="field-row test-actions">
+      <button type="button" id="start" class="primary">Start test</button>
+      <button type="button" id="stop" disabled>Stop</button>
+    </div>
+    <p id="status" class="test-status" role="status">Ready</p>
+
+    <section class="test-results" aria-labelledby="log-heading">
+      <h2 id="log-heading">Timing log</h2>
+      <pre id="log" class="test-log">Test events will appear here.</pre>
+    </section>
+  </main>
+
+  <script>
+    const intervalInput = document.querySelector('#interval')
+    const cueInput = document.querySelector('#cue')
+    const startButton = document.querySelector('#start')
+    const stopButton = document.querySelector('#stop')
+    const status = document.querySelector('#status')
+    const logOutput = document.querySelector('#log')
+    const AudioContextClass = window.AudioContext || window.webkitAudioContext
+    const fadeSeconds = 2
+
+    let audioContext
+    let gains = []
+    let timer
+    let nextSwitch
+    let phase = 0
+    let period
+    let logEntries = ''
+
+    function log(message) {
+      logEntries = `${new Date().toLocaleTimeString()} ${message}\n${logEntries}`
+      logOutput.textContent = logEntries
+    }
+
+    function createLoop(context, frequency, beat) {
+      const sampleRate = context.sampleRate
+      const duration = 4
+      const buffer = context.createBuffer(1, sampleRate * duration, sampleRate)
+      const samples = buffer.getChannelData(0)
+
+      for (let i = 0; i < samples.length; i++) {
+        const time = i / sampleRate
+        const beatTime = time % beat
+        const envelope = Math.min(1, beatTime / 0.025) * Math.exp(-beatTime * 4)
+        const edge = Math.min(1, time / 0.02, (duration - time) / 0.02)
+        const angle = 2 * Math.PI * frequency * time
+        samples[i] = 0.13 * edge * envelope * (Math.sin(angle) + 0.35 * Math.sin(angle * 1.5))
+      }
+
+      return buffer
+    }
+
+    function startTrack(context, frequency, beat, volume) {
+      const track = context.createBufferSource()
+      const gain = context.createGain()
+      track.buffer = createLoop(context, frequency, beat)
+      track.loop = true
+      gain.gain.value = volume
+      track.connect(gain).connect(context.destination)
+      track.start()
+      return gain.gain
+    }
+
+    function playCue(context, time) {
+      for (let i = 0; i < 3; i++) {
+        const oscillator = context.createOscillator()
+        const gain = context.createGain()
+        const start = time + i * 0.18
+        oscillator.frequency.value = 700 + i * 150
+        oscillator.connect(gain).connect(context.destination)
+        gain.gain.setValueAtTime(0, start)
+        gain.gain.linearRampToValueAtTime(0.09, start + 0.02)
+        gain.gain.linearRampToValueAtTime(0, start + 0.13)
+        oscillator.start(start)
+        oscillator.stop(start + 0.14)
+      }
+    }
+
+    function tick() {
+      const now = performance.now()
+      if (now < nextSwitch) return
+
+      const lateness = Math.round(now - nextSwitch)
+      const time = audioContext.currentTime
+      const fadeEnd = time + fadeSeconds
+      phase = 1 - phase
+
+      gains.forEach((gain, index) => {
+        const incoming = index === phase
+        gain.cancelScheduledValues(time)
+        gain.setValueAtTime(incoming ? 0 : 1, time)
+        gain.linearRampToValueAtTime(incoming ? 1 : 0, fadeEnd)
+      })
+
+      if (cueInput.checked) {
+        const incoming = gains[phase]
+        incoming.linearRampToValueAtTime(0.2, fadeEnd + 0.2)
+        incoming.setValueAtTime(0.2, fadeEnd + 0.9)
+        incoming.linearRampToValueAtTime(1, fadeEnd + 1.3)
+        playCue(audioContext, fadeEnd + 0.2)
+      }
+
+      const track = phase ? 'RUN' : 'WALK'
+      status.textContent = track
+      log(`${track} | timer late ${lateness} ms | audio ${audioContext.state}`)
+      nextSwitch = now + period
+    }
+
+    function setRunning(running) {
+      startButton.disabled = running
+      stopButton.disabled = !running
+      intervalInput.disabled = running
+    }
+
+    async function releaseAudio() {
+      const context = audioContext
+      audioContext = undefined
+      clearInterval(timer)
+      gains = []
+      setRunning(false)
+
+      if (context && context.state !== 'closed') {
+        try {
+          await context.close()
+        } catch (error) {
+          log(`Could not close audio: ${error.message}`)
+        }
+      }
+    }
+
+    async function startTest() {
+      setRunning(true)
+      status.textContent = 'Starting audio…'
+      let context
+
+      try {
+        if (!AudioContextClass) throw new Error('Web Audio is unavailable in this browser.')
+        context = new AudioContextClass()
+        audioContext = context
+        await context.resume()
+        if (audioContext !== context) return
+
+        period = Number(intervalInput.value) * 1000
+        phase = 0
+        gains = [
+          startTrack(context, 165, 0.5, 1),
+          startTrack(context, 330, 0.25, 0)
+        ]
+        nextSwitch = performance.now() + period
+        timer = setInterval(tick, 100)
+        status.textContent = 'WALK'
+        log(`Started with a ${period / 1000}-second interval`)
+        context.addEventListener('statechange', () => log(`Audio context: ${context.state}`))
+      } catch (error) {
+        if (audioContext !== context) return
+        status.textContent = 'Could not start audio'
+        log(error.message)
+        await releaseAudio()
+      }
+    }
+
+    async function stopTest() {
+      status.textContent = 'Stopped'
+      log('Stopped')
+      await releaseAudio()
+    }
+
+    startButton.addEventListener('click', startTest)
+    stopButton.addEventListener('click', stopTest)
+    document.addEventListener('visibilitychange', () => log(`Page ${document.visibilityState}`))
+  </script>
+</body>
+</html>
