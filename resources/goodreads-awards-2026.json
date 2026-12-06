@@ -1,0 +1,4207 @@
+{
+  "source_url": "https://www.goodreads.com/choiceawards/best-books-2026",
+  "started_at": "2026-12-06T21:01:09.673398+00:00",
+  "complete": true,
+  "scope": "Nominees currently displayed on each category page",
+  "categories": [
+    {
+      "name": "Fiction",
+      "url": "https://www.goodreads.com/choiceawards/readers-favorite-fiction-books-2026",
+      "round": "",
+      "nominee_count": 20,
+      "results": [
+        {
+          "book_id": "238226942",
+          "votes": 331481,
+          "rank": 1,
+          "winner": true
+        },
+        {
+          "book_id": "242693052",
+          "votes": 126758,
+          "rank": 2,
+          "winner": false
+        },
+        {
+          "book_id": "245670591",
+          "votes": 74744,
+          "rank": 3,
+          "winner": false
+        },
+        {
+          "book_id": "249791551",
+          "votes": 68269,
+          "rank": 4,
+          "winner": false
+        },
+        {
+          "book_id": "243596291",
+          "votes": 66945,
+          "rank": 5,
+          "winner": false
+        },
+        {
+          "book_id": "247546631",
+          "votes": 63751,
+          "rank": 6,
+          "winner": false
+        },
+        {
+          "book_id": "242977911",
+          "votes": 46591,
+          "rank": 7,
+          "winner": false
+        },
+        {
+          "book_id": "242975495",
+          "votes": 45435,
+          "rank": 8,
+          "winner": false
+        },
+        {
+          "book_id": "242082631",
+          "votes": 43660,
+          "rank": 9,
+          "winner": false
+        },
+        {
+          "book_id": "235260861",
+          "votes": 38578,
+          "rank": 10,
+          "winner": false
+        },
+        {
+          "book_id": "222476127",
+          "votes": 17433,
+          "rank": 11,
+          "winner": false
+        },
+        {
+          "book_id": "242252957",
+          "votes": 16758,
+          "rank": 12,
+          "winner": false
+        },
+        {
+          "book_id": "231127175",
+          "votes": 15983,
+          "rank": 13,
+          "winner": false
+        },
+        {
+          "book_id": "247311697",
+          "votes": 14752,
+          "rank": 14,
+          "winner": false
+        },
+        {
+          "book_id": "233717140",
+          "votes": 13702,
+          "rank": 15,
+          "winner": false
+        },
+        {
+          "book_id": "248116509",
+          "votes": 7987,
+          "rank": 16,
+          "winner": false
+        },
+        {
+          "book_id": "245901502",
+          "votes": 6793,
+          "rank": 17,
+          "winner": false
+        },
+        {
+          "book_id": "244969690",
+          "votes": 4197,
+          "rank": 18,
+          "winner": false
+        },
+        {
+          "book_id": "242975253",
+          "votes": 3768,
+          "rank": 19,
+          "winner": false
+        },
+        {
+          "book_id": "231387262",
+          "votes": 2821,
+          "rank": 20,
+          "winner": false
+        }
+      ]
+    },
+    {
+      "name": "Historical Fiction",
+      "url": "https://www.goodreads.com/choiceawards/readers-favorite-historical-fiction-books-2026",
+      "round": "",
+      "nominee_count": 20,
+      "results": [
+        {
+          "book_id": "228820257",
+          "votes": 289010,
+          "rank": 1,
+          "winner": true
+        },
+        {
+          "book_id": "223641004",
+          "votes": 58763,
+          "rank": 2,
+          "winner": false
+        },
+        {
+          "book_id": "231126977",
+          "votes": 53108,
+          "rank": 3,
+          "winner": false
+        },
+        {
+          "book_id": "241126800",
+          "votes": 51469,
+          "rank": 4,
+          "winner": false
+        },
+        {
+          "book_id": "241126782",
+          "votes": 45299,
+          "rank": 5,
+          "winner": false
+        },
+        {
+          "book_id": "234943561",
+          "votes": 44673,
+          "rank": 6,
+          "winner": false
+        },
+        {
+          "book_id": "232209360",
+          "votes": 39838,
+          "rank": 7,
+          "winner": false
+        },
+        {
+          "book_id": "235992421",
+          "votes": 30296,
+          "rank": 8,
+          "winner": false
+        },
+        {
+          "book_id": "245886309",
+          "votes": 27917,
+          "rank": 9,
+          "winner": false
+        },
+        {
+          "book_id": "247031766",
+          "votes": 22292,
+          "rank": 10,
+          "winner": false
+        },
+        {
+          "book_id": "251192654",
+          "votes": 9609,
+          "rank": 11,
+          "winner": false
+        },
+        {
+          "book_id": "248296726",
+          "votes": 8202,
+          "rank": 12,
+          "winner": false
+        },
+        {
+          "book_id": "246397753",
+          "votes": 7478,
+          "rank": 13,
+          "winner": false
+        },
+        {
+          "book_id": "238252741",
+          "votes": 5817,
+          "rank": 14,
+          "winner": false
+        },
+        {
+          "book_id": "242002398",
+          "votes": 5675,
+          "rank": 15,
+          "winner": false
+        },
+        {
+          "book_id": "235992776",
+          "votes": 5228,
+          "rank": 16,
+          "winner": false
+        },
+        {
+          "book_id": "240019805",
+          "votes": 4983,
+          "rank": 17,
+          "winner": false
+        },
+        {
+          "book_id": "249505926",
+          "votes": 4960,
+          "rank": 18,
+          "winner": false
+        },
+        {
+          "book_id": "244206039",
+          "votes": 4800,
+          "rank": 19,
+          "winner": false
+        },
+        {
+          "book_id": "248221505",
+          "votes": 4338,
+          "rank": 20,
+          "winner": false
+        }
+      ]
+    },
+    {
+      "name": "Mystery & Thriller",
+      "url": "https://www.goodreads.com/choiceawards/readers-favorite-mystery-thriller-books-2026",
+      "round": "",
+      "nominee_count": 20,
+      "results": [
+        {
+          "book_id": "231127044",
+          "votes": 204601,
+          "rank": 1,
+          "winner": true
+        },
+        {
+          "book_id": "231127462",
+          "votes": 105873,
+          "rank": 2,
+          "winner": false
+        },
+        {
+          "book_id": "249334199",
+          "votes": 83511,
+          "rank": 3,
+          "winner": false
+        },
+        {
+          "book_id": "238365535",
+          "votes": 76176,
+          "rank": 4,
+          "winner": false
+        },
+        {
+          "book_id": "231126887",
+          "votes": 62329,
+          "rank": 5,
+          "winner": false
+        },
+        {
+          "book_id": "243596193",
+          "votes": 46174,
+          "rank": 6,
+          "winner": false
+        },
+        {
+          "book_id": "231126811",
+          "votes": 38257,
+          "rank": 7,
+          "winner": false
+        },
+        {
+          "book_id": "228974086",
+          "votes": 36950,
+          "rank": 8,
+          "winner": false
+        },
+        {
+          "book_id": "242445212",
+          "votes": 35390,
+          "rank": 9,
+          "winner": false
+        },
+        {
+          "book_id": "249186882",
+          "votes": 33287,
+          "rank": 10,
+          "winner": false
+        },
+        {
+          "book_id": "230443142",
+          "votes": 14754,
+          "rank": 11,
+          "winner": false
+        },
+        {
+          "book_id": "239052933",
+          "votes": 14368,
+          "rank": 12,
+          "winner": false
+        },
+        {
+          "book_id": "238549268",
+          "votes": 13505,
+          "rank": 13,
+          "winner": false
+        },
+        {
+          "book_id": "240187298",
+          "votes": 13181,
+          "rank": 14,
+          "winner": false
+        },
+        {
+          "book_id": "242974649",
+          "votes": 12509,
+          "rank": 15,
+          "winner": false
+        },
+        {
+          "book_id": "236156146",
+          "votes": 8978,
+          "rank": 16,
+          "winner": false
+        },
+        {
+          "book_id": "234313865",
+          "votes": 8266,
+          "rank": 17,
+          "winner": false
+        },
+        {
+          "book_id": "248286863",
+          "votes": 7028,
+          "rank": 18,
+          "winner": false
+        },
+        {
+          "book_id": "240019836",
+          "votes": 5697,
+          "rank": 19,
+          "winner": false
+        },
+        {
+          "book_id": "240019780",
+          "votes": 4020,
+          "rank": 20,
+          "winner": false
+        }
+      ]
+    },
+    {
+      "name": "Romance",
+      "url": "https://www.goodreads.com/choiceawards/readers-favorite-romance-books-2026",
+      "round": "",
+      "nominee_count": 20,
+      "results": [
+        {
+          "book_id": "240048726",
+          "votes": 123197,
+          "rank": 1,
+          "winner": true
+        },
+        {
+          "book_id": "232794526",
+          "votes": 115176,
+          "rank": 2,
+          "winner": false
+        },
+        {
+          "book_id": "230926478",
+          "votes": 96618,
+          "rank": 3,
+          "winner": false
+        },
+        {
+          "book_id": "240687665",
+          "votes": 77950,
+          "rank": 4,
+          "winner": false
+        },
+        {
+          "book_id": "239703816",
+          "votes": 76112,
+          "rank": 5,
+          "winner": false
+        },
+        {
+          "book_id": "240382002",
+          "votes": 71166,
+          "rank": 6,
+          "winner": false
+        },
+        {
+          "book_id": "240687664",
+          "votes": 68632,
+          "rank": 7,
+          "winner": false
+        },
+        {
+          "book_id": "242765313",
+          "votes": 66004,
+          "rank": 8,
+          "winner": false
+        },
+        {
+          "book_id": "235155101",
+          "votes": 56980,
+          "rank": 9,
+          "winner": false
+        },
+        {
+          "book_id": "240270334",
+          "votes": 41071,
+          "rank": 10,
+          "winner": false
+        },
+        {
+          "book_id": "231474493",
+          "votes": 19542,
+          "rank": 11,
+          "winner": false
+        },
+        {
+          "book_id": "235672421",
+          "votes": 18080,
+          "rank": 12,
+          "winner": false
+        },
+        {
+          "book_id": "231474494",
+          "votes": 17517,
+          "rank": 13,
+          "winner": false
+        },
+        {
+          "book_id": "241344658",
+          "votes": 11667,
+          "rank": 14,
+          "winner": false
+        },
+        {
+          "book_id": "241039359",
+          "votes": 11533,
+          "rank": 15,
+          "winner": false
+        },
+        {
+          "book_id": "242977749",
+          "votes": 7825,
+          "rank": 16,
+          "winner": false
+        },
+        {
+          "book_id": "235992376",
+          "votes": 6951,
+          "rank": 17,
+          "winner": false
+        },
+        {
+          "book_id": "255726017",
+          "votes": 5650,
+          "rank": 18,
+          "winner": false
+        },
+        {
+          "book_id": "243594910",
+          "votes": 4584,
+          "rank": 19,
+          "winner": false
+        },
+        {
+          "book_id": "240027143",
+          "votes": 3018,
+          "rank": 20,
+          "winner": false
+        }
+      ]
+    },
+    {
+      "name": "Romantasy",
+      "url": "https://www.goodreads.com/choiceawards/readers-favorite-romantasy-books-2026",
+      "round": "",
+      "nominee_count": 20,
+      "results": [
+        {
+          "book_id": "252683842",
+          "votes": 181979,
+          "rank": 1,
+          "winner": true
+        },
+        {
+          "book_id": "31050358",
+          "votes": 140105,
+          "rank": 2,
+          "winner": false
+        },
+        {
+          "book_id": "241564688",
+          "votes": 82621,
+          "rank": 3,
+          "winner": false
+        },
+        {
+          "book_id": "241058997",
+          "votes": 69433,
+          "rank": 4,
+          "winner": false
+        },
+        {
+          "book_id": "247928235",
+          "votes": 52061,
+          "rank": 5,
+          "winner": false
+        },
+        {
+          "book_id": "243395030",
+          "votes": 49136,
+          "rank": 6,
+          "winner": false
+        },
+        {
+          "book_id": "222139748",
+          "votes": 46749,
+          "rank": 7,
+          "winner": false
+        },
+        {
+          "book_id": "237100539",
+          "votes": 45447,
+          "rank": 8,
+          "winner": false
+        },
+        {
+          "book_id": "216968450",
+          "votes": 36356,
+          "rank": 9,
+          "winner": false
+        },
+        {
+          "book_id": "255393202",
+          "votes": 35400,
+          "rank": 10,
+          "winner": false
+        },
+        {
+          "book_id": "255803383",
+          "votes": 14777,
+          "rank": 11,
+          "winner": false
+        },
+        {
+          "book_id": "247015352",
+          "votes": 12569,
+          "rank": 12,
+          "winner": false
+        },
+        {
+          "book_id": "225910699",
+          "votes": 9415,
+          "rank": 13,
+          "winner": false
+        },
+        {
+          "book_id": "220145036",
+          "votes": 8603,
+          "rank": 14,
+          "winner": false
+        },
+        {
+          "book_id": "233717187",
+          "votes": 8290,
+          "rank": 15,
+          "winner": false
+        },
+        {
+          "book_id": "238377617",
+          "votes": 7694,
+          "rank": 16,
+          "winner": false
+        },
+        {
+          "book_id": "234292647",
+          "votes": 7333,
+          "rank": 17,
+          "winner": false
+        },
+        {
+          "book_id": "240019929",
+          "votes": 6531,
+          "rank": 18,
+          "winner": false
+        },
+        {
+          "book_id": "242464658",
+          "votes": 3906,
+          "rank": 19,
+          "winner": false
+        },
+        {
+          "book_id": "230614708",
+          "votes": 3798,
+          "rank": 20,
+          "winner": false
+        }
+      ]
+    },
+    {
+      "name": "Fantasy",
+      "url": "https://www.goodreads.com/choiceawards/readers-favorite-fantasy-books-2026",
+      "round": "",
+      "nominee_count": 20,
+      "results": [
+        {
+          "book_id": "242380266",
+          "votes": 82691,
+          "rank": 1,
+          "winner": true
+        },
+        {
+          "book_id": "247785403",
+          "votes": 69481,
+          "rank": 2,
+          "winner": false
+        },
+        {
+          "book_id": "228143091",
+          "votes": 69415,
+          "rank": 3,
+          "winner": false
+        },
+        {
+          "book_id": "231680045",
+          "votes": 68446,
+          "rank": 4,
+          "winner": false
+        },
+        {
+          "book_id": "235289982",
+          "votes": 57785,
+          "rank": 5,
+          "winner": false
+        },
+        {
+          "book_id": "238226952",
+          "votes": 55194,
+          "rank": 6,
+          "winner": false
+        },
+        {
+          "book_id": "231680079",
+          "votes": 48208,
+          "rank": 7,
+          "winner": false
+        },
+        {
+          "book_id": "234352814",
+          "votes": 34190,
+          "rank": 8,
+          "winner": false
+        },
+        {
+          "book_id": "102615935",
+          "votes": 29369,
+          "rank": 9,
+          "winner": false
+        },
+        {
+          "book_id": "241544367",
+          "votes": 18814,
+          "rank": 10,
+          "winner": false
+        },
+        {
+          "book_id": "230337028",
+          "votes": 8889,
+          "rank": 11,
+          "winner": false
+        },
+        {
+          "book_id": "241125269",
+          "votes": 8426,
+          "rank": 12,
+          "winner": false
+        },
+        {
+          "book_id": "234943536",
+          "votes": 8123,
+          "rank": 13,
+          "winner": false
+        },
+        {
+          "book_id": "231679954",
+          "votes": 7767,
+          "rank": 14,
+          "winner": false
+        },
+        {
+          "book_id": "243315012",
+          "votes": 7665,
+          "rank": 15,
+          "winner": false
+        },
+        {
+          "book_id": "245320375",
+          "votes": 6744,
+          "rank": 16,
+          "winner": false
+        },
+        {
+          "book_id": "240019948",
+          "votes": 6105,
+          "rank": 17,
+          "winner": false
+        },
+        {
+          "book_id": "223120417",
+          "votes": 4876,
+          "rank": 18,
+          "winner": false
+        },
+        {
+          "book_id": "238767000",
+          "votes": 4651,
+          "rank": 19,
+          "winner": false
+        },
+        {
+          "book_id": "244947580",
+          "votes": 3535,
+          "rank": 20,
+          "winner": false
+        }
+      ]
+    },
+    {
+      "name": "Science Fiction",
+      "url": "https://www.goodreads.com/choiceawards/readers-favorite-science-fiction-books-2026",
+      "round": "",
+      "nominee_count": 20,
+      "results": [
+        {
+          "book_id": "243312356",
+          "votes": 141290,
+          "rank": 1,
+          "winner": true
+        },
+        {
+          "book_id": "44232064",
+          "votes": 61085,
+          "rank": 2,
+          "winner": false
+        },
+        {
+          "book_id": "231126885",
+          "votes": 59206,
+          "rank": 3,
+          "winner": false
+        },
+        {
+          "book_id": "245325201",
+          "votes": 39576,
+          "rank": 4,
+          "winner": false
+        },
+        {
+          "book_id": "240019874",
+          "votes": 31265,
+          "rank": 5,
+          "winner": false
+        },
+        {
+          "book_id": "123163998",
+          "votes": 27426,
+          "rank": 6,
+          "winner": false
+        },
+        {
+          "book_id": "245645254",
+          "votes": 26854,
+          "rank": 7,
+          "winner": false
+        },
+        {
+          "book_id": "243596143",
+          "votes": 25540,
+          "rank": 8,
+          "winner": false
+        },
+        {
+          "book_id": "240323794",
+          "votes": 25224,
+          "rank": 9,
+          "winner": false
+        },
+        {
+          "book_id": "235991934",
+          "votes": 21523,
+          "rank": 10,
+          "winner": false
+        },
+        {
+          "book_id": "245120325",
+          "votes": 9624,
+          "rank": 11,
+          "winner": false
+        },
+        {
+          "book_id": "233717212",
+          "votes": 7145,
+          "rank": 12,
+          "winner": false
+        },
+        {
+          "book_id": "246522091",
+          "votes": 6776,
+          "rank": 13,
+          "winner": false
+        },
+        {
+          "book_id": "244714079",
+          "votes": 6519,
+          "rank": 14,
+          "winner": false
+        },
+        {
+          "book_id": "247756858",
+          "votes": 5620,
+          "rank": 15,
+          "winner": false
+        },
+        {
+          "book_id": "236849296",
+          "votes": 4503,
+          "rank": 16,
+          "winner": false
+        },
+        {
+          "book_id": "239475503",
+          "votes": 4482,
+          "rank": 17,
+          "winner": false
+        },
+        {
+          "book_id": "231953328",
+          "votes": 4475,
+          "rank": 18,
+          "winner": false
+        },
+        {
+          "book_id": "244947415",
+          "votes": 4355,
+          "rank": 19,
+          "winner": false
+        },
+        {
+          "book_id": "223300089",
+          "votes": 3557,
+          "rank": 20,
+          "winner": false
+        }
+      ]
+    },
+    {
+      "name": "Horror",
+      "url": "https://www.goodreads.com/choiceawards/readers-favorite-horror-books-2026",
+      "round": "",
+      "nominee_count": 20,
+      "results": [
+        {
+          "book_id": "234746583",
+          "votes": 43929,
+          "rank": 1,
+          "winner": true
+        },
+        {
+          "book_id": "231126842",
+          "votes": 41468,
+          "rank": 2,
+          "winner": false
+        },
+        {
+          "book_id": "235993046",
+          "votes": 38311,
+          "rank": 3,
+          "winner": false
+        },
+        {
+          "book_id": "233333688",
+          "votes": 38038,
+          "rank": 4,
+          "winner": false
+        },
+        {
+          "book_id": "248899390",
+          "votes": 37921,
+          "rank": 5,
+          "winner": false
+        },
+        {
+          "book_id": "234775005",
+          "votes": 31335,
+          "rank": 6,
+          "winner": false
+        },
+        {
+          "book_id": "248670879",
+          "votes": 22110,
+          "rank": 7,
+          "winner": false
+        },
+        {
+          "book_id": "239433278",
+          "votes": 20347,
+          "rank": 8,
+          "winner": false
+        },
+        {
+          "book_id": "241125552",
+          "votes": 19873,
+          "rank": 9,
+          "winner": false
+        },
+        {
+          "book_id": "240019572",
+          "votes": 19417,
+          "rank": 10,
+          "winner": false
+        },
+        {
+          "book_id": "244967589",
+          "votes": 8082,
+          "rank": 11,
+          "winner": false
+        },
+        {
+          "book_id": "235992833",
+          "votes": 7729,
+          "rank": 12,
+          "winner": false
+        },
+        {
+          "book_id": "231681636",
+          "votes": 7657,
+          "rank": 13,
+          "winner": false
+        },
+        {
+          "book_id": "247230391",
+          "votes": 6486,
+          "rank": 14,
+          "winner": false
+        },
+        {
+          "book_id": "248337163",
+          "votes": 6415,
+          "rank": 15,
+          "winner": false
+        },
+        {
+          "book_id": "246991962",
+          "votes": 6316,
+          "rank": 16,
+          "winner": false
+        },
+        {
+          "book_id": "242811845",
+          "votes": 5475,
+          "rank": 17,
+          "winner": false
+        },
+        {
+          "book_id": "232209447",
+          "votes": 4086,
+          "rank": 18,
+          "winner": false
+        },
+        {
+          "book_id": "240019608",
+          "votes": 2997,
+          "rank": 19,
+          "winner": false
+        },
+        {
+          "book_id": "244947482",
+          "votes": 2135,
+          "rank": 20,
+          "winner": false
+        }
+      ]
+    },
+    {
+      "name": "Debut Novel",
+      "url": "https://www.goodreads.com/choiceawards/readers-favorite-debut-novel-2026",
+      "round": "",
+      "nominee_count": 20,
+      "results": [
+        {
+          "book_id": "238226942",
+          "votes": 246794,
+          "rank": 1,
+          "winner": true
+        },
+        {
+          "book_id": "240687664",
+          "votes": 76548,
+          "rank": 2,
+          "winner": false
+        },
+        {
+          "book_id": "231126887",
+          "votes": 65766,
+          "rank": 3,
+          "winner": false
+        },
+        {
+          "book_id": "231126977",
+          "votes": 57013,
+          "rank": 4,
+          "winner": false
+        },
+        {
+          "book_id": "231680079",
+          "votes": 55900,
+          "rank": 5,
+          "winner": false
+        },
+        {
+          "book_id": "242975495",
+          "votes": 38704,
+          "rank": 6,
+          "winner": false
+        },
+        {
+          "book_id": "231127175",
+          "votes": 34674,
+          "rank": 7,
+          "winner": false
+        },
+        {
+          "book_id": "232209360",
+          "votes": 34124,
+          "rank": 8,
+          "winner": false
+        },
+        {
+          "book_id": "233717140",
+          "votes": 33079,
+          "rank": 9,
+          "winner": false
+        },
+        {
+          "book_id": "235992376",
+          "votes": 23274,
+          "rank": 10,
+          "winner": false
+        },
+        {
+          "book_id": "242464658",
+          "votes": 10771,
+          "rank": 11,
+          "winner": false
+        },
+        {
+          "book_id": "234943536",
+          "votes": 9307,
+          "rank": 12,
+          "winner": false
+        },
+        {
+          "book_id": "250229793",
+          "votes": 7781,
+          "rank": 13,
+          "winner": false
+        },
+        {
+          "book_id": "245901502",
+          "votes": 5813,
+          "rank": 14,
+          "winner": false
+        },
+        {
+          "book_id": "240118875",
+          "votes": 5482,
+          "rank": 15,
+          "winner": false
+        },
+        {
+          "book_id": "244714079",
+          "votes": 4906,
+          "rank": 16,
+          "winner": false
+        },
+        {
+          "book_id": "245645254",
+          "votes": 4809,
+          "rank": 17,
+          "winner": false
+        },
+        {
+          "book_id": "242811845",
+          "votes": 4700,
+          "rank": 18,
+          "winner": false
+        },
+        {
+          "book_id": "248337499",
+          "votes": 3727,
+          "rank": 19,
+          "winner": false
+        },
+        {
+          "book_id": "217114261",
+          "votes": 3121,
+          "rank": 20,
+          "winner": false
+        }
+      ]
+    },
+    {
+      "name": "Audiobook",
+      "url": "https://www.goodreads.com/choiceawards/readers-favorite-audio-books-2026",
+      "round": "",
+      "nominee_count": 20,
+      "results": [
+        {
+          "book_id": "242245040",
+          "votes": 118604,
+          "rank": 1,
+          "winner": true
+        },
+        {
+          "book_id": "243255979",
+          "votes": 90148,
+          "rank": 2,
+          "winner": false
+        },
+        {
+          "book_id": "252122862",
+          "votes": 71815,
+          "rank": 3,
+          "winner": false
+        },
+        {
+          "book_id": "242365034",
+          "votes": 68807,
+          "rank": 4,
+          "winner": false
+        },
+        {
+          "book_id": "255767806",
+          "votes": 66152,
+          "rank": 5,
+          "winner": false
+        },
+        {
+          "book_id": "249326281",
+          "votes": 64089,
+          "rank": 6,
+          "winner": false
+        },
+        {
+          "book_id": "234755484",
+          "votes": 53498,
+          "rank": 7,
+          "winner": false
+        },
+        {
+          "book_id": "239599885",
+          "votes": 41252,
+          "rank": 8,
+          "winner": false
+        },
+        {
+          "book_id": "231987216",
+          "votes": 38093,
+          "rank": 9,
+          "winner": false
+        },
+        {
+          "book_id": "259149222",
+          "votes": 36527,
+          "rank": 10,
+          "winner": false
+        },
+        {
+          "book_id": "243404821",
+          "votes": 16372,
+          "rank": 11,
+          "winner": false
+        },
+        {
+          "book_id": "247544649",
+          "votes": 13871,
+          "rank": 12,
+          "winner": false
+        },
+        {
+          "book_id": "241698059",
+          "votes": 11857,
+          "rank": 13,
+          "winner": false
+        },
+        {
+          "book_id": "242830395",
+          "votes": 11352,
+          "rank": 14,
+          "winner": false
+        },
+        {
+          "book_id": "250533758",
+          "votes": 8739,
+          "rank": 15,
+          "winner": false
+        },
+        {
+          "book_id": "248264050",
+          "votes": 8164,
+          "rank": 16,
+          "winner": false
+        },
+        {
+          "book_id": "242673264",
+          "votes": 7662,
+          "rank": 17,
+          "winner": false
+        },
+        {
+          "book_id": "242065193",
+          "votes": 7602,
+          "rank": 18,
+          "winner": false
+        },
+        {
+          "book_id": "254020774",
+          "votes": 7154,
+          "rank": 19,
+          "winner": false
+        },
+        {
+          "book_id": "251503187",
+          "votes": 3813,
+          "rank": 20,
+          "winner": false
+        }
+      ]
+    },
+    {
+      "name": "Young Adult Fantasy & Sci-Fi",
+      "url": "https://www.goodreads.com/choiceawards/readers-favorite-ya-fantasy-and-science-fiction-books-2026",
+      "round": "",
+      "nominee_count": 20,
+      "results": [
+        {
+          "book_id": "237100512",
+          "votes": 73892,
+          "rank": 1,
+          "winner": true
+        },
+        {
+          "book_id": "246301046",
+          "votes": 50114,
+          "rank": 2,
+          "winner": false
+        },
+        {
+          "book_id": "230166043",
+          "votes": 38808,
+          "rank": 3,
+          "winner": false
+        },
+        {
+          "book_id": "247655090",
+          "votes": 34723,
+          "rank": 4,
+          "winner": false
+        },
+        {
+          "book_id": "230238455",
+          "votes": 28805,
+          "rank": 5,
+          "winner": false
+        },
+        {
+          "book_id": "234804326",
+          "votes": 20246,
+          "rank": 6,
+          "winner": false
+        },
+        {
+          "book_id": "243250179",
+          "votes": 19740,
+          "rank": 7,
+          "winner": false
+        },
+        {
+          "book_id": "220909009",
+          "votes": 19507,
+          "rank": 8,
+          "winner": false
+        },
+        {
+          "book_id": "232240252",
+          "votes": 17700,
+          "rank": 9,
+          "winner": false
+        },
+        {
+          "book_id": "238740256",
+          "votes": 17329,
+          "rank": 10,
+          "winner": false
+        },
+        {
+          "book_id": "243391644",
+          "votes": 7970,
+          "rank": 11,
+          "winner": false
+        },
+        {
+          "book_id": "249021494",
+          "votes": 7829,
+          "rank": 12,
+          "winner": false
+        },
+        {
+          "book_id": "242337623",
+          "votes": 7409,
+          "rank": 13,
+          "winner": false
+        },
+        {
+          "book_id": "242805141",
+          "votes": 6783,
+          "rank": 14,
+          "winner": false
+        },
+        {
+          "book_id": "246208722",
+          "votes": 4867,
+          "rank": 15,
+          "winner": false
+        },
+        {
+          "book_id": "241457153",
+          "votes": 4853,
+          "rank": 16,
+          "winner": false
+        },
+        {
+          "book_id": "228393488",
+          "votes": 4325,
+          "rank": 17,
+          "winner": false
+        },
+        {
+          "book_id": "245318009",
+          "votes": 3972,
+          "rank": 18,
+          "winner": false
+        },
+        {
+          "book_id": "228342375",
+          "votes": 3641,
+          "rank": 19,
+          "winner": false
+        },
+        {
+          "book_id": "243892394",
+          "votes": 3629,
+          "rank": 20,
+          "winner": false
+        }
+      ]
+    },
+    {
+      "name": "Young Adult Fiction",
+      "url": "https://www.goodreads.com/choiceawards/readers-favorite-ya-fiction-books-2026",
+      "round": "",
+      "nominee_count": 20,
+      "results": [
+        {
+          "book_id": "239320055",
+          "votes": 91631,
+          "rank": 1,
+          "winner": true
+        },
+        {
+          "book_id": "248283842",
+          "votes": 64070,
+          "rank": 2,
+          "winner": false
+        },
+        {
+          "book_id": "229070401",
+          "votes": 29394,
+          "rank": 3,
+          "winner": false
+        },
+        {
+          "book_id": "249218771",
+          "votes": 26408,
+          "rank": 4,
+          "winner": false
+        },
+        {
+          "book_id": "239399508",
+          "votes": 24566,
+          "rank": 5,
+          "winner": false
+        },
+        {
+          "book_id": "235672406",
+          "votes": 24491,
+          "rank": 6,
+          "winner": false
+        },
+        {
+          "book_id": "245646124",
+          "votes": 22553,
+          "rank": 7,
+          "winner": false
+        },
+        {
+          "book_id": "240407143",
+          "votes": 22077,
+          "rank": 8,
+          "winner": false
+        },
+        {
+          "book_id": "236226582",
+          "votes": 20586,
+          "rank": 9,
+          "winner": false
+        },
+        {
+          "book_id": "242253199",
+          "votes": 20544,
+          "rank": 10,
+          "winner": false
+        },
+        {
+          "book_id": "235991966",
+          "votes": 8914,
+          "rank": 11,
+          "winner": false
+        },
+        {
+          "book_id": "237615322",
+          "votes": 8907,
+          "rank": 12,
+          "winner": false
+        },
+        {
+          "book_id": "240246985",
+          "votes": 5162,
+          "rank": 13,
+          "winner": false
+        },
+        {
+          "book_id": "243351093",
+          "votes": 4948,
+          "rank": 14,
+          "winner": false
+        },
+        {
+          "book_id": "234002444",
+          "votes": 4568,
+          "rank": 15,
+          "winner": false
+        },
+        {
+          "book_id": "239413615",
+          "votes": 4119,
+          "rank": 16,
+          "winner": false
+        },
+        {
+          "book_id": "245977041",
+          "votes": 4104,
+          "rank": 17,
+          "winner": false
+        },
+        {
+          "book_id": "240147463",
+          "votes": 1771,
+          "rank": 18,
+          "winner": false
+        },
+        {
+          "book_id": "237615207",
+          "votes": 1718,
+          "rank": 19,
+          "winner": false
+        },
+        {
+          "book_id": "243263784",
+          "votes": 1091,
+          "rank": 20,
+          "winner": false
+        }
+      ]
+    },
+    {
+      "name": "Nonfiction",
+      "url": "https://www.goodreads.com/choiceawards/readers-favorite-nonfiction-books-2026",
+      "round": "",
+      "nominee_count": 19,
+      "results": [
+        {
+          "book_id": "238226991",
+          "votes": 58656,
+          "rank": 1,
+          "winner": true
+        },
+        {
+          "book_id": "241042853",
+          "votes": 56505,
+          "rank": 2,
+          "winner": false
+        },
+        {
+          "book_id": "235993074",
+          "votes": 56207,
+          "rank": 3,
+          "winner": false
+        },
+        {
+          "book_id": "237693284",
+          "votes": 32165,
+          "rank": 4,
+          "winner": false
+        },
+        {
+          "book_id": "239151034",
+          "votes": 21083,
+          "rank": 5,
+          "winner": false
+        },
+        {
+          "book_id": "244934769",
+          "votes": 19271,
+          "rank": 6,
+          "winner": false
+        },
+        {
+          "book_id": "247255488",
+          "votes": 16936,
+          "rank": 7,
+          "winner": false
+        },
+        {
+          "book_id": "246927894",
+          "votes": 16134,
+          "rank": 8,
+          "winner": false
+        },
+        {
+          "book_id": "243319478",
+          "votes": 14606,
+          "rank": 9,
+          "winner": false
+        },
+        {
+          "book_id": "250673180",
+          "votes": 6334,
+          "rank": 10,
+          "winner": false
+        },
+        {
+          "book_id": "245083585",
+          "votes": 6177,
+          "rank": 11,
+          "winner": false
+        },
+        {
+          "book_id": "241638260",
+          "votes": 5819,
+          "rank": 12,
+          "winner": false
+        },
+        {
+          "book_id": "244382759",
+          "votes": 4724,
+          "rank": 13,
+          "winner": false
+        },
+        {
+          "book_id": "248286094",
+          "votes": 4423,
+          "rank": 14,
+          "winner": false
+        },
+        {
+          "book_id": "214151287",
+          "votes": 4261,
+          "rank": 15,
+          "winner": false
+        },
+        {
+          "book_id": "242765263",
+          "votes": 3772,
+          "rank": 16,
+          "winner": false
+        },
+        {
+          "book_id": "246241224",
+          "votes": 3645,
+          "rank": 17,
+          "winner": false
+        },
+        {
+          "book_id": "248286566",
+          "votes": 2984,
+          "rank": 18,
+          "winner": false
+        },
+        {
+          "book_id": "241471051",
+          "votes": 2966,
+          "rank": 19,
+          "winner": false
+        }
+      ]
+    },
+    {
+      "name": "Memoir",
+      "url": "https://www.goodreads.com/choiceawards/readers-favorite-memoir-books-2026",
+      "round": "",
+      "nominee_count": 20,
+      "results": [
+        {
+          "book_id": "231108670",
+          "votes": 100457,
+          "rank": 1,
+          "winner": true
+        },
+        {
+          "book_id": "246898078",
+          "votes": 65855,
+          "rank": 2,
+          "winner": false
+        },
+        {
+          "book_id": "236066320",
+          "votes": 60272,
+          "rank": 3,
+          "winner": false
+        },
+        {
+          "book_id": "239926949",
+          "votes": 43370,
+          "rank": 4,
+          "winner": false
+        },
+        {
+          "book_id": "253864479",
+          "votes": 39583,
+          "rank": 5,
+          "winner": false
+        },
+        {
+          "book_id": "52545816",
+          "votes": 36517,
+          "rank": 6,
+          "winner": false
+        },
+        {
+          "book_id": "238286481",
+          "votes": 34041,
+          "rank": 7,
+          "winner": false
+        },
+        {
+          "book_id": "251685176",
+          "votes": 32464,
+          "rank": 8,
+          "winner": false
+        },
+        {
+          "book_id": "248079286",
+          "votes": 30397,
+          "rank": 9,
+          "winner": false
+        },
+        {
+          "book_id": "237138100",
+          "votes": 16369,
+          "rank": 10,
+          "winner": false
+        },
+        {
+          "book_id": "244445769",
+          "votes": 5905,
+          "rank": 11,
+          "winner": false
+        },
+        {
+          "book_id": "233608871",
+          "votes": 5135,
+          "rank": 12,
+          "winner": false
+        },
+        {
+          "book_id": "248244974",
+          "votes": 4974,
+          "rank": 13,
+          "winner": false
+        },
+        {
+          "book_id": "247476700",
+          "votes": 4596,
+          "rank": 14,
+          "winner": false
+        },
+        {
+          "book_id": "233333691",
+          "votes": 4239,
+          "rank": 15,
+          "winner": false
+        },
+        {
+          "book_id": "217223354",
+          "votes": 4095,
+          "rank": 16,
+          "winner": false
+        },
+        {
+          "book_id": "243319819",
+          "votes": 2867,
+          "rank": 17,
+          "winner": false
+        },
+        {
+          "book_id": "244445064",
+          "votes": 2746,
+          "rank": 18,
+          "winner": false
+        },
+        {
+          "book_id": "246244689",
+          "votes": 1916,
+          "rank": 19,
+          "winner": false
+        },
+        {
+          "book_id": "244671682",
+          "votes": 1908,
+          "rank": 20,
+          "winner": false
+        }
+      ]
+    },
+    {
+      "name": "History & Biography",
+      "url": "https://www.goodreads.com/choiceawards/readers-favorite-history-bio-books-2026",
+      "round": "",
+      "nominee_count": 20,
+      "results": [
+        {
+          "book_id": "231127147",
+          "votes": 129423,
+          "rank": 1,
+          "winner": true
+        },
+        {
+          "book_id": "245320630",
+          "votes": 22016,
+          "rank": 2,
+          "winner": false
+        },
+        {
+          "book_id": "248337007",
+          "votes": 20784,
+          "rank": 3,
+          "winner": false
+        },
+        {
+          "book_id": "239053259",
+          "votes": 20446,
+          "rank": 4,
+          "winner": false
+        },
+        {
+          "book_id": "222376793",
+          "votes": 19194,
+          "rank": 5,
+          "winner": false
+        },
+        {
+          "book_id": "232207640",
+          "votes": 15420,
+          "rank": 6,
+          "winner": false
+        },
+        {
+          "book_id": "231127459",
+          "votes": 13366,
+          "rank": 7,
+          "winner": false
+        },
+        {
+          "book_id": "235992561",
+          "votes": 13117,
+          "rank": 8,
+          "winner": false
+        },
+        {
+          "book_id": "245645147",
+          "votes": 12141,
+          "rank": 9,
+          "winner": false
+        },
+        {
+          "book_id": "246856614",
+          "votes": 9804,
+          "rank": 10,
+          "winner": false
+        },
+        {
+          "book_id": "245319186",
+          "votes": 3327,
+          "rank": 11,
+          "winner": false
+        },
+        {
+          "book_id": "223362269",
+          "votes": 3257,
+          "rank": 12,
+          "winner": false
+        },
+        {
+          "book_id": "235629746",
+          "votes": 3139,
+          "rank": 13,
+          "winner": false
+        },
+        {
+          "book_id": "234352805",
+          "votes": 2346,
+          "rank": 14,
+          "winner": false
+        },
+        {
+          "book_id": "235992948",
+          "votes": 2259,
+          "rank": 15,
+          "winner": false
+        },
+        {
+          "book_id": "246856645",
+          "votes": 1995,
+          "rank": 16,
+          "winner": false
+        },
+        {
+          "book_id": "246235272",
+          "votes": 1944,
+          "rank": 17,
+          "winner": false
+        },
+        {
+          "book_id": "248337446",
+          "votes": 1540,
+          "rank": 18,
+          "winner": false
+        },
+        {
+          "book_id": "241434373",
+          "votes": 1275,
+          "rank": 19,
+          "winner": false
+        },
+        {
+          "book_id": "246137497",
+          "votes": 1209,
+          "rank": 20,
+          "winner": false
+        }
+      ]
+    }
+  ],
+  "books": [
+    {
+      "book_id": "238226942",
+      "url": "https://www.goodreads.com/book/show/238226942-yesteryear",
+      "label": "Yesteryear",
+      "categories": [
+        "Fiction",
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "242693052",
+      "url": "https://www.goodreads.com/book/show/242693052-whistler",
+      "label": "Whistler by Ann Patchett",
+      "categories": [
+        "Fiction"
+      ]
+    },
+    {
+      "book_id": "245670591",
+      "url": "https://www.goodreads.com/book/show/245670591-hollow-bones",
+      "label": "Hollow Bones by Jodi Picoult",
+      "categories": [
+        "Fiction"
+      ]
+    },
+    {
+      "book_id": "249791551",
+      "url": "https://www.goodreads.com/book/show/249791551-hollywood-ending",
+      "label": "Hollywood, Ending by John  Green",
+      "categories": [
+        "Fiction"
+      ]
+    },
+    {
+      "book_id": "243596291",
+      "url": "https://www.goodreads.com/book/show/243596291-fruit-fly",
+      "label": "Fruit Fly by Josh  Silver",
+      "categories": [
+        "Fiction"
+      ]
+    },
+    {
+      "book_id": "247546631",
+      "url": "https://www.goodreads.com/book/show/247546631-taipei-story",
+      "label": "Taipei Story by R.F. Kuang",
+      "categories": [
+        "Fiction"
+      ]
+    },
+    {
+      "book_id": "242977911",
+      "url": "https://www.goodreads.com/book/show/242977911-the-burning-side",
+      "label": "The Burning Side by Sarah Damoff",
+      "categories": [
+        "Fiction"
+      ]
+    },
+    {
+      "book_id": "242975495",
+      "url": "https://www.goodreads.com/book/show/242975495-everything-was-beautiful-and-nothing-hurt",
+      "label": "Everything was Beautiful and Nothing Hurt by Ben   Reeves",
+      "categories": [
+        "Fiction",
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "242082631",
+      "url": "https://www.goodreads.com/book/show/242082631-the-things-we-never-say",
+      "label": "The Things We Never Say by Elizabeth Strout",
+      "categories": [
+        "Fiction"
+      ]
+    },
+    {
+      "book_id": "235260861",
+      "url": "https://www.goodreads.com/book/show/235260861-john-of-john",
+      "label": "John of John by Douglas   Stuart",
+      "categories": [
+        "Fiction"
+      ]
+    },
+    {
+      "book_id": "222476127",
+      "url": "https://www.goodreads.com/book/show/222476127-where-the-wildflowers-grow",
+      "label": "Where the Wildflowers Grow by Terah Shelton Harris",
+      "categories": [
+        "Fiction"
+      ]
+    },
+    {
+      "book_id": "242252957",
+      "url": "https://www.goodreads.com/book/show/242252957-the-shampoo-effect",
+      "label": "The Shampoo Effect by Jenny   Jackson",
+      "categories": [
+        "Fiction"
+      ]
+    },
+    {
+      "book_id": "231127175",
+      "url": "https://www.goodreads.com/book/show/231127175-lost-lambs",
+      "label": "Lost Lambs by Madeline Cash",
+      "categories": [
+        "Fiction",
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "247311697",
+      "url": "https://www.goodreads.com/book/show/247311697-the-thoroughbreds",
+      "label": "The Thoroughbreds by Elin Hilderbrand",
+      "categories": [
+        "Fiction"
+      ]
+    },
+    {
+      "book_id": "233717140",
+      "url": "https://www.goodreads.com/book/show/233717140-good-people",
+      "label": "Good People by Patmeena Sabit",
+      "categories": [
+        "Fiction",
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "248116509",
+      "url": "https://www.goodreads.com/book/show/248116509-partita",
+      "label": "Partita by Barbara Kingsolver",
+      "categories": [
+        "Fiction"
+      ]
+    },
+    {
+      "book_id": "245901502",
+      "url": "https://www.goodreads.com/book/show/245901502-the-true-confessions-of-first-lady-freeman",
+      "label": "The True Confessions of First Lady Freeman by Deesha Philyaw",
+      "categories": [
+        "Fiction",
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "244969690",
+      "url": "https://www.goodreads.com/book/show/244969690-switzy",
+      "label": "Switzy by Emma Cline",
+      "categories": [
+        "Fiction"
+      ]
+    },
+    {
+      "book_id": "242975253",
+      "url": "https://www.goodreads.com/book/show/242975253-etna",
+      "label": "Etna by Paul Yoon",
+      "categories": [
+        "Fiction"
+      ]
+    },
+    {
+      "book_id": "231387262",
+      "url": "https://www.goodreads.com/book/show/231387262-transcription",
+      "label": "Transcription by Ben Lerner",
+      "categories": [
+        "Fiction"
+      ]
+    },
+    {
+      "book_id": "228820257",
+      "url": "https://www.goodreads.com/book/show/228820257-the-calamity-club",
+      "label": "The Calamity Club",
+      "categories": [
+        "Historical Fiction"
+      ]
+    },
+    {
+      "book_id": "223641004",
+      "url": "https://www.goodreads.com/book/show/223641004-the-pirate-queen",
+      "label": "The Pirate Queen by Ariel Lawhon",
+      "categories": [
+        "Historical Fiction"
+      ]
+    },
+    {
+      "book_id": "231126977",
+      "url": "https://www.goodreads.com/book/show/231126977-lady-tremaine",
+      "label": "Lady Tremaine by Rachel Hochhauser",
+      "categories": [
+        "Historical Fiction",
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "241126800",
+      "url": "https://www.goodreads.com/book/show/241126800-kin",
+      "label": "Kin by Tayari Jones",
+      "categories": [
+        "Historical Fiction"
+      ]
+    },
+    {
+      "book_id": "241126782",
+      "url": "https://www.goodreads.com/book/show/241126782-land",
+      "label": "Land by Maggie O'Farrell",
+      "categories": [
+        "Historical Fiction"
+      ]
+    },
+    {
+      "book_id": "234943561",
+      "url": "https://www.goodreads.com/book/show/234943561-cleopatra",
+      "label": "Cleopatra by Saara El-Arifi",
+      "categories": [
+        "Historical Fiction"
+      ]
+    },
+    {
+      "book_id": "232209360",
+      "url": "https://www.goodreads.com/book/show/232209360-burn-down-master-s-house",
+      "label": "Burn Down Master's House by Clay Cane",
+      "categories": [
+        "Historical Fiction",
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "235992421",
+      "url": "https://www.goodreads.com/book/show/235992421-keeper-of-lost-children",
+      "label": "Keeper of Lost Children by Sadeqa  Johnson",
+      "categories": [
+        "Historical Fiction"
+      ]
+    },
+    {
+      "book_id": "245886309",
+      "url": "https://www.goodreads.com/book/show/245886309-american-hagwon",
+      "label": "American Hagwon by Min Jin Lee",
+      "categories": [
+        "Historical Fiction"
+      ]
+    },
+    {
+      "book_id": "247031766",
+      "url": "https://www.goodreads.com/book/show/247031766-the-disappearers",
+      "label": "The Disappearers by Marlon James",
+      "categories": [
+        "Historical Fiction"
+      ]
+    },
+    {
+      "book_id": "251192654",
+      "url": "https://www.goodreads.com/book/show/251192654-royal-witch",
+      "label": "Royal Witch by Philippa Gregory",
+      "categories": [
+        "Historical Fiction"
+      ]
+    },
+    {
+      "book_id": "248296726",
+      "url": "https://www.goodreads.com/book/show/248296726-peck-peck",
+      "label": "Peck & Peck by Bonnie Garmus",
+      "categories": [
+        "Historical Fiction"
+      ]
+    },
+    {
+      "book_id": "246397753",
+      "url": "https://www.goodreads.com/book/show/246397753-queen-of-lombard-street",
+      "label": "Queen of Lombard Street by Lisa Kleypas",
+      "categories": [
+        "Historical Fiction"
+      ]
+    },
+    {
+      "book_id": "238252741",
+      "url": "https://www.goodreads.com/book/show/238252741-a-far-flung-life",
+      "label": "A Far-Flung Life by M.L. Stedman",
+      "categories": [
+        "Historical Fiction"
+      ]
+    },
+    {
+      "book_id": "242002398",
+      "url": "https://www.goodreads.com/book/show/242002398-a-pair-of-aces",
+      "label": "A Pair of Aces by Marie Benedict",
+      "categories": [
+        "Historical Fiction"
+      ]
+    },
+    {
+      "book_id": "235992776",
+      "url": "https://www.goodreads.com/book/show/235992776-the-seven-daughters-of-dupree",
+      "label": "The Seven Daughters of Dupree by Nikesha Elise Williams",
+      "categories": [
+        "Historical Fiction"
+      ]
+    },
+    {
+      "book_id": "240019805",
+      "url": "https://www.goodreads.com/book/show/240019805-meet-me-in-the-garden",
+      "label": "Meet Me in the Garden by Nina LaCour",
+      "categories": [
+        "Historical Fiction"
+      ]
+    },
+    {
+      "book_id": "249505926",
+      "url": "https://www.goodreads.com/book/show/249505926-the-birthing-tree",
+      "label": "The Birthing Tree by Amanda    Peters",
+      "categories": [
+        "Historical Fiction"
+      ]
+    },
+    {
+      "book_id": "244206039",
+      "url": "https://www.goodreads.com/book/show/244206039-sunlight-finds-you",
+      "label": "Sunlight Finds You by Laura Moriarty",
+      "categories": [
+        "Historical Fiction"
+      ]
+    },
+    {
+      "book_id": "248221505",
+      "url": "https://www.goodreads.com/book/show/248221505-whale-harbor",
+      "label": "Whale Harbor by Mary Beth Keane",
+      "categories": [
+        "Historical Fiction"
+      ]
+    },
+    {
+      "book_id": "231127044",
+      "url": "https://www.goodreads.com/book/show/231127044-mad-mabel",
+      "label": "Mad Mabel",
+      "categories": [
+        "Mystery & Thriller"
+      ]
+    },
+    {
+      "book_id": "231127462",
+      "url": "https://www.goodreads.com/book/show/231127462-my-husband-s-wife",
+      "label": "My Husband's Wife by Alice Feeney",
+      "categories": [
+        "Mystery & Thriller"
+      ]
+    },
+    {
+      "book_id": "249334199",
+      "url": "https://www.goodreads.com/book/show/249334199-the-witch",
+      "label": "The Witch by Freida McFadden",
+      "categories": [
+        "Mystery & Thriller"
+      ]
+    },
+    {
+      "book_id": "238365535",
+      "url": "https://www.goodreads.com/book/show/238365535-dear-debbie",
+      "label": "Dear Debbie by Freida McFadden",
+      "categories": [
+        "Mystery & Thriller"
+      ]
+    },
+    {
+      "book_id": "231126887",
+      "url": "https://www.goodreads.com/book/show/231126887-this-story-might-save-your-life",
+      "label": "This Story Might Save Your Life by Tiffany Crum",
+      "categories": [
+        "Mystery & Thriller",
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "243596193",
+      "url": "https://www.goodreads.com/book/show/243596193-the-unknown",
+      "label": "The Unknown by Riley Sager",
+      "categories": [
+        "Mystery & Thriller"
+      ]
+    },
+    {
+      "book_id": "231126811",
+      "url": "https://www.goodreads.com/book/show/231126811-best-offer-wins",
+      "label": "Best Offer Wins by Marisa Kashino",
+      "categories": [
+        "Mystery & Thriller"
+      ]
+    },
+    {
+      "book_id": "228974086",
+      "url": "https://www.goodreads.com/book/show/228974086-murder-at-the-grand-alpine-hotel",
+      "label": "Murder at the Grand Alpine Hotel by Lucy Foley",
+      "categories": [
+        "Mystery & Thriller"
+      ]
+    },
+    {
+      "book_id": "242445212",
+      "url": "https://www.goodreads.com/book/show/242445212-judge-stone",
+      "label": "Judge Stone by Viola Davis",
+      "categories": [
+        "Mystery & Thriller"
+      ]
+    },
+    {
+      "book_id": "249186882",
+      "url": "https://www.goodreads.com/book/show/249186882-big-little-truths",
+      "label": "Big Little Truths by Liane Moriarty",
+      "categories": [
+        "Mystery & Thriller"
+      ]
+    },
+    {
+      "book_id": "230443142",
+      "url": "https://www.goodreads.com/book/show/230443142-it-s-not-her",
+      "label": "It's Not Her by Mary Kubica",
+      "categories": [
+        "Mystery & Thriller"
+      ]
+    },
+    {
+      "book_id": "239052933",
+      "url": "https://www.goodreads.com/book/show/239052933-anatomy-of-an-alibi",
+      "label": "Anatomy of an Alibi by Ashley Elston",
+      "categories": [
+        "Mystery & Thriller"
+      ]
+    },
+    {
+      "book_id": "238549268",
+      "url": "https://www.goodreads.com/book/show/238549268-the-secrets-we-hide",
+      "label": "The Secrets We Hide by Karin Slaughter",
+      "categories": [
+        "Mystery & Thriller"
+      ]
+    },
+    {
+      "book_id": "240187298",
+      "url": "https://www.goodreads.com/book/show/240187298-dissection-of-a-murder",
+      "label": "Dissection of a Murder by Jo Murray",
+      "categories": [
+        "Mystery & Thriller"
+      ]
+    },
+    {
+      "book_id": "242974649",
+      "url": "https://www.goodreads.com/book/show/242974649-it-could-have-been-her",
+      "label": "It Could Have Been Her by Lisa Jewell",
+      "categories": [
+        "Mystery & Thriller"
+      ]
+    },
+    {
+      "book_id": "236156146",
+      "url": "https://www.goodreads.com/book/show/236156146-the-first-time-i-saw-him",
+      "label": "The First Time I Saw Him by Laura Dave",
+      "categories": [
+        "Mystery & Thriller"
+      ]
+    },
+    {
+      "book_id": "234313865",
+      "url": "https://www.goodreads.com/book/show/234313865-her-last-breath",
+      "label": "Her Last Breath by Taylor  Adams",
+      "categories": [
+        "Mystery & Thriller"
+      ]
+    },
+    {
+      "book_id": "248286863",
+      "url": "https://www.goodreads.com/book/show/248286863-the-french-illusion",
+      "label": "The French Illusion by John Grisham",
+      "categories": [
+        "Mystery & Thriller"
+      ]
+    },
+    {
+      "book_id": "240019836",
+      "url": "https://www.goodreads.com/book/show/240019836-heart-of-glass",
+      "label": "Heart of Glass by Jennifer Hillier",
+      "categories": [
+        "Mystery & Thriller"
+      ]
+    },
+    {
+      "book_id": "240019780",
+      "url": "https://www.goodreads.com/book/show/240019780-the-anniversary",
+      "label": "The Anniversary by Alex Finlay",
+      "categories": [
+        "Mystery & Thriller"
+      ]
+    },
+    {
+      "book_id": "240048726",
+      "url": "https://www.goodreads.com/book/show/240048726-the-night-we-met",
+      "label": "The Night We Met",
+      "categories": [
+        "Romance"
+      ]
+    },
+    {
+      "book_id": "232794526",
+      "url": "https://www.goodreads.com/book/show/232794526-this-book-made-me-think-of-you",
+      "label": "This Book Made Me Think of You by Libby  Page",
+      "categories": [
+        "Romance"
+      ]
+    },
+    {
+      "book_id": "230926478",
+      "url": "https://www.goodreads.com/book/show/230926478-in-her-own-league",
+      "label": "In Her Own League by Liz Tomforde",
+      "categories": [
+        "Romance"
+      ]
+    },
+    {
+      "book_id": "240687665",
+      "url": "https://www.goodreads.com/book/show/240687665-dolly-all-the-time",
+      "label": "Dolly All the Time by Annabel Monaghan",
+      "categories": [
+        "Romance"
+      ]
+    },
+    {
+      "book_id": "239703816",
+      "url": "https://www.goodreads.com/book/show/239703816-our-perfect-storm",
+      "label": "Our Perfect Storm by Carley Fortune",
+      "categories": [
+        "Romance"
+      ]
+    },
+    {
+      "book_id": "240382002",
+      "url": "https://www.goodreads.com/book/show/240382002-game-on",
+      "label": "Game On by Navessa Allen",
+      "categories": [
+        "Romance"
+      ]
+    },
+    {
+      "book_id": "240687664",
+      "url": "https://www.goodreads.com/book/show/240687664-phoebe-berman-s-gonna-lose-it",
+      "label": "Phoebe Berman's Gonna Lose It by Brooke Averick",
+      "categories": [
+        "Romance",
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "242765313",
+      "url": "https://www.goodreads.com/book/show/242765313-into-the-blue",
+      "label": "Into the Blue by Emma Brodie",
+      "categories": [
+        "Romance"
+      ]
+    },
+    {
+      "book_id": "235155101",
+      "url": "https://www.goodreads.com/book/show/235155101-and-now-back-to-you",
+      "label": "And Now, Back to You by B.K. Borison",
+      "categories": [
+        "Romance"
+      ]
+    },
+    {
+      "book_id": "240270334",
+      "url": "https://www.goodreads.com/book/show/240270334-fever-dream",
+      "label": "Fever Dream by Elsie Silver",
+      "categories": [
+        "Romance"
+      ]
+    },
+    {
+      "book_id": "231474493",
+      "url": "https://www.goodreads.com/book/show/231474493-king-of-gluttony",
+      "label": "King of Gluttony by Ana Huang",
+      "categories": [
+        "Romance"
+      ]
+    },
+    {
+      "book_id": "235672421",
+      "url": "https://www.goodreads.com/book/show/235672421-star-shipped",
+      "label": "Star Shipped by Cat Sebastian",
+      "categories": [
+        "Romance"
+      ]
+    },
+    {
+      "book_id": "231474494",
+      "url": "https://www.goodreads.com/book/show/231474494-love-song",
+      "label": "Love Song by Elle Kennedy",
+      "categories": [
+        "Romance"
+      ]
+    },
+    {
+      "book_id": "241344658",
+      "url": "https://www.goodreads.com/book/show/241344658-bad-words",
+      "label": "Bad Words by Rioghnach Robinson",
+      "categories": [
+        "Romance"
+      ]
+    },
+    {
+      "book_id": "241039359",
+      "url": "https://www.goodreads.com/book/show/241039359-score",
+      "label": "Score by Kennedy Ryan",
+      "categories": [
+        "Romance"
+      ]
+    },
+    {
+      "book_id": "242977749",
+      "url": "https://www.goodreads.com/book/show/242977749-pink-ink",
+      "label": "Pink Ink by Avina St. Graves",
+      "categories": [
+        "Romance"
+      ]
+    },
+    {
+      "book_id": "235992376",
+      "url": "https://www.goodreads.com/book/show/235992376-every-version-of-you",
+      "label": "Every Version of You by Natalie Messier",
+      "categories": [
+        "Romance",
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "255726017",
+      "url": "https://www.goodreads.com/book/show/255726017-one-only",
+      "label": "One & Only by Maurene Goo",
+      "categories": [
+        "Romance"
+      ]
+    },
+    {
+      "book_id": "243594910",
+      "url": "https://www.goodreads.com/book/show/243594910-embrace",
+      "label": "Embrace by Bal Khabra",
+      "categories": [
+        "Romance"
+      ]
+    },
+    {
+      "book_id": "240027143",
+      "url": "https://www.goodreads.com/book/show/240027143-lost-and-found",
+      "label": "Lost and Found by Tarah DeWitt",
+      "categories": [
+        "Romance"
+      ]
+    },
+    {
+      "book_id": "252683842",
+      "url": "https://www.goodreads.com/book/show/252683842-threshing-day",
+      "label": "Threshing Day",
+      "categories": [
+        "Romantasy"
+      ]
+    },
+    {
+      "book_id": "31050358",
+      "url": "https://www.goodreads.com/book/show/31050358-a-court-of-splintered-harmony",
+      "label": "A Court of Splintered Harmony by Sarah J. Maas",
+      "categories": [
+        "Romantasy"
+      ]
+    },
+    {
+      "book_id": "241564688",
+      "url": "https://www.goodreads.com/book/show/241564688-the-knave-and-the-moon",
+      "label": "The Knave and the Moon by Rachel Gillig",
+      "categories": [
+        "Romantasy"
+      ]
+    },
+    {
+      "book_id": "241058997",
+      "url": "https://www.goodreads.com/book/show/241058997-rites-of-the-starling",
+      "label": "Rites of the Starling by Devney Perry",
+      "categories": [
+        "Romantasy"
+      ]
+    },
+    {
+      "book_id": "247928235",
+      "url": "https://www.goodreads.com/book/show/247928235-daggermouth",
+      "label": "Daggermouth by H.M.  Wolfe",
+      "categories": [
+        "Romantasy"
+      ]
+    },
+    {
+      "book_id": "243395030",
+      "url": "https://www.goodreads.com/book/show/243395030-grim-tidings",
+      "label": "Grim Tidings by B.K. Borison",
+      "categories": [
+        "Romantasy"
+      ]
+    },
+    {
+      "book_id": "222139748",
+      "url": "https://www.goodreads.com/book/show/222139748-brimstone",
+      "label": "Brimstone by Callie Hart",
+      "categories": [
+        "Romantasy"
+      ]
+    },
+    {
+      "book_id": "237100539",
+      "url": "https://www.goodreads.com/book/show/237100539-starside",
+      "label": "Starside by Alex Aster",
+      "categories": [
+        "Romantasy"
+      ]
+    },
+    {
+      "book_id": "216968450",
+      "url": "https://www.goodreads.com/book/show/216968450-the-ballad-of-falling-dragons",
+      "label": "The Ballad of Falling Dragons by Sarah A. Parker",
+      "categories": [
+        "Romantasy"
+      ]
+    },
+    {
+      "book_id": "255393202",
+      "url": "https://www.goodreads.com/book/show/255393202-crown-me-dead",
+      "label": "Crown Me Dead by Liv Zander",
+      "categories": [
+        "Romantasy"
+      ]
+    },
+    {
+      "book_id": "255803383",
+      "url": "https://www.goodreads.com/book/show/255803383-the-washwoman-at-the-river-s-end",
+      "label": "The Washwoman at the River's End by Megan Shade",
+      "categories": [
+        "Romantasy"
+      ]
+    },
+    {
+      "book_id": "247015352",
+      "url": "https://www.goodreads.com/book/show/247015352-because-i-killed-him",
+      "label": "Because I Killed Him by Edith Birde",
+      "categories": [
+        "Romantasy"
+      ]
+    },
+    {
+      "book_id": "225910699",
+      "url": "https://www.goodreads.com/book/show/225910699-we-who-will-die",
+      "label": "We Who Will Die by Stacia Stark",
+      "categories": [
+        "Romantasy"
+      ]
+    },
+    {
+      "book_id": "220145036",
+      "url": "https://www.goodreads.com/book/show/220145036-burn-of-the-everflame",
+      "label": "Burn of the Everflame by Penn Cole",
+      "categories": [
+        "Romantasy"
+      ]
+    },
+    {
+      "book_id": "233717187",
+      "url": "https://www.goodreads.com/book/show/233717187-half-city",
+      "label": "Half City by Kate  Golden",
+      "categories": [
+        "Romantasy"
+      ]
+    },
+    {
+      "book_id": "238377617",
+      "url": "https://www.goodreads.com/book/show/238377617-broken-dove",
+      "label": "Broken Dove by Dani Francis",
+      "categories": [
+        "Romantasy"
+      ]
+    },
+    {
+      "book_id": "234292647",
+      "url": "https://www.goodreads.com/book/show/234292647-fury-bound",
+      "label": "Fury Bound by Sable Sorensen",
+      "categories": [
+        "Romantasy"
+      ]
+    },
+    {
+      "book_id": "240019929",
+      "url": "https://www.goodreads.com/book/show/240019929-the-lion-the-deathless-dark",
+      "label": "The Lion & the Deathless Dark by Carissa Broadbent",
+      "categories": [
+        "Romantasy"
+      ]
+    },
+    {
+      "book_id": "242464658",
+      "url": "https://www.goodreads.com/book/show/242464658-reap-sow",
+      "label": "Reap & Sow by Charlotte B. Plumb",
+      "categories": [
+        "Romantasy",
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "230614708",
+      "url": "https://www.goodreads.com/book/show/230614708-a-vow-in-vengeance",
+      "label": "A Vow in Vengeance by Jaclyn  Rodriguez",
+      "categories": [
+        "Romantasy"
+      ]
+    },
+    {
+      "book_id": "242380266",
+      "url": "https://www.goodreads.com/book/show/242380266-the-midnight-train",
+      "label": "The Midnight Train",
+      "categories": [
+        "Fantasy"
+      ]
+    },
+    {
+      "book_id": "247785403",
+      "url": "https://www.goodreads.com/book/show/247785403-dead-beat",
+      "label": "Dead Beat by Leigh Bardugo",
+      "categories": [
+        "Fantasy"
+      ]
+    },
+    {
+      "book_id": "228143091",
+      "url": "https://www.goodreads.com/book/show/228143091-i-medusa",
+      "label": "I, Medusa by Ayana Gray",
+      "categories": [
+        "Fantasy"
+      ]
+    },
+    {
+      "book_id": "231680045",
+      "url": "https://www.goodreads.com/book/show/231680045-this-kingdom-will-not-kill-me",
+      "label": "This Kingdom Will Not Kill Me by Ilona Andrews",
+      "categories": [
+        "Fantasy"
+      ]
+    },
+    {
+      "book_id": "235289982",
+      "url": "https://www.goodreads.com/book/show/235289982-the-astral-library",
+      "label": "The Astral Library by Kate Quinn",
+      "categories": [
+        "Fantasy"
+      ]
+    },
+    {
+      "book_id": "238226952",
+      "url": "https://www.goodreads.com/book/show/238226952-the-book-witch",
+      "label": "The Book Witch by Meg Shaffer",
+      "categories": [
+        "Fantasy"
+      ]
+    },
+    {
+      "book_id": "231680079",
+      "url": "https://www.goodreads.com/book/show/231680079-the-poet-empress",
+      "label": "The Poet Empress by Shen Tao",
+      "categories": [
+        "Fantasy",
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "234352814",
+      "url": "https://www.goodreads.com/book/show/234352814-agnes-aubert-s-mystical-cat-shelter",
+      "label": "Agnes Aubert's Mystical Cat Shelter by Heather Fawcett",
+      "categories": [
+        "Fantasy"
+      ]
+    },
+    {
+      "book_id": "102615935",
+      "url": "https://www.goodreads.com/book/show/102615935-a-trade-of-blood",
+      "label": "A Trade of Blood by Robert Jackson Bennett",
+      "categories": [
+        "Fantasy"
+      ]
+    },
+    {
+      "book_id": "241544367",
+      "url": "https://www.goodreads.com/book/show/241544367-the-tapestry-of-fate",
+      "label": "The Tapestry of Fate by S.A. Chakraborty",
+      "categories": [
+        "Fantasy"
+      ]
+    },
+    {
+      "book_id": "230337028",
+      "url": "https://www.goodreads.com/book/show/230337028-twelve-months",
+      "label": "Twelve Months by Jim  Butcher",
+      "categories": [
+        "Fantasy"
+      ]
+    },
+    {
+      "book_id": "241125269",
+      "url": "https://www.goodreads.com/book/show/241125269-the-unicorn-hunters",
+      "label": "The Unicorn Hunters by Katherine Arden",
+      "categories": [
+        "Fantasy"
+      ]
+    },
+    {
+      "book_id": "234943536",
+      "url": "https://www.goodreads.com/book/show/234943536-weavingshaw",
+      "label": "Weavingshaw by Heba Al-Wasity",
+      "categories": [
+        "Fantasy",
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "231679954",
+      "url": "https://www.goodreads.com/book/show/231679954-the-red-winter",
+      "label": "The Red Winter by Cameron Sullivan",
+      "categories": [
+        "Fantasy"
+      ]
+    },
+    {
+      "book_id": "243315012",
+      "url": "https://www.goodreads.com/book/show/243315012-fishbone-cinderella",
+      "label": "Fishbone Cinderella by Elizabeth Lim",
+      "categories": [
+        "Fantasy"
+      ]
+    },
+    {
+      "book_id": "245320375",
+      "url": "https://www.goodreads.com/book/show/245320375-blacktail",
+      "label": "Blacktail by Scott  Hawkins",
+      "categories": [
+        "Fantasy"
+      ]
+    },
+    {
+      "book_id": "240019948",
+      "url": "https://www.goodreads.com/book/show/240019948-the-girl-with-a-thousand-faces",
+      "label": "The Girl with a Thousand Faces by Sunyi Dean",
+      "categories": [
+        "Fantasy"
+      ]
+    },
+    {
+      "book_id": "223120417",
+      "url": "https://www.goodreads.com/book/show/223120417-witch-queen-rising",
+      "label": "Witch Queen Rising by Savannah Stephens",
+      "categories": [
+        "Fantasy"
+      ]
+    },
+    {
+      "book_id": "238767000",
+      "url": "https://www.goodreads.com/book/show/238767000-daughter-of-crows",
+      "label": "Daughter of Crows by Mark  Lawrence",
+      "categories": [
+        "Fantasy"
+      ]
+    },
+    {
+      "book_id": "244947580",
+      "url": "https://www.goodreads.com/book/show/244947580-bodies-of-magic",
+      "label": "Bodies of Magic by Freya Marske",
+      "categories": [
+        "Fantasy"
+      ]
+    },
+    {
+      "book_id": "243312356",
+      "url": "https://www.goodreads.com/book/show/243312356-a-parade-of-horribles",
+      "label": "A Parade of Horribles",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "book_id": "44232064",
+      "url": "https://www.goodreads.com/book/show/44232064-victorious",
+      "label": "Victorious by V.E. Schwab",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "book_id": "231126885",
+      "url": "https://www.goodreads.com/book/show/231126885-we-burned-so-bright",
+      "label": "We Burned So Bright by T.J. Klune",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "book_id": "245325201",
+      "url": "https://www.goodreads.com/book/show/245325201-exit-party",
+      "label": "Exit Party by Emily St. John Mandel",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "book_id": "240019874",
+      "url": "https://www.goodreads.com/book/show/240019874-platform-decay",
+      "label": "Platform Decay by Martha Wells",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "book_id": "123163998",
+      "url": "https://www.goodreads.com/book/show/123163998-the-last-contract-of-isako",
+      "label": "The Last Contract of Isako by Fonda Lee",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "book_id": "245645254",
+      "url": "https://www.goodreads.com/book/show/245645254-fallow",
+      "label": "Fallow by Sarah     Anderson",
+      "categories": [
+        "Science Fiction",
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "243596143",
+      "url": "https://www.goodreads.com/book/show/243596143-time-travel-for-beginners",
+      "label": "Time Travel for Beginners by Jaclyn Moriarty",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "book_id": "240323794",
+      "url": "https://www.goodreads.com/book/show/240323794-seek-the-traitor-s-son",
+      "label": "Seek the Traitor’s Son by Veronica Roth",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "book_id": "235991934",
+      "url": "https://www.goodreads.com/book/show/235991934-the-infinite-sadness-of-small-appliances",
+      "label": "The Infinite Sadness of Small Appliances by Glenn Dixon",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "book_id": "245120325",
+      "url": "https://www.goodreads.com/book/show/245120325-under-story",
+      "label": "Under Story by Chloe  Benjamin",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "book_id": "233717212",
+      "url": "https://www.goodreads.com/book/show/233717212-operation-bounce-house",
+      "label": "Operation Bounce House by Matt Dinniman",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "book_id": "246522091",
+      "url": "https://www.goodreads.com/book/show/246522091-as-you-wake-break-the-shell",
+      "label": "As You Wake, Break the Shell by Becky Chambers",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "book_id": "244714079",
+      "url": "https://www.goodreads.com/book/show/244714079-public-access-afterworld",
+      "label": "Public Access Afterworld by Jane Schoenbrun",
+      "categories": [
+        "Science Fiction",
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "247756858",
+      "url": "https://www.goodreads.com/book/show/247756858-scion",
+      "label": "Scion by James Islington",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "book_id": "236849296",
+      "url": "https://www.goodreads.com/book/show/236849296-the-faith-of-beasts",
+      "label": "The Faith of Beasts by James S.A. Corey",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "book_id": "239475503",
+      "url": "https://www.goodreads.com/book/show/239475503-the-radiant-dark",
+      "label": "The Radiant Dark by Alexandra Oliva",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "book_id": "231953328",
+      "url": "https://www.goodreads.com/book/show/231953328-children-of-strife",
+      "label": "Children of Strife by Adrian Tchaikovsky",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "book_id": "244947415",
+      "url": "https://www.goodreads.com/book/show/244947415-monsters-of-ohio",
+      "label": "Monsters of Ohio by John Scalzi",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "book_id": "223300089",
+      "url": "https://www.goodreads.com/book/show/223300089-slow-gods",
+      "label": "Slow Gods by Claire North",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "book_id": "234746583",
+      "url": "https://www.goodreads.com/book/show/234746583-kiss-slay-replay",
+      "label": "Kiss Slay Replay",
+      "categories": [
+        "Horror"
+      ]
+    },
+    {
+      "book_id": "231126842",
+      "url": "https://www.goodreads.com/book/show/231126842-wolf-worm",
+      "label": "Wolf Worm by T. Kingfisher",
+      "categories": [
+        "Horror"
+      ]
+    },
+    {
+      "book_id": "235993046",
+      "url": "https://www.goodreads.com/book/show/235993046-the-caretaker",
+      "label": "The Caretaker by Marcus Kliewer",
+      "categories": [
+        "Horror"
+      ]
+    },
+    {
+      "book_id": "233333688",
+      "url": "https://www.goodreads.com/book/show/233333688-japanese-gothic",
+      "label": "Japanese Gothic by Kylie Lee Baker",
+      "categories": [
+        "Horror"
+      ]
+    },
+    {
+      "book_id": "248899390",
+      "url": "https://www.goodreads.com/book/show/248899390-sometimes-i-scare-myself",
+      "label": "Sometimes I Scare Myself by Jeneva Rose",
+      "categories": [
+        "Horror"
+      ]
+    },
+    {
+      "book_id": "234775005",
+      "url": "https://www.goodreads.com/book/show/234775005-trad-wife",
+      "label": "Trad Wife by Saratoga Schaefer",
+      "categories": [
+        "Horror"
+      ]
+    },
+    {
+      "book_id": "248670879",
+      "url": "https://www.goodreads.com/book/show/248670879-off-the-reservation",
+      "label": "Off the Reservation by Stephen Graham Jones",
+      "categories": [
+        "Horror"
+      ]
+    },
+    {
+      "book_id": "239433278",
+      "url": "https://www.goodreads.com/book/show/239433278-molka",
+      "label": "Molka by Monika Kim",
+      "categories": [
+        "Horror"
+      ]
+    },
+    {
+      "book_id": "241125552",
+      "url": "https://www.goodreads.com/book/show/241125552-mu-eca",
+      "label": "Muñeca by Cynthia Gómez",
+      "categories": [
+        "Horror"
+      ]
+    },
+    {
+      "book_id": "240019572",
+      "url": "https://www.goodreads.com/book/show/240019572-fabulous-bodies",
+      "label": "Fabulous Bodies by Chuck Tingle",
+      "categories": [
+        "Horror"
+      ]
+    },
+    {
+      "book_id": "244967589",
+      "url": "https://www.goodreads.com/book/show/244967589-dive-bar-at-the-end-of-the-road",
+      "label": "Dive Bar at the End of the Road by Kelley Armstrong",
+      "categories": [
+        "Horror"
+      ]
+    },
+    {
+      "book_id": "235992833",
+      "url": "https://www.goodreads.com/book/show/235992833-nothing-tastes-as-good",
+      "label": "Nothing Tastes as Good by Luke Dumas",
+      "categories": [
+        "Horror"
+      ]
+    },
+    {
+      "book_id": "231681636",
+      "url": "https://www.goodreads.com/book/show/231681636-a-box-full-of-darkness",
+      "label": "A Box Full of Darkness by Simone St. James",
+      "categories": [
+        "Horror"
+      ]
+    },
+    {
+      "book_id": "247230391",
+      "url": "https://www.goodreads.com/book/show/247230391-solace-house",
+      "label": "Solace House by Will Maclean",
+      "categories": [
+        "Horror"
+      ]
+    },
+    {
+      "book_id": "248337163",
+      "url": "https://www.goodreads.com/book/show/248337163-mazywood",
+      "label": "Mazywood by Tananarive Due",
+      "categories": [
+        "Horror"
+      ]
+    },
+    {
+      "book_id": "246991962",
+      "url": "https://www.goodreads.com/book/show/246991962-she-s-a-doll",
+      "label": "She's a Doll by Barbara Truelove",
+      "categories": [
+        "Horror"
+      ]
+    },
+    {
+      "book_id": "242811845",
+      "url": "https://www.goodreads.com/book/show/242811845-our-cut-of-salt",
+      "label": "Our Cut of Salt by Deena Helm",
+      "categories": [
+        "Horror",
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "232209447",
+      "url": "https://www.goodreads.com/book/show/232209447-this-house-will-feed",
+      "label": "This House Will Feed by Maria Tureaud",
+      "categories": [
+        "Horror"
+      ]
+    },
+    {
+      "book_id": "240019608",
+      "url": "https://www.goodreads.com/book/show/240019608-marion",
+      "label": "Marion by Leah   Rowan",
+      "categories": [
+        "Horror"
+      ]
+    },
+    {
+      "book_id": "244947482",
+      "url": "https://www.goodreads.com/book/show/244947482-nightjars",
+      "label": "Nightjars by Michael Wehunt",
+      "categories": [
+        "Horror"
+      ]
+    },
+    {
+      "book_id": "250229793",
+      "url": "https://www.goodreads.com/book/show/250229793-may-we-feed-the-king",
+      "label": "May We Feed the King by Rebecca  Perry",
+      "categories": [
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "240118875",
+      "url": "https://www.goodreads.com/book/show/240118875-the-open-era",
+      "label": "The Open Era by Edward Schmit",
+      "categories": [
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "248337499",
+      "url": "https://www.goodreads.com/book/show/248337499-the-three-graces-of-pearl-street",
+      "label": "The Three Graces of Pearl Street by Elizabeth Wellington Rollins",
+      "categories": [
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "217114261",
+      "url": "https://www.goodreads.com/book/show/217114261-all-them-dogs",
+      "label": "All Them Dogs by Djamel White",
+      "categories": [
+        "Debut Novel"
+      ]
+    },
+    {
+      "book_id": "242245040",
+      "url": "https://www.goodreads.com/book/show/242245040-the-calamity-club",
+      "label": "The Calamity Club",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "243255979",
+      "url": "https://www.goodreads.com/book/show/243255979-a-parade-of-horribles",
+      "label": "A Parade of Horribles by Matt Dinniman",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "252122862",
+      "url": "https://www.goodreads.com/book/show/252122862-harry-potter-and-the-deathly-hallows",
+      "label": "Harry Potter and the Deathly Hallows by J.K. Rowling",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "242365034",
+      "url": "https://www.goodreads.com/book/show/242365034-theo-of-golden",
+      "label": "Theo of Golden by Allen  Levi",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "255767806",
+      "url": "https://www.goodreads.com/book/show/255767806-bram-stoker-s-dracula",
+      "label": "Bram Stoker's Dracula by Bram Stoker",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "249326281",
+      "url": "https://www.goodreads.com/book/show/249326281-a-court-of-splintered-harmony",
+      "label": "A Court of Splintered Harmony by Sarah J. Maas",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "234755484",
+      "url": "https://www.goodreads.com/book/show/234755484-mad-mabel",
+      "label": "Mad Mabel by Sally Hepworth",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "239599885",
+      "url": "https://www.goodreads.com/book/show/239599885-yesteryear",
+      "label": "Yesteryear by Caro Claire Burke",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "231987216",
+      "url": "https://www.goodreads.com/book/show/231987216-my-husband-s-wife",
+      "label": "My Husband's Wife by Alice Feeney",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "259149222",
+      "url": "https://www.goodreads.com/book/show/259149222-bad-in-bed",
+      "label": "Bad in Bed by Ali Hazelwood",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "243404821",
+      "url": "https://www.goodreads.com/book/show/243404821-strangers",
+      "label": "Strangers by Belle Burden",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "247544649",
+      "url": "https://www.goodreads.com/book/show/247544649-the-divorce",
+      "label": "The Divorce by Freida McFadden",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "241698059",
+      "url": "https://www.goodreads.com/book/show/241698059-famesick",
+      "label": "Famesick by Lena Dunham",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "242830395",
+      "url": "https://www.goodreads.com/book/show/242830395-whistler",
+      "label": "Whistler by Ann Patchett",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "250533758",
+      "url": "https://www.goodreads.com/book/show/250533758-london-falling",
+      "label": "London Falling by Patrick Radden Keefe",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "248264050",
+      "url": "https://www.goodreads.com/book/show/248264050-fruit-fly",
+      "label": "Fruit Fly by Josh  Silver",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "242673264",
+      "url": "https://www.goodreads.com/book/show/242673264-judge-stone",
+      "label": "Judge Stone by James  Patterson",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "242065193",
+      "url": "https://www.goodreads.com/book/show/242065193-kin",
+      "label": "Kin by Tayari Jones",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "254020774",
+      "url": "https://www.goodreads.com/book/show/254020774-in-the-shadow-of-eight",
+      "label": "In the Shadow of Eight by Collin Gosselin",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "251503187",
+      "url": "https://www.goodreads.com/book/show/251503187-good-people",
+      "label": "Good People by Patmeena Sabit",
+      "categories": [
+        "Audiobook"
+      ]
+    },
+    {
+      "book_id": "237100512",
+      "url": "https://www.goodreads.com/book/show/237100512-release-me",
+      "label": "Release Me",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "246301046",
+      "url": "https://www.goodreads.com/book/show/246301046-the-sixth-faction",
+      "label": "The Sixth Faction by Veronica Roth",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "230166043",
+      "url": "https://www.goodreads.com/book/show/230166043-the-faraway-inn",
+      "label": "The Faraway Inn by Sarah Beth Durst",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "247655090",
+      "url": "https://www.goodreads.com/book/show/247655090-the-last-king-of-faerie",
+      "label": "The Last King of Faerie by Cassandra Clare",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "230238455",
+      "url": "https://www.goodreads.com/book/show/230238455-a-stage-set-for-villains",
+      "label": "A Stage Set for Villains by Shannon J. Spann",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "234804326",
+      "url": "https://www.goodreads.com/book/show/234804326-i-could-give-you-the-moon",
+      "label": "I Could Give You the Moon by Ann Liang",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "243250179",
+      "url": "https://www.goodreads.com/book/show/243250179-scorpion-deep",
+      "label": "Scorpion Deep by C.G. Drews",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "220909009",
+      "url": "https://www.goodreads.com/book/show/220909009-esp-ritu",
+      "label": "Espíritu by Aiden Thomas",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "232240252",
+      "url": "https://www.goodreads.com/book/show/232240252-the-sun-and-the-starmaker",
+      "label": "The Sun and the Starmaker by Rachel  Griffin",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "238740256",
+      "url": "https://www.goodreads.com/book/show/238740256-the-thorn-queen",
+      "label": "The Thorn Queen by Sasha Peyton Smith",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "243391644",
+      "url": "https://www.goodreads.com/book/show/243391644-what-feeds-below",
+      "label": "What Feeds Below by Tatiana Schlote-Bonne",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "249021494",
+      "url": "https://www.goodreads.com/book/show/249021494-empire",
+      "label": "Empire by Sabaa Tahir",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "242337623",
+      "url": "https://www.goodreads.com/book/show/242337623-shadow-reaper",
+      "label": "Shadow Reaper by Lynette Noni",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "242805141",
+      "url": "https://www.goodreads.com/book/show/242805141-the-ocean-would-paint-me-blue",
+      "label": "The Ocean Would Paint Me Blue by Zoulfa Katouh",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "246208722",
+      "url": "https://www.goodreads.com/book/show/246208722-mortal-things",
+      "label": "Mortal Things by Marie Lu",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "241457153",
+      "url": "https://www.goodreads.com/book/show/241457153-storm-breaker",
+      "label": "Storm Breaker by Nisha J. Tuli",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "228393488",
+      "url": "https://www.goodreads.com/book/show/228393488-the-swan-s-daughter",
+      "label": "The Swan's Daughter by Roshani Chokshi",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "245318009",
+      "url": "https://www.goodreads.com/book/show/245318009-hawk-sparrow",
+      "label": "Hawk & Sparrow by Ayana Gray",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "228342375",
+      "url": "https://www.goodreads.com/book/show/228342375-queen-of-faces",
+      "label": "Queen of Faces by Petra Lord",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "243892394",
+      "url": "https://www.goodreads.com/book/show/243892394-death-card",
+      "label": "Death Card by Jasmine   Smith",
+      "categories": [
+        "Young Adult Fantasy & Sci-Fi"
+      ]
+    },
+    {
+      "book_id": "239320055",
+      "url": "https://www.goodreads.com/book/show/239320055-heartstopper",
+      "label": "Heartstopper: Volume Six",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "248283842",
+      "url": "https://www.goodreads.com/book/show/248283842-trust-fall",
+      "label": "Trust Fall by Lynn Painter",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "229070401",
+      "url": "https://www.goodreads.com/book/show/229070401-what-we-did-to-survive",
+      "label": "What We Did to Survive by Megan Lally",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "249218771",
+      "url": "https://www.goodreads.com/book/show/249218771-dangerous-impulses",
+      "label": "Dangerous Impulses by Jennifer Lynn Barnes",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "239399508",
+      "url": "https://www.goodreads.com/book/show/239399508-the-gilded-blade",
+      "label": "The Gilded Blade by Jennifer Lynn Barnes",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "235672406",
+      "url": "https://www.goodreads.com/book/show/235672406-wild-darling",
+      "label": "Wild Darling by Alexandra Moody",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "245646124",
+      "url": "https://www.goodreads.com/book/show/245646124-anger-is-only-a-shadow",
+      "label": "Anger Is Only a Shadow by Elizabeth Acevedo",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "240407143",
+      "url": "https://www.goodreads.com/book/show/240407143-the-summer-of-second-chances",
+      "label": "The Summer of Second Chances by K.L. Walther",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "236226582",
+      "url": "https://www.goodreads.com/book/show/236226582-the-escape-game",
+      "label": "The Escape Game by Marissa Meyer",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "242253199",
+      "url": "https://www.goodreads.com/book/show/242253199-thornbird",
+      "label": "Thornbird by E.  Kennedy",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "235991966",
+      "url": "https://www.goodreads.com/book/show/235991966-beth-is-dead",
+      "label": "Beth Is Dead by Katie Bernet",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "237615322",
+      "url": "https://www.goodreads.com/book/show/237615322-behind-five-willows",
+      "label": "Behind Five Willows by June Hur",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "240246985",
+      "url": "https://www.goodreads.com/book/show/240246985-but-i-hate-him",
+      "label": "But I Hate Him by Page Powars",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "243351093",
+      "url": "https://www.goodreads.com/book/show/243351093-the-museum-of-modern-love",
+      "label": "The Museum of Modern Love by Mariko Turk",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "234002444",
+      "url": "https://www.goodreads.com/book/show/234002444-i-don-t-wish-you-well",
+      "label": "I Don't Wish You Well by Jumata Emill",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "239413615",
+      "url": "https://www.goodreads.com/book/show/239413615-the-velvet-knife",
+      "label": "The Velvet Knife by Maureen Johnson",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "245977041",
+      "url": "https://www.goodreads.com/book/show/245977041-the-house-of-gardenias",
+      "label": "The House of Gardenias by Isabel Cañas",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "240147463",
+      "url": "https://www.goodreads.com/book/show/240147463-young-world",
+      "label": "Young World by Soman Chainani",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "237615207",
+      "url": "https://www.goodreads.com/book/show/237615207-as-i-dream-of-you",
+      "label": "As I Dream of You by Jennifer          Lee",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "243263784",
+      "url": "https://www.goodreads.com/book/show/243263784-the-worst-is-yet-to-come",
+      "label": "The Worst Is Yet to Come by Trish Lundy",
+      "categories": [
+        "Young Adult Fiction"
+      ]
+    },
+    {
+      "book_id": "238226991",
+      "url": "https://www.goodreads.com/book/show/238226991-london-falling",
+      "label": "London Falling: A Mysterious Death in a Gilded City and a Family's Search for Truth",
+      "categories": [
+        "Nonfiction"
+      ]
+    },
+    {
+      "book_id": "241042853",
+      "url": "https://www.goodreads.com/book/show/241042853-birth-vibes",
+      "label": "Birth Vibes by Jen  Hamilton",
+      "categories": [
+        "Nonfiction"
+      ]
+    },
+    {
+      "book_id": "235993074",
+      "url": "https://www.goodreads.com/book/show/235993074-the-best-dog-in-the-world",
+      "label": "The Best Dog in the World by Alice Hoffman",
+      "categories": [
+        "Nonfiction"
+      ]
+    },
+    {
+      "book_id": "237693284",
+      "url": "https://www.goodreads.com/book/show/237693284-how-to-be-okay-when-nothing-is-okay",
+      "label": "How to Be Okay When Nothing Is Okay by Jenny  Lawson",
+      "categories": [
+        "Nonfiction"
+      ]
+    },
+    {
+      "book_id": "239151034",
+      "url": "https://www.goodreads.com/book/show/239151034-monsters-in-the-archives",
+      "label": "Monsters in the Archives by Caroline Bicks",
+      "categories": [
+        "Nonfiction"
+      ]
+    },
+    {
+      "book_id": "244934769",
+      "url": "https://www.goodreads.com/book/show/244934769-the-land-and-its-people",
+      "label": "The Land and Its People by David Sedaris",
+      "categories": [
+        "Nonfiction"
+      ]
+    },
+    {
+      "book_id": "247255488",
+      "url": "https://www.goodreads.com/book/show/247255488-the-american-way-of-killing",
+      "label": "The American Way of Killing by Malcolm Gladwell",
+      "categories": [
+        "Nonfiction"
+      ]
+    },
+    {
+      "book_id": "246927894",
+      "url": "https://www.goodreads.com/book/show/246927894-crossing-the-wine-dark-sea",
+      "label": "Crossing the Wine-Dark Sea by Emily Wilson",
+      "categories": [
+        "Nonfiction"
+      ]
+    },
+    {
+      "book_id": "243319478",
+      "url": "https://www.goodreads.com/book/show/243319478-biological-war",
+      "label": "Biological War by Annie Jacobsen",
+      "categories": [
+        "Nonfiction"
+      ]
+    },
+    {
+      "book_id": "250673180",
+      "url": "https://www.goodreads.com/book/show/250673180-regime-change",
+      "label": "Regime Change by Maggie Haberman",
+      "categories": [
+        "Nonfiction"
+      ]
+    },
+    {
+      "book_id": "245083585",
+      "url": "https://www.goodreads.com/book/show/245083585-end-times-fascism",
+      "label": "End Times Fascism by Naomi Klein",
+      "categories": [
+        "Nonfiction"
+      ]
+    },
+    {
+      "book_id": "241638260",
+      "url": "https://www.goodreads.com/book/show/241638260-make-believe",
+      "label": "Make Believe by Mac Barnett",
+      "categories": [
+        "Nonfiction"
+      ]
+    },
+    {
+      "book_id": "244382759",
+      "url": "https://www.goodreads.com/book/show/244382759-the-nerd-reich",
+      "label": "The Nerd Reich by Gil Duran",
+      "categories": [
+        "Nonfiction"
+      ]
+    },
+    {
+      "book_id": "248286094",
+      "url": "https://www.goodreads.com/book/show/248286094-vibe",
+      "label": "Vibe by Adam  Grant",
+      "categories": [
+        "Nonfiction"
+      ]
+    },
+    {
+      "book_id": "214151287",
+      "url": "https://www.goodreads.com/book/show/214151287-protocols",
+      "label": "Protocols by Andrew D. Huberman",
+      "categories": [
+        "Nonfiction"
+      ]
+    },
+    {
+      "book_id": "242765263",
+      "url": "https://www.goodreads.com/book/show/242765263-catch-the-devil",
+      "label": "Catch the Devil by Pamela Colloff",
+      "categories": [
+        "Nonfiction"
+      ]
+    },
+    {
+      "book_id": "246241224",
+      "url": "https://www.goodreads.com/book/show/246241224-the-vanishing-family",
+      "label": "The Vanishing Family by Robert Kolker",
+      "categories": [
+        "Nonfiction"
+      ]
+    },
+    {
+      "book_id": "248286566",
+      "url": "https://www.goodreads.com/book/show/248286566-the-castle",
+      "label": "The Castle by Jon Ronson",
+      "categories": [
+        "Nonfiction"
+      ]
+    },
+    {
+      "book_id": "241471051",
+      "url": "https://www.goodreads.com/book/show/241471051-a-world-appears",
+      "label": "A World Appears by Michael Pollan",
+      "categories": [
+        "Nonfiction"
+      ]
+    },
+    {
+      "book_id": "231108670",
+      "url": "https://www.goodreads.com/book/show/231108670-strangers",
+      "label": "Strangers: A Memoir of Marriage",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "246898078",
+      "url": "https://www.goodreads.com/book/show/246898078-this-is-me",
+      "label": "This Is Me by Hayden Panettiere",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "236066320",
+      "url": "https://www.goodreads.com/book/show/236066320-a-hymn-to-life",
+      "label": "A Hymn to Life by Gisèle Pelicot",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "239926949",
+      "url": "https://www.goodreads.com/book/show/239926949-dogs-boys-and-other-things-i-ve-cried-about",
+      "label": "Dogs, Boys, and Other Things I’ve Cried About by Isabel Klee",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "253864479",
+      "url": "https://www.goodreads.com/book/show/253864479-in-the-shadow-of-eight",
+      "label": "In the Shadow of Eight by Collin Gosselin",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "52545816",
+      "url": "https://www.goodreads.com/book/show/52545816-famesick",
+      "label": "Famesick by Lena Dunham",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "238286481",
+      "url": "https://www.goodreads.com/book/show/238286481-you-with-the-sad-eyes",
+      "label": "You With the Sad Eyes by Christina Applegate",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "251685176",
+      "url": "https://www.goodreads.com/book/show/251685176-swan-song",
+      "label": "Swan Song by Charles     Spencer",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "248079286",
+      "url": "https://www.goodreads.com/book/show/248079286-never-say-die",
+      "label": "Never Say Die by Ke Huy Quan",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "237138100",
+      "url": "https://www.goodreads.com/book/show/237138100-simply-more",
+      "label": "Simply More by Cynthia Erivo",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "244445769",
+      "url": "https://www.goodreads.com/book/show/244445769-ungrateful-immigrant-daughter",
+      "label": "Ungrateful Immigrant Daughter by Katya Suvorova",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "233608871",
+      "url": "https://www.goodreads.com/book/show/233608871-stripped-down",
+      "label": "Stripped Down by Bunnie Xo",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "248244974",
+      "url": "https://www.goodreads.com/book/show/248244974-an-unexpected-life",
+      "label": "An Unexpected Life by Gloria Steinem",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "247476700",
+      "url": "https://www.goodreads.com/book/show/247476700-plot-twist",
+      "label": "Plot Twist by Harlan Coben",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "233333691",
+      "url": "https://www.goodreads.com/book/show/233333691-homeschooled",
+      "label": "Homeschooled by Stefan Merrill Block",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "217223354",
+      "url": "https://www.goodreads.com/book/show/217223354-devout",
+      "label": "Devout by David Archuleta",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "243319819",
+      "url": "https://www.goodreads.com/book/show/243319819-all-that-s-unseen",
+      "label": "All That's Unseen by Emilee Hackney",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "244445064",
+      "url": "https://www.goodreads.com/book/show/244445064-the-make-believe",
+      "label": "The Make-Believe by Hannah   Murray",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "246244689",
+      "url": "https://www.goodreads.com/book/show/246244689-death-of-an-ordinary-man",
+      "label": "Death of an Ordinary Man by Sarah Perry",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "244671682",
+      "url": "https://www.goodreads.com/book/show/244671682-the-wound-is-where-the-light-enters",
+      "label": "The Wound Is Where the Light Enters by Chris          Young",
+      "categories": [
+        "Memoir"
+      ]
+    },
+    {
+      "book_id": "231127147",
+      "url": "https://www.goodreads.com/book/show/231127147-ain-t-nobody-s-fool",
+      "label": "Ain't Nobody's Fool: The Life and Times of Dolly Parton",
+      "categories": [
+        "History & Biography"
+      ]
+    },
+    {
+      "book_id": "245320630",
+      "url": "https://www.goodreads.com/book/show/245320630-the-museum-of-lost-things",
+      "label": "The Museum of Lost Things by Sam Kean",
+      "categories": [
+        "History & Biography"
+      ]
+    },
+    {
+      "book_id": "248337007",
+      "url": "https://www.goodreads.com/book/show/248337007-witchland",
+      "label": "Witchland by Marion Gibson",
+      "categories": [
+        "History & Biography"
+      ]
+    },
+    {
+      "book_id": "239053259",
+      "url": "https://www.goodreads.com/book/show/239053259-we-the-women",
+      "label": "We the Women by Norah O'Donnell",
+      "categories": [
+        "History & Biography"
+      ]
+    },
+    {
+      "book_id": "222376793",
+      "url": "https://www.goodreads.com/book/show/222376793-family-of-spies",
+      "label": "Family of Spies by Christine Kuehn",
+      "categories": [
+        "History & Biography"
+      ]
+    },
+    {
+      "book_id": "232207640",
+      "url": "https://www.goodreads.com/book/show/232207640-on-morrison",
+      "label": "On Morrison by Namwali Serpell",
+      "categories": [
+        "History & Biography"
+      ]
+    },
+    {
+      "book_id": "231127459",
+      "url": "https://www.goodreads.com/book/show/231127459-when-trees-testify",
+      "label": "When Trees Testify by Beronda L. Montgomery",
+      "categories": [
+        "History & Biography"
+      ]
+    },
+    {
+      "book_id": "235992561",
+      "url": "https://www.goodreads.com/book/show/235992561-this-land-is-your-land",
+      "label": "This Land Is Your Land by Beverly Gage",
+      "categories": [
+        "History & Biography"
+      ]
+    },
+    {
+      "book_id": "245645147",
+      "url": "https://www.goodreads.com/book/show/245645147-sleuth-hound",
+      "label": "Sleuth-Hound by Lindsey Fitzharris",
+      "categories": [
+        "History & Biography"
+      ]
+    },
+    {
+      "book_id": "246856614",
+      "url": "https://www.goodreads.com/book/show/246856614-live-laugh-love",
+      "label": "Live Laugh Love by Kristin Kobes Du Mez",
+      "categories": [
+        "History & Biography"
+      ]
+    },
+    {
+      "book_id": "245319186",
+      "url": "https://www.goodreads.com/book/show/245319186-redwood",
+      "label": "Redwood by Ben Macintyre",
+      "categories": [
+        "History & Biography"
+      ]
+    },
+    {
+      "book_id": "223362269",
+      "url": "https://www.goodreads.com/book/show/223362269-chain-of-ideas",
+      "label": "Chain of Ideas by Ibram X. Kendi",
+      "categories": [
+        "History & Biography"
+      ]
+    },
+    {
+      "book_id": "235629746",
+      "url": "https://www.goodreads.com/book/show/235629746-end-of-days",
+      "label": "End of Days by Chris Jennings",
+      "categories": [
+        "History & Biography"
+      ]
+    },
+    {
+      "book_id": "234352805",
+      "url": "https://www.goodreads.com/book/show/234352805-american-struggle",
+      "label": "American Struggle by Jon Meacham",
+      "categories": [
+        "History & Biography"
+      ]
+    },
+    {
+      "book_id": "235992948",
+      "url": "https://www.goodreads.com/book/show/235992948-this-vast-enterprise",
+      "label": "This Vast Enterprise by Craig Fehrman",
+      "categories": [
+        "History & Biography"
+      ]
+    },
+    {
+      "book_id": "246856645",
+      "url": "https://www.goodreads.com/book/show/246856645-the-rise-and-fall-of-the-artificial-state",
+      "label": "The Rise and Fall of the Artificial State by Jill Lepore",
+      "categories": [
+        "History & Biography"
+      ]
+    },
+    {
+      "book_id": "246235272",
+      "url": "https://www.goodreads.com/book/show/246235272-the-rush",
+      "label": "The Rush by Nathaniel Philbrick",
+      "categories": [
+        "History & Biography"
+      ]
+    },
+    {
+      "book_id": "248337446",
+      "url": "https://www.goodreads.com/book/show/248337446-american-scoundrel",
+      "label": "American Scoundrel by Kai Bird",
+      "categories": [
+        "History & Biography"
+      ]
+    },
+    {
+      "book_id": "241434373",
+      "url": "https://www.goodreads.com/book/show/241434373-the-infinity-machine",
+      "label": "The Infinity Machine by Sebastian Mallaby",
+      "categories": [
+        "History & Biography"
+      ]
+    },
+    {
+      "book_id": "246137497",
+      "url": "https://www.goodreads.com/book/show/246137497-the-savage-mind",
+      "label": "The Savage Mind by David Treuer",
+      "categories": [
+        "History & Biography"
+      ]
+    }
+  ],
+  "errors": [],
+  "discovered_unique_books": 283,
+  "finished_at": "2026-12-06T21:02:25.309558+00:00"
+}

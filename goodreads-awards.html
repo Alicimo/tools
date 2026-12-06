@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Goodreads Choice Awards</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="resources/tools.css">
+  <style>
+    .awards-content {
+      max-width: 760px;
+    }
+
+    .category-field {
+      max-width: 360px;
+      margin-bottom: 20px;
+    }
+
+    .awards-status, .rank {
+      color: var(--tool-muted);
+    }
+
+    .results {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      border-bottom: 1px solid var(--tool-border);
+    }
+
+    .result {
+      display: grid;
+      gap: 4px;
+      padding: 12px 0;
+      border-top: 1px solid var(--tool-border);
+      overflow-wrap: anywhere;
+    }
+
+    .rank, .votes {
+      font-size: 14px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .winner {
+      color: var(--tool-success);
+      font-weight: 600;
+    }
+
+    #source {
+      margin-top: 16px;
+    }
+
+    @media (max-width: 559px) {
+      .rank:empty {
+        display: none;
+      }
+    }
+
+    @media (min-width: 560px) {
+      .result {
+        grid-template-columns: 72px minmax(0, 1fr) max-content;
+        align-items: baseline;
+        gap: 16px;
+      }
+
+      .votes {
+        text-align: right;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="tool-nav" aria-label="Tools">
+    <a class="tool-brand" href="index.html">Personal tools</a>
+    <a class="tool-home" href="index.html">All tools</a>
+  </nav>
+  <main class="tool-shell">
+    <div class="awards-content">
+      <h1>Goodreads Choice Awards</h1>
+      <p>Browse nominees by category and see how many votes each book received.</p>
+      <div class="category-field field-row-stacked">
+        <label for="category">Category</label>
+        <select id="category" aria-controls="results" disabled></select>
+      </div>
+      <p id="snapshot-status" class="awards-status" hidden></p>
+      <p id="results-status" class="awards-status" role="status">Loading award results…</p>
+      <ol id="results" class="results" aria-label="Nominees" role="list" hidden></ol>
+      <p id="source" hidden><a>View category results on Goodreads</a></p>
+    </div>
+  </main>
+  <script>
+    const categorySelect = document.querySelector('#category')
+    const snapshotStatus = document.querySelector('#snapshot-status')
+    const resultsStatus = document.querySelector('#results-status')
+    const results = document.querySelector('#results')
+    const source = document.querySelector('#source')
+    const numberFormat = new Intl.NumberFormat('en')
+    let categories = []
+    let books = new Map()
+
+    function goodreadsUrl(value, path) {
+      try {
+        const url = new URL(value)
+        const isGoodreads = ['goodreads.com', 'www.goodreads.com'].includes(url.hostname)
+        if (url.protocol === 'https:' && isGoodreads && url.pathname.startsWith(path)) {
+          return url.href
+        }
+      } catch {
+        return null
+      }
+      return null
+    }
+
+    function hasVotes(entry) {
+      return Number.isSafeInteger(entry.votes) && entry.votes >= 0
+    }
+
+    function renderCategory() {
+      const category = categories[categorySelect.value]
+      const partial = category.results.some(entry => !hasVotes(entry))
+      resultsStatus.textContent = partial
+        ? 'Partial results. Some vote counts are unavailable.'
+        : ''
+      resultsStatus.hidden = !partial
+      const sourceUrl = goodreadsUrl(category.url, '/choiceawards/')
+      source.hidden = !sourceUrl
+      if (sourceUrl) source.querySelector('a').href = sourceUrl
+
+      const rows = category.results.map(entry => {
+        const book = books.get(entry.book_id)
+        const bookUrl = goodreadsUrl(book?.url, '/book/show/')
+        const row = document.createElement('li')
+        row.className = 'result'
+
+        const rank = document.createElement('span')
+        rank.className = entry.winner ? 'rank winner' : 'rank'
+        if (entry.winner) rank.textContent = 'Winner'
+        else if (!partial && entry.rank) rank.textContent = `#${entry.rank}`
+
+        const title = document.createElement(bookUrl ? 'a' : 'span')
+        title.textContent = book?.title || book?.label || 'Title unavailable'
+        if (bookUrl) title.href = bookUrl
+
+        const votes = document.createElement('span')
+        votes.className = 'votes'
+        const unit = entry.votes === 1 ? 'vote' : 'votes'
+        votes.textContent = hasVotes(entry)
+          ? `${numberFormat.format(entry.votes)} ${unit}`
+          : 'Votes unavailable'
+        row.append(rank, title, votes)
+        return row
+      })
+      results.replaceChildren(...rows)
+      results.hidden = false
+    }
+
+    async function loadResults() {
+      try {
+        const response = await fetch('resources/goodreads-awards-2026.json', { cache: 'no-store' })
+        if (!response.ok) throw new Error(`Failed to load award results (${response.status})`)
+        const snapshot = await response.json()
+        if (!Array.isArray(snapshot.categories) || !Array.isArray(snapshot.books)) {
+          throw new Error('Invalid award results snapshot')
+        }
+        categories = snapshot.categories.filter(category =>
+          Array.isArray(category?.results) && category.results.length
+        )
+        if (!categories.length) {
+          resultsStatus.textContent = 'No ranked results are available in this snapshot.'
+          return
+        }
+        books = new Map(snapshot.books.map(book => [book.book_id, book]))
+        if (snapshot.sample) {
+          snapshotStatus.textContent = 'Sample data with fictional nominees and vote counts.'
+          snapshotStatus.hidden = false
+        } else if (snapshot.complete === false) {
+          snapshotStatus.textContent = 'This snapshot is incomplete.'
+          snapshotStatus.hidden = false
+        }
+        categorySelect.replaceChildren(...categories.map((category, index) =>
+          new Option(category.name, index)
+        ))
+        categorySelect.disabled = false
+        renderCategory()
+      } catch (error) {
+        console.error(error)
+        categorySelect.disabled = true
+        resultsStatus.textContent = 'Unable to load the local award results.'
+        resultsStatus.hidden = false
+      }
+    }
+
+    categorySelect.addEventListener('change', renderCategory)
+    loadResults()
+  </script>
+</body>
+</html>
