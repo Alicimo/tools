@@ -20,8 +20,11 @@
       margin-bottom: 8px;
     }
 
-    .interval-field {
-      max-width: 14rem;
+    .test-fields {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+      max-width: 28rem;
+      gap: 12px;
     }
 
     .cue-option {
@@ -80,13 +83,22 @@
 
     <fieldset class="test-settings">
       <legend>Test settings</legend>
-      <div class="field-row-stacked interval-field">
-        <label for="interval">Switch interval</label>
-        <select id="interval">
-          <option value="15">15 seconds</option>
-          <option value="30">30 seconds</option>
-          <option value="60">60 seconds</option>
-        </select>
+      <div class="test-fields">
+        <div class="field-row-stacked">
+          <label for="mode">Playback mode</label>
+          <select id="mode" aria-describedby="mode-help">
+            <option value="premixed">Premixed audio</option>
+            <option value="live">Live Web Audio</option>
+          </select>
+        </div>
+        <div class="field-row-stacked">
+          <label for="interval">Switch interval</label>
+          <select id="interval">
+            <option value="15">15 seconds</option>
+            <option value="30">30 seconds</option>
+            <option value="60">60 seconds</option>
+          </select>
+        </div>
       </div>
       <label class="cue-option">
         <input type="checkbox" id="cue" checked>
@@ -94,15 +106,20 @@
       </label>
     </fieldset>
 
+    <p id="mode-help">
+      Premixed audio plays one six-minute track with the crossfades and cues already in it.
+      Live Web Audio uses a timer to switch between the loops.
+    </p>
     <p>
-      Set a comfortable volume, start the test, then lock your phone for at least five minutes.
-      Listen for regular changes. After unlocking, check the log for timer delays.
+      Start the test at a comfortable volume, then lock your phone for five minutes.
+      Listen for regular changes and check the timing log after unlocking.
     </p>
     <div class="field-row test-actions">
       <button type="button" id="start" class="primary">Start test</button>
       <button type="button" id="stop" disabled>Stop</button>
     </div>
     <p id="status" class="test-status" role="status">Ready</p>
+    <audio id="mix-player"></audio>
 
     <section class="test-results" aria-labelledby="log-heading">
       <h2 id="log-heading">Timing log</h2>
@@ -111,16 +128,25 @@
   </main>
 
   <script>
+    const modeInput = document.querySelector('#mode')
     const intervalInput = document.querySelector('#interval')
     const cueInput = document.querySelector('#cue')
     const startButton = document.querySelector('#start')
     const stopButton = document.querySelector('#stop')
     const status = document.querySelector('#status')
     const logOutput = document.querySelector('#log')
+    const mixPlayer = document.querySelector('#mix-player')
     const AudioContextClass = window.AudioContext || window.webkitAudioContext
     const fadeSeconds = 2
+    const loopSeconds = 4
+    const mixSeconds = 6 * 60
+    const tracks = [{ frequency: 165, beat: 0.5 }, { frequency: 330, beat: 0.25 }]
+    const cueFrequencies = [700, 850, 1000]
 
     let audioContext
+    let mixUrl
+    let previousSessionType
+    let hiddenAt
     let gains = []
     let timer
     let nextSwitch
@@ -133,28 +159,23 @@
       logOutput.textContent = logEntries
     }
 
-    function createLoop(context, frequency, beat) {
-      const sampleRate = context.sampleRate
-      const duration = 4
-      const buffer = context.createBuffer(1, sampleRate * duration, sampleRate)
-      const samples = buffer.getChannelData(0)
-
+    function fillLoop(samples, sampleRate, { frequency, beat }) {
       for (let i = 0; i < samples.length; i++) {
         const time = i / sampleRate
         const beatTime = time % beat
         const envelope = Math.min(1, beatTime / 0.025) * Math.exp(-beatTime * 4)
-        const edge = Math.min(1, time / 0.02, (duration - time) / 0.02)
+        const edge = Math.min(1, time / 0.02, (loopSeconds - time) / 0.02)
         const angle = 2 * Math.PI * frequency * time
         samples[i] = 0.13 * edge * envelope * (Math.sin(angle) + 0.35 * Math.sin(angle * 1.5))
       }
-
-      return buffer
     }
 
-    function startTrack(context, frequency, beat, volume) {
+    function startTrack(context, sound, volume) {
       const track = context.createBufferSource()
       const gain = context.createGain()
-      track.buffer = createLoop(context, frequency, beat)
+      const sampleRate = context.sampleRate
+      track.buffer = context.createBuffer(1, sampleRate * loopSeconds, sampleRate)
+      fillLoop(track.buffer.getChannelData(0), sampleRate, sound)
       track.loop = true
       gain.gain.value = volume
       track.connect(gain).connect(context.destination)
@@ -163,18 +184,94 @@
     }
 
     function playCue(context, time) {
-      for (let i = 0; i < 3; i++) {
+      cueFrequencies.forEach((frequency, i) => {
         const oscillator = context.createOscillator()
         const gain = context.createGain()
         const start = time + i * 0.18
-        oscillator.frequency.value = 700 + i * 150
+        oscillator.frequency.value = frequency
         oscillator.connect(gain).connect(context.destination)
         gain.gain.setValueAtTime(0, start)
         gain.gain.linearRampToValueAtTime(0.09, start + 0.02)
         gain.gain.linearRampToValueAtTime(0, start + 0.13)
         oscillator.start(start)
         oscillator.stop(start + 0.14)
+      })
+    }
+
+    function createMix(interval, withCue) {
+      const sampleRate = 16000
+      const sampleCount = sampleRate * mixSeconds
+      const intervalSamples = sampleRate * interval
+      const dataBytes = sampleCount * 2
+      const wav = new DataView(new ArrayBuffer(44 + dataBytes))
+      const bytes = new Uint8Array(wav.buffer)
+      const encoder = new TextEncoder()
+
+      // RIFF/WAVE header for mono, 16-bit PCM.
+      bytes.set(encoder.encode('RIFF'), 0)
+      wav.setUint32(4, 36 + dataBytes, true)
+      bytes.set(encoder.encode('WAVEfmt '), 8)
+      wav.setUint32(16, 16, true)
+      wav.setUint16(20, 1, true)
+      wav.setUint16(22, 1, true)
+      wav.setUint32(24, sampleRate, true)
+      wav.setUint32(28, sampleRate * 2, true)
+      wav.setUint16(32, 2, true)
+      wav.setUint16(34, 16, true)
+      bytes.set(encoder.encode('data'), 36)
+      wav.setUint32(40, dataBytes, true)
+
+      const loops = tracks.map(track => {
+        const samples = new Float32Array(sampleRate * loopSeconds)
+        fillLoop(samples, sampleRate, track)
+        return samples
+      })
+      const fade = new Float32Array(sampleRate * (fadeSeconds + 1.3))
+      const cue = new Float32Array(fade.length)
+
+      for (let i = 0; i < fade.length; i++) {
+        const time = i / sampleRate
+        const afterFade = time - fadeSeconds
+        fade[i] = Math.min(1, time / fadeSeconds)
+        if (withCue && afterFade >= 0) {
+          // Match the live cue's ducking ramp, hold, and recovery.
+          fade[i] = 1 - 0.8 * Math.min(1, afterFade / 0.2, (1.3 - afterFade) / 0.4)
+        }
       }
+
+      if (withCue) {
+        cueFrequencies.forEach((frequency, i) => {
+          const start = Math.round((fadeSeconds + 0.2 + i * 0.18) * sampleRate)
+          for (let j = 0; j < 0.13 * sampleRate; j++) {
+            const time = j / sampleRate
+            const envelope = Math.min(time / 0.02, (0.13 - time) / 0.11)
+            cue[start + j] = 0.09 * envelope * Math.sin(2 * Math.PI * frequency * time)
+          }
+        })
+      }
+
+      const endFadeSamples = 0.02 * sampleRate
+      for (let start = 0; start < sampleCount; start += intervalSamples) {
+        const incoming = Math.floor(start / intervalSamples) % 2
+        const current = loops[incoming]
+        const previous = loops[1 - incoming]
+
+        const end = Math.min(start + intervalSamples, sampleCount)
+        for (let i = start; i < end; i++) {
+          const offset = i - start
+          const frame = i % current.length
+          let sample = current[frame]
+          if (start > 0 && offset < fade.length) {
+            sample *= fade[offset]
+            if (offset < fadeSeconds * sampleRate) sample += previous[frame] * (1 - fade[offset])
+            sample += cue[offset]
+          }
+          const endFade = Math.min(1, (sampleCount - 1 - i) / endFadeSamples)
+          wav.setInt16(44 + i * 2, Math.round(sample * endFade * 32767), true)
+        }
+      }
+
+      return new Blob([bytes], { type: 'audio/wav' })
     }
 
     function tick() {
@@ -211,6 +308,8 @@
       startButton.disabled = running
       stopButton.disabled = !running
       intervalInput.disabled = running
+      modeInput.disabled = running
+      cueInput.disabled = running && modeInput.value === 'premixed'
     }
 
     async function releaseAudio() {
@@ -218,6 +317,27 @@
       audioContext = undefined
       clearInterval(timer)
       gains = []
+      hiddenAt = undefined
+
+      if (mixUrl) {
+        const url = mixUrl
+        mixUrl = undefined
+        mixPlayer.pause()
+        mixPlayer.removeAttribute('src')
+        mixPlayer.load()
+        URL.revokeObjectURL(url)
+      }
+
+      if (previousSessionType !== undefined) {
+        const type = previousSessionType
+        previousSessionType = undefined
+        try {
+          navigator.audioSession.type = type
+        } catch (error) {
+          log(`Could not restore audio session: ${error.message}`)
+        }
+      }
+
       setRunning(false)
 
       if (context && context.state !== 'closed') {
@@ -229,8 +349,38 @@
       }
     }
 
-    async function startTest() {
-      setRunning(true)
+    async function startMix() {
+      status.textContent = 'Preparing audio…'
+      const interval = Number(intervalInput.value)
+      let url
+
+      try {
+        url = URL.createObjectURL(createMix(interval, cueInput.checked))
+        mixUrl = url
+        mixPlayer.src = url
+
+        if (navigator.audioSession) {
+          try {
+            const type = navigator.audioSession.type
+            navigator.audioSession.type = 'playback'
+            previousSessionType = type
+          } catch (error) {
+            log(`Could not set audio session to playback: ${error.message}`)
+          }
+        }
+
+        await mixPlayer.play()
+        if (mixUrl !== url) return
+        log(`Started premixed audio with a ${interval}-second switch interval`)
+      } catch (error) {
+        if (mixUrl !== url) return
+        status.textContent = 'Could not play premixed audio'
+        log(error.message)
+        await releaseAudio()
+      }
+    }
+
+    async function startLiveAudio() {
       status.textContent = 'Starting audio…'
       let context
 
@@ -243,14 +393,11 @@
 
         period = Number(intervalInput.value) * 1000
         phase = 0
-        gains = [
-          startTrack(context, 165, 0.5, 1),
-          startTrack(context, 330, 0.25, 0)
-        ]
+        gains = tracks.map((track, index) => startTrack(context, track, 1 - index))
         nextSwitch = performance.now() + period
         timer = setInterval(tick, 100)
         status.textContent = 'WALK'
-        log(`Started with a ${period / 1000}-second interval`)
+        log(`Started live Web Audio with a ${period / 1000}-second switch interval`)
         context.addEventListener('statechange', () => log(`Audio context: ${context.state}`))
       } catch (error) {
         if (audioContext !== context) return
@@ -260,15 +407,64 @@
       }
     }
 
+    function startTest() {
+      setRunning(true)
+      if (modeInput.value === 'premixed') return startMix()
+      return startLiveAudio()
+    }
+
     async function stopTest() {
+      if (mixUrl) log(`Premixed audio stopped at ${mixPlayer.currentTime.toFixed(1)} s`)
       status.textContent = 'Stopped'
       log('Stopped')
       await releaseAudio()
     }
 
+    function logVisibilityChange() {
+      const visibility = document.visibilityState
+      if (!mixUrl) {
+        log(`Page ${visibility}`)
+        return
+      }
+
+      const position = mixPlayer.currentTime
+      const now = Date.now()
+      if (visibility === 'hidden') {
+        hiddenAt = { position, time: now }
+      } else if (hiddenAt) {
+        const elapsed = (now - hiddenAt.time) / 1000
+        const played = position - hiddenAt.position
+        log(`While hidden: audio advanced ${played.toFixed(1)} s over ${elapsed.toFixed(1)} s`)
+        hiddenAt = undefined
+      }
+
+      log(`Page ${visibility} at audio position ${position.toFixed(1)} s`)
+    }
+
     startButton.addEventListener('click', startTest)
     stopButton.addEventListener('click', stopTest)
-    document.addEventListener('visibilitychange', () => log(`Page ${document.visibilityState}`))
+    mixPlayer.addEventListener('playing', () => {
+      if (mixUrl && !mixPlayer.paused) status.textContent = 'Playing premixed audio'
+    })
+    mixPlayer.addEventListener('pause', () => {
+      if (mixUrl && mixPlayer.paused && !mixPlayer.ended) {
+        status.textContent = 'Premixed audio paused'
+        log(`Premixed audio paused at ${mixPlayer.currentTime.toFixed(1)} s`)
+      }
+    })
+    mixPlayer.addEventListener('ended', () => {
+      if (!mixUrl || !mixPlayer.ended) return
+      status.textContent = 'Test finished'
+      log('Premixed audio reached the end of the six-minute track')
+      releaseAudio()
+    })
+    mixPlayer.addEventListener('error', () => {
+      if (!mixUrl || !mixPlayer.error) return
+      status.textContent = 'Could not play premixed audio'
+      log(mixPlayer.error.message || 'The browser reported a media playback error.')
+      releaseAudio()
+    })
+    document.addEventListener('visibilitychange', logVisibilityChange)
   </script>
 </body>
 </html>
