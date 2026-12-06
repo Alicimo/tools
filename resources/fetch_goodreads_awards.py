@@ -14,12 +14,13 @@ Install dependencies:
     pip install requests beautifulsoup4
 
 Run:
-    uv run resources/fetch_goodreads_awards.py --skip-book-details
+    uv run resources/fetch_goodreads_awards.py
+
+Rerun with the same output path to reuse complete book details.
 
 Optional browser mode (renders JavaScript; does not bypass bot checks):
-    pip install playwright
-    python -m playwright install chromium
-    python resources/fetch_goodreads_awards.py --browser
+    uv run --with playwright playwright install chromium
+    uv run --with playwright resources/fetch_goodreads_awards.py --browser --login
 
 Collects the nominees actually displayed on each category page, which may
 differ from the original opening-round nominations.
@@ -42,6 +43,7 @@ from urllib3.util.retry import Retry
 
 DEFAULT_URL = "https://www.goodreads.com/choiceawards/best-books-2026"
 DEFAULT_OUTPUT = Path(__file__).with_name("goodreads-awards-2026.json")
+BOOK_TEXT_FIELDS = ("title", "author", "synopsis", "fetched_at")
 
 
 def now():
@@ -280,6 +282,24 @@ def parse_book(html, url):
     return result
 
 
+class ExportPaused(RuntimeError):
+    """The source requested a pause in automated fetching."""
+
+
+def check_access(status, headers, html=""):
+    if status == 429:
+        retry_after = headers.get("retry-after")
+        wait = f" Retry-After: {retry_after}." if retry_after else ""
+        raise ExportPaused(f"Goodreads is rate limiting requests.{wait}")
+    if (
+        status == 202
+        or headers.get("x-amzn-waf-action") in {"challenge", "captcha"}
+        or "AwsWafIntegration" in html
+        or "<title>Just a moment" in html
+    ):
+        raise ExportPaused("Goodreads requested browser verification.")
+
+
 class Fetcher:
     def __init__(self, delay, use_browser=False):
         self.delay = delay
@@ -294,6 +314,7 @@ class Fetcher:
             backoff_factor=2,
             status_forcelist=[429, 500, 502, 503, 504],
             respect_retry_after_header=True,
+            raise_on_status=False,
         )
         self.session.mount("https://", HTTPAdapter(max_retries=retries))
 
@@ -306,8 +327,13 @@ class Fetcher:
                     "python -m playwright install chromium"
                 ) from exc
             self.playwright = sync_playwright().start()
-            self.browser = self.playwright.chromium.launch(headless=False)
+            self.browser = self.playwright.chromium.launch(headless=False, chromium_sandbox=True)
             self.page = self.browser.new_page()
+
+    def wait_for_login(self):
+        self.page.goto("https://www.goodreads.com/user/sign_in",
+                       wait_until="domcontentloaded", timeout=60000)
+        input("Sign in to Goodreads in the opened browser, then press Enter here to continue. ")
 
     def get(self, url):
         time.sleep(max(0, self.delay - (time.monotonic() - self.last_request)))
@@ -317,28 +343,23 @@ class Fetcher:
             response = self.page.goto(
                 url, wait_until="domcontentloaded", timeout=60000
             )
+            if response:
+                check_access(response.status, response.headers, self.page.content())
+                if response.status >= 400:
+                    raise RuntimeError(f"HTTP {response.status}: {url}")
             self.page.wait_for_selector(
                 "h1, .pollContents", state="attached", timeout=60000
             )
-            if response and response.status >= 400:
-                raise RuntimeError(f"HTTP {response.status}: {url}")
             html = self.page.content()
+            check_access(None, {}, html)
         else:
             response = self.session.get(url, timeout=45)
-            response.raise_for_status()
-            if response.status_code == 202:
-                raise RuntimeError(
-                    "Goodreads returned a browser verification challenge. "
-                    "Try --browser; access may still be blocked."
-                )
             html = response.text
+            check_access(response.status_code, response.headers, html)
+            response.raise_for_status()
 
-        if (
-            not html.strip()
-            or "AwsWafIntegration" in html
-            or "<title>Just a moment" in html
-        ):
-            raise RuntimeError("Goodreads returned an empty page or bot check.")
+        if not html.strip():
+            raise RuntimeError("Goodreads returned an empty page.")
         return html
 
     def close(self):
@@ -359,18 +380,65 @@ def save(path, document):
     temporary.replace(path)
 
 
+def load_snapshot(path):
+    try:
+        document = json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return None
+    except (OSError, ValueError) as exc:
+        print(f"Unable to read existing snapshot: {exc}", file=sys.stderr)
+        return None
+    if isinstance(document, dict) and isinstance(document.get("books"), list):
+        return document
+    return None
+
+
+def get_cached_details(snapshot, source_url):
+    if not snapshot or snapshot.get("source_url") != source_url:
+        return {}
+    cached = {}
+    for book in snapshot["books"]:
+        if not isinstance(book, dict) or not isinstance(book.get("book_id"), str):
+            continue
+        if not all(
+            isinstance(book.get(field), str) and book[field].strip() for field in BOOK_TEXT_FIELDS
+        ):
+            continue
+        stars = book.get("stars")
+        ratings_count = book.get("ratings_count")
+        if type(stars) not in (int, float) or not 0 <= stars <= 5:
+            continue
+        if type(ratings_count) is not int or ratings_count < 0:
+            continue
+        cached[book["book_id"]] = {
+            **{field: book[field] for field in BOOK_TEXT_FIELDS},
+            "stars": stars,
+            "ratings_count": ratings_count,
+        }
+    return cached
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--url", default=DEFAULT_URL)
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     parser.add_argument("--delay", type=float, default=2.0)
     parser.add_argument("--browser", action="store_true")
+    parser.add_argument("--login", action="store_true",
+                        help="Wait for manual Goodreads sign-in before fetching in browser mode.")
     parser.add_argument("--skip-book-details", action="store_true",
                         help="Use category-page labels and omit separate book-page requests.")
     args = parser.parse_args()
     if args.delay < 0:
         parser.error("--delay must be nonnegative")
+    if args.login and not args.browser:
+        parser.error("--login requires --browser")
+    if args.login and not sys.stdin.isatty():
+        parser.error("--login requires an interactive terminal")
 
+    previous_snapshot = load_snapshot(args.output)
+    cached_details = get_cached_details(previous_snapshot, args.url)
+    can_save = previous_snapshot is None
     document = {
         "source_url": args.url,
         "started_at": now(),
@@ -383,6 +451,8 @@ def main():
     fetcher = None
     try:
         fetcher = Fetcher(args.delay, args.browser)
+        if args.login:
+            fetcher.wait_for_login()
         categories = find_categories(fetcher.get(args.url), args.url)
         all_books = {}
 
@@ -413,27 +483,40 @@ def main():
                             "url": nominee["url"],
                             "label": nominee["label"],
                             "categories": [],
+                            **cached_details.get(identifier, {}),
                         }
                         document["books"].append(all_books[identifier])
                     entry = all_books[identifier]
                     entry["label"] = entry["label"] or nominee["label"]
                     entry["categories"].append(name)
+            except ExportPaused:
+                raise
             except Exception as exc:
                 document["errors"].append({
                     "stage": "category", "url": url, "error": str(exc)
                 })
-            save(args.output, document)
+
+        if previous_snapshot is not None and document["errors"]:
+            raise RuntimeError("Category refresh was incomplete.")
 
         document["discovered_unique_books"] = len(all_books)
+        can_save = True
+        save(args.output, document)
+        reused = len(all_books.keys() & cached_details.keys())
+        print(f"Reused details for {reused} of {len(all_books)} books.", file=sys.stderr)
         if not args.skip_book_details:
-            for index, entry in enumerate(all_books.values(), 1):
+            pending = [entry for identifier, entry in all_books.items()
+                       if identifier not in cached_details]
+            for index, entry in enumerate(pending, 1):
                 print(
-                    f"Book {index}/{len(all_books)}: {entry['url']}",
+                    f"Book {index}/{len(pending)} without cached details: {entry['url']}",
                     file=sys.stderr,
                     flush=True,
                 )
                 try:
                     entry.update(parse_book(fetcher.get(entry["url"]), entry["url"]))
+                except ExportPaused:
+                    raise
                 except Exception as exc:
                     document["errors"].append({
                         "stage": "book", "url": entry["url"], "error": str(exc)
@@ -449,14 +532,20 @@ def main():
         document["errors"].append({"stage": "run", "error": str(exc)})
     finally:
         document["finished_at"] = now()
-        save(args.output, document)
         if fetcher:
             fetcher.close()
+        if can_save:
+            save(args.output, document)
 
-    print(
-        f"Saved {len(document['books'])} books and "
-        f"{len(document['errors'])} errors to {args.output}"
-    )
+    if can_save:
+        print(
+            f"Saved {len(document['books'])} books and "
+            f"{len(document['errors'])} errors to {args.output}"
+        )
+    else:
+        print(f"Kept existing snapshot at {args.output}.", file=sys.stderr)
+    for error in document["errors"]:
+        print(f"{error.get('url', error['stage'])}: {error['error']}", file=sys.stderr)
     return 0 if document["complete"] else 1
 
 

@@ -15,7 +15,7 @@
       margin-bottom: 20px;
     }
 
-    .awards-status, .rank {
+    .awards-status, .rank, .book-author, .book-ratings {
       color: var(--tool-muted);
     }
 
@@ -34,9 +34,25 @@
       overflow-wrap: anywhere;
     }
 
-    .rank, .votes {
+    .rank, .votes, .book-ratings {
       font-size: 14px;
       font-variant-numeric: tabular-nums;
+    }
+
+    .book-author, .book-ratings {
+      margin: 3px 0 0;
+    }
+
+    .synopsis summary {
+      min-height: 44px;
+      padding: 10px 0;
+      color: var(--tool-accent);
+      cursor: pointer;
+    }
+
+    .synopsis p {
+      margin: 0 0 8px;
+      white-space: pre-line;
     }
 
     .winner {
@@ -58,11 +74,15 @@
       .result {
         grid-template-columns: 72px minmax(0, 1fr) max-content;
         align-items: baseline;
-        gap: 16px;
+        gap: 4px 16px;
       }
 
       .votes {
         text-align: right;
+      }
+
+      .synopsis {
+        grid-column: 2 / -1;
       }
     }
   </style>
@@ -75,7 +95,7 @@
   <main class="tool-shell">
     <div class="awards-content">
       <h1>Goodreads Choice Awards</h1>
-      <p>Browse nominees by category and see how many votes each book received.</p>
+      <p>Browse award votes and book details by category.</p>
       <div class="category-field field-row-stacked">
         <label for="category">Category</label>
         <select id="category" aria-controls="results" disabled></select>
@@ -93,6 +113,7 @@
     const results = document.querySelector('#results')
     const source = document.querySelector('#source')
     const numberFormat = new Intl.NumberFormat('en')
+    const starFormat = new Intl.NumberFormat('en', { maximumFractionDigits: 2 })
     let categories = []
     let books = new Map()
 
@@ -113,6 +134,47 @@
       return Number.isSafeInteger(entry.votes) && entry.votes >= 0
     }
 
+    function renderBook(book) {
+      const metadata = document.createElement('div')
+      const bookUrl = goodreadsUrl(book?.url, '/book/show/')
+      const title = document.createElement(bookUrl ? 'a' : 'span')
+      title.textContent = book?.title || book?.label || 'Title unavailable'
+      if (bookUrl) title.href = bookUrl
+      metadata.append(title)
+
+      if (book?.author) {
+        const author = document.createElement('p')
+        author.className = 'book-author'
+        author.textContent = book.author
+        metadata.append(author)
+      }
+
+      const stats = []
+      if (Number.isFinite(book?.stars)) stats.push(`${starFormat.format(book.stars)} out of 5`)
+      if (Number.isSafeInteger(book?.ratings_count)) {
+        const label = book.ratings_count === 1 ? 'Goodreads rating' : 'Goodreads ratings'
+        stats.push(`${numberFormat.format(book.ratings_count)} ${label}`)
+      }
+      if (stats.length) {
+        const ratings = document.createElement('p')
+        ratings.className = 'book-ratings'
+        ratings.textContent = stats.join(' · ')
+        metadata.append(ratings)
+      }
+      return metadata
+    }
+
+    function renderSynopsis(text) {
+      const details = document.createElement('details')
+      details.className = 'synopsis'
+      const summary = document.createElement('summary')
+      summary.textContent = 'Synopsis'
+      const content = document.createElement('p')
+      content.textContent = text
+      details.append(summary, content)
+      return details
+    }
+
     function renderCategory() {
       const category = categories[categorySelect.value]
       const partial = category.results.some(entry => !hasVotes(entry))
@@ -126,7 +188,6 @@
 
       const rows = category.results.map(entry => {
         const book = books.get(entry.book_id)
-        const bookUrl = goodreadsUrl(book?.url, '/book/show/')
         const row = document.createElement('li')
         row.className = 'result'
 
@@ -135,17 +196,14 @@
         if (entry.winner) rank.textContent = 'Winner'
         else if (!partial && entry.rank) rank.textContent = `#${entry.rank}`
 
-        const title = document.createElement(bookUrl ? 'a' : 'span')
-        title.textContent = book?.title || book?.label || 'Title unavailable'
-        if (bookUrl) title.href = bookUrl
-
         const votes = document.createElement('span')
         votes.className = 'votes'
         const unit = entry.votes === 1 ? 'vote' : 'votes'
         votes.textContent = hasVotes(entry)
           ? `${numberFormat.format(entry.votes)} ${unit}`
           : 'Votes unavailable'
-        row.append(rank, title, votes)
+        row.append(rank, renderBook(book), votes)
+        if (book?.synopsis) row.append(renderSynopsis(book.synopsis))
         return row
       })
       results.replaceChildren(...rows)
@@ -172,7 +230,10 @@
           snapshotStatus.textContent = 'Sample data with fictional nominees and vote counts.'
           snapshotStatus.hidden = false
         } else if (snapshot.complete === false) {
-          snapshotStatus.textContent = 'This snapshot is incomplete.'
+          const detailedCount = snapshot.books.filter(book => book.synopsis).length
+          snapshotStatus.textContent = detailedCount > 0 && detailedCount < books.size
+            ? `This snapshot is incomplete. Book details are available for ${detailedCount} of ${books.size} nominees.`
+            : 'This snapshot is incomplete.'
           snapshotStatus.hidden = false
         }
         categorySelect.replaceChildren(...categories.map((category, index) =>
