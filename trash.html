@@ -131,13 +131,14 @@
   <main class="tool-shell">
     <div class="tool-content">
       <header class="app-header">
-      <div>
         <h1 class="app-title">Trash Collection Calendar</h1>
-        <div class="muted-note">
-          Loads a local <code>.ics</code> file and renders day-long collection events.
+        <p class="muted-note">
+          Kottingbrunn, zone 2 · <a href="https://gvabaden.at/fuer-die-bevoelkerung/abholtermine/">GVA Baden</a>
+        </p>
+        <div class="field-row" id="downloads">
+          <a class="button-link" href="resources/BN_Kottingbrunn_2_2027.ics" download>Download 2027 ICS</a>
+          <a class="button-link" href="resources/BN_Kottingbrunn_2_2026.ics" download>Download 2026 ICS</a>
         </div>
-      </div>
-
       </header>
 
     <div id="nextBanner" class="status-bar next-banner" role="alert">
@@ -177,10 +178,6 @@
   <script src="https://cdn.jsdelivr.net/npm/ical.js@1.5.0/build/ical.min.js"></script>
 
   <script>
-    /* * * ✅ Put your .ics file next to this HTML file and update this value if needed. * Example: "BN_Kottingbrunn_2_2026.ics" */
-
-    const ICS_URL = "resources/BN_Kottingbrunn_2_2026.ics";
-
     // --- Utilities ---
     function startOfLocalDay(d) {
       return new Date(d.getFullYear(), d.getMonth(), d.getDate());
@@ -231,7 +228,6 @@
       const vevents = comp.getAllSubcomponents("vevent") || [];
 
       const events = [];
-      const typeSet = new Set();
 
       for (const v of vevents) {
         const ev = new ICAL.Event(v);
@@ -264,27 +260,18 @@
           end.setDate(end.getDate() + 1);
         }
 
-        // Use summary as "collection type"
-        const collectionType = summary;
-        typeSet.add(collectionType);
-
+        const color = colorForType(summary)
         events.push({
-          title: collectionType,
+          title: summary,
           start: formatLocalDate(start), // YYYY-MM-DD for allDay (local)
           end: formatLocalDate(end),     // exclusive end for allDay (local)
           allDay: true,
-          backgroundColor: colorForType(collectionType),
-          borderColor: colorForType(collectionType),
-          extendedProps: {
-            collectionType
-          }
-        });
+          backgroundColor: color,
+          borderColor: color
+        })
       }
 
-      // Sort by start date ascending
-      events.sort((a, b) => (a.start < b.start ? -1 : a.start > b.start ? 1 : 0));
-
-      return { events, types: Array.from(typeSet).sort((a, b) => a.localeCompare(b)) };
+      return events
     }
 
     // --- Next collection banner ---
@@ -302,25 +289,25 @@
 
       const nextInfoEl = document.getElementById("nextInfo");
       if (!next) {
-        nextInfoEl.textContent = "No upcoming collections found in this ICS file.";
+        nextInfoEl.textContent = 'No upcoming collections in the loaded schedules.'
         return;
       }
 
       const [yy, mm, dd] = next.start.split("-").map(Number);
       const nextDay = new Date(yy, mm - 1, dd);
       const deltaDays = daysBetweenLocalDays(today, startOfLocalDay(nextDay));
-      const type = next.extendedProps?.collectionType || next.title || "Collection";
+      const types = events.filter(event => event.start === next.start).map(event => event.title)
 
       const when =
         nextDay.toLocaleDateString(undefined, { weekday: "long", year: "numeric", month: "long", day: "numeric" });
 
-      if (deltaDays === 0) {
-        nextInfoEl.innerHTML = `<span class="status-chip status-chip-success">Today</span> ${when} — <strong>${type}</strong>`;
-      } else if (deltaDays === 1) {
-        nextInfoEl.innerHTML = `<span class="status-chip status-chip-primary">In 1 day</span> ${when} — <strong>${type}</strong>`;
-      } else {
-        nextInfoEl.innerHTML = `<span class="status-chip status-chip-primary">In ${deltaDays} days</span> ${when} — <strong>${type}</strong>`;
-      }
+      const chip = document.createElement('span')
+      chip.className = 'status-chip'
+      if (deltaDays === 0) chip.classList.add('status-chip-success')
+      chip.textContent = deltaDays === 0 ? 'Today' : deltaDays === 1 ? 'In 1 day' : `In ${deltaDays} days`
+      const label = document.createElement('strong')
+      label.textContent = types.join(', ')
+      nextInfoEl.replaceChildren(chip, ` ${when} — `, label)
     }
 
     // --- Legend ---
@@ -388,33 +375,29 @@
       hideError();
       document.getElementById("nextInfo").textContent = "Loading…";
 
-      let icsText;
-      try {
-        const res = await fetch(ICS_URL, { cache: "no-store" });
-        if (!res.ok) throw new Error(`HTTP ${res.status} when fetching ${ICS_URL}`);
-        icsText = await res.text();
-      } catch (err) {
-        showError(
-          `Could not load "${ICS_URL}". ` +
-          `Make sure the ICS file is in the same folder as this HTML file and you are serving the folder via HTTP. ` +
-          `Details: ${err.message}`
-        );
-        document.getElementById("nextInfo").textContent = "Failed to load ICS.";
-        return;
+      // Combine the annual downloads for display only.
+      const events = []
+      const errors = []
+      for (const link of document.querySelectorAll('#downloads a[download]')) {
+        try {
+          const response = await fetch(link.href, { cache: 'no-store' })
+          if (!response.ok) throw new Error(`HTTP ${response.status}`)
+          events.push(...parseIcsToEvents(await response.text()))
+        } catch (error) {
+          errors.push(`Could not load ${link.getAttribute('href')} (${error.message}).`)
+        }
+      }
+      if (errors.length) showError(errors.join(' '))
+      if (!events.length) {
+        document.getElementById('nextInfo').textContent = 'No collection dates available.'
+        return
       }
 
-      let parsed;
-      try {
-        parsed = parseIcsToEvents(icsText);
-      } catch (err) {
-        showError(`Failed to parse ICS. Details: ${err.message}`);
-        document.getElementById("nextInfo").textContent = "Failed to parse ICS.";
-        return;
-      }
-
-      updateNextBanner(parsed.events);
-      renderLegend(parsed.types);
-      renderCalendar(parsed.events);
+      events.sort((a, b) => a.start.localeCompare(b.start))
+      const types = new Set(events.map(event => event.title))
+      updateNextBanner(events)
+      renderLegend([...types].sort())
+      renderCalendar(events)
     }
 
     // --- Wire up UI ---
