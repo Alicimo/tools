@@ -18,10 +18,12 @@ Common dev commands:
 - `open index.html` (macOS: open the catalog in the browser).
 - `open <tool>.html` (open a specific tool page).
 - `uv run resources/fetch_podcast.py --rss-url <url> --out resources/episodes.json` (refresh podcast dataset).
+- `python3 resources/fetch_bookwave_shelf.py /path/to/goodreads_library_export.csv` (refresh Bookwave's To Read matches with Python 3.9+). Keep the export outside the repo. Use `--rescan` to recheck cached hits and misses.
 
 Single-test equivalents:
 - No automated tests exist, so there is no single-test command.
 - For manual verification, open the specific HTML file in a browser.
+- For Bookwave, serve the repo and open `http://localhost:8000/bookwave.html`. Toggle To read, reload, and check that availability updates without title searches. See `resources/bookwave-shelf.md` for the snapshot check.
 
 ## HTML structure
 - Use `<!doctype html>` and a simple `<html lang="en">` layout.

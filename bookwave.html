@@ -79,11 +79,18 @@
       gap: 8px;
     }
 
+    .shelf-toggles {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0 16px;
+      margin-right: auto;
+    }
+
     .toggle {
       cursor: pointer;
       min-height: 44px;
       gap: 8px;
-      margin-right: auto;
     }
 
     .toggle input {
@@ -512,23 +519,32 @@
     @media (max-width: 440px) {
       .filters {
         display: grid;
-        grid-template-columns: 1fr auto;
+        grid-template-columns: 1fr auto auto;
         margin-block: 8px 14px;
       }
 
+      .shelf-toggles {
+        grid-column: 1 / -1;
+        margin: 0;
+      }
+
       #filter-toggle {
-        grid-row: 2;
+        grid-area: 2 / 1;
         justify-self: start;
       }
 
       #reset {
-        grid-area: 1 / 2;
-        justify-self: end;
+        grid-area: 2 / 2;
+        justify-self: start;
       }
 
       #sort {
-        grid-area: 2 / 2;
+        grid-area: 2 / 3;
         justify-self: end;
+      }
+
+      #sort .control svg:first-child {
+        display: none;
       }
 
       #options {
@@ -594,8 +610,9 @@
         display: none;
       }
 
-      .expand {
+      .data-table .expand {
         width: 32px;
+        padding-inline: 6px;
         color: var(--tool-muted);
       }
 
@@ -640,7 +657,7 @@
         display: contents;
       }
 
-      .toggle {
+      .shelf-toggles {
         margin-right: 6px;
       }
 
@@ -690,7 +707,12 @@
       <kbd aria-hidden="true">/</kbd>
     </label>
     <section class="filters" aria-label="Catalogue filters">
-      <label class="toggle"><input id="available" type="checkbox" checked>Available now</label>
+      <div class="shelf-toggles">
+        <label class="toggle"><input id="available" type="checkbox" checked>Available now</label>
+        <label class="toggle" title="Goodreads To Read shelf">
+          <input id="to-read" type="checkbox">To read
+        </label>
+      </div>
       <button id="filter-toggle" class="control" aria-expanded="false" aria-controls="options">
         <svg aria-hidden="true"><use href="#i-filter"/></svg>Filters
       </button>
@@ -760,6 +782,8 @@
     const PAGE_SIZE = 12
     const DEFAULT_FILTERS = {
       available: true,
+      toRead: false,
+      shelfSort: 'added',
       language: 'en',
       genre: '',
       duration: '',
@@ -902,20 +926,19 @@
         .trim()
     const names = (item, role) => (item.creators || []).filter((c) => c.role === role).map((c) => c.name)
 
-    function workKey(item) {
-      const author = names(item, 'Author')[0]
-      const narrators = names(item, 'Narrator').map(normalize).sort()
-      const languages = (item.languages || []).map((x) => x.id).sort()
-      if (!author || !normalize(item.title) || !narrators.length || !languages.length) {
-        return 'id:' + item.id
+    function workKey(work) {
+      const author = work.authors[0]
+      const narrators = work.narrators.map(normalize).sort()
+      const languages = work.languages.map((x) => x.id).sort()
+      if (!author || !normalize(work.title) || !narrators.length || !languages.length) {
+        return 'id:' + work.id
       }
       return JSON.stringify([
-        normalize(item.title),
+        normalize(work.title),
         normalize(author),
-        item.type?.id,
         languages,
         narrators,
-        normalize(item.edition).includes('abridged') && !normalize(item.edition).includes('unabridged')
+        normalize(work.edition).includes('abridged') && !normalize(work.edition).includes('unabridged')
       ])
     }
 
@@ -930,15 +953,22 @@
         subjects: item.subjects || [],
         series: series?.seriesName || item.series,
         position: series?.readingOrder,
-        language: item.languages?.[0]?.name,
+        languages: item.languages || [],
+        edition: item.edition,
         duration: item.formats?.find((f) => f.duration)?.duration,
         cover: item.covers?.cover150Wide?.href || item.covers?.cover300Wide?.href,
         description: item.description,
         publisher: item.publisher?.name,
-        published: item.publishDate?.slice(0, 10),
-        editions: new Set(),
-        rank: Infinity
+        published: item.publishDate?.slice(0, 10)
       }
+    }
+
+    function addEdition(works, edition, rank) {
+      const key = workKey(edition)
+      if (!works.has(key)) works.set(key, { ...edition, rank, editions: new Set() })
+      const work = works.get(key)
+      work.rank = Math.min(work.rank, rank)
+      work.editions.add(edition.id)
     }
 
     // A work can reappear on a later page with a different regional edition ID.
@@ -947,11 +977,7 @@
       items.forEach((item, index) => {
         if (!item || !item.id || item.type?.id !== 'audiobook' || item.isOwned === false) return
         const id = String(item.id)
-        const k = workKey(item)
-        if (!works.has(k)) works.set(k, book(item))
-        const work = works.get(k)
-        work.rank = Math.min(work.rank, (page - 1) * PAGE_SIZE + index)
-        work.editions.add(id)
+        addEdition(works, book(item), (page - 1) * PAGE_SIZE + index)
         holdings.get(key).set(id, holding(item))
         ids.push(id)
       })
@@ -967,14 +993,43 @@
         )
     }
 
-    function visibleWorks(works, holdings, availableOnly) {
-      return [...works.values()]
-        .filter((work) =>
-          [...holdings.values()].some((library) =>
-            copies(work, library).some((copy) => !availableOnly || copy.available)
-          )
-        )
-        .sort((a, b) => a.rank - b.rank)
+    function durationSeconds(work) {
+      if (!work.duration) return Infinity
+      return work.duration.split(':').reduce((seconds, value) => seconds * 60 + Number(value), 0)
+    }
+
+    function matchesShelfFilters(work, terms) {
+      if (filters.language && !work.languages.some(l => l.id === filters.language)) return false
+      if (filters.genre && !work.subjects.some(s => s.id === filters.genre)) return false
+      if (filters.audience && work.audience !== filters.audience) return false
+      if (filters.duration) {
+        const hours = durationSeconds(work) / 3600
+        const ranges = DURATIONS[filters.duration] || []
+        if (!ranges.some(range => {
+          const [low, high] = range.split('-')
+          return hours >= Number(low) && hours < (high ? Number(high) : Infinity)
+        })) return false
+      }
+      const text = normalize([work.title, work.subtitle, work.series, ...work.authors].join(' '))
+      return terms.every(term => text.includes(term))
+    }
+
+    function visibleWorks(libs) {
+      const terms = normalize($('#query').value).split(' ')
+      const books = [...works.values()].filter(work => {
+        if (filters.toRead && !matchesShelfFilters(work, terms)) return false
+        // Show metadata immediately while the first availability check is in flight.
+        if (filters.toRead && loading) return true
+        return libs.some(lib => copies(work, holdings.get(lib.key))
+          .some(copy => !filters.available || copy.available))
+      })
+      if (filters.toRead && filters.shelfSort === 'title') {
+        return books.sort((a, b) => a.title.localeCompare(b.title))
+      }
+      if (filters.toRead && filters.shelfSort === 'length') {
+        return books.sort((a, b) => durationSeconds(a) - durationSeconds(b))
+      }
+      return books.sort((a, b) => a.rank - b.rank)
     }
 
     // Browser interface
@@ -1033,15 +1088,19 @@
         }
       ],
       library: ['libraries', 'All libraries', {}],
+      shelfSort: ['sort', 'Sort', { added: 'Date added', title: 'Title', length: 'Length' }],
       sort: ['sort', 'Sort', { popular: 'Most popular', newest: 'Newest', relevance: 'Relevance' }]
     }
     function controls() {
       const focusedMenu = document.activeElement?.dataset.menu
       $('#lib-count').textContent = libraries.length
       $('#available').checked = filters.available
+      $('#to-read').checked = filters.toRead
       const changed = (key) => filters[key] !== DEFAULT_FILTERS[key]
+      const sortKey = filters.toRead ? 'shelfSort' : 'sort'
+      const options = ['genre', 'language', 'duration', 'audience', 'library']
       $('#reset').hidden =
-        !excluded.size && !Object.keys(DEFAULT_FILTERS).some(changed) && !$('#query').value
+        !excluded.size && ![...options, 'available', sortKey].some(changed) && !$('#query').value
       const control = (key) => {
         const [image, name, choices] = menus[key]
         const label =
@@ -1052,16 +1111,14 @@
         return `<button class="control ${on ? 'on' : ''}" data-menu="${key}" aria-label="${name}, ${esc(label)}" aria-expanded="false">
                 ${icon(image)}<span>${esc(label)}</span>${icon('down')}</button>`
       }
-      $('#options').innerHTML = Object.keys(menus)
-        .filter((k) => k !== 'sort')
-        .map(control)
-        .join('')
-      $('#sort').innerHTML = control('sort')
+      $('#options').innerHTML = options.map(control).join('')
+      $('#sort').innerHTML = control(sortKey)
       if (focusedMenu) $('[data-menu=' + focusedMenu + ']')?.focus({ preventScroll: true })
     }
     let facetRequest
     async function populateMenus() {
       facetRequest?.abort()
+      if (filters.toRead) return
       const request = new AbortController()
       facetRequest = request
       const selected = active()
@@ -1087,7 +1144,11 @@
         if (key === 'language') choices.push(['en', 'English'], ['de', 'German'])
         menus[key][2] = Object.fromEntries(choices)
       }
-      if (!$('#popover').matches(':popover-open')) controls()
+      updateMenuChoices()
+    }
+
+    function updateMenuChoices() {
+      if (!popup.matches(':popover-open')) controls()
       else if (['genre', 'language'].includes(popup.dataset.key)) {
         menuOptions()
         positionMenu()
@@ -1118,7 +1179,7 @@
       const choices = Object.entries(menus[key][2]).sort((a, b) =>
         key === 'genre' || key === 'language' ? a[1].localeCompare(b[1]) : 0
       )
-      if (key !== 'sort') {
+      if (key !== 'sort' && key !== 'shelfSort') {
         choices.unshift([
           '',
           {
@@ -1191,7 +1252,7 @@
         populateMenus()
       } else filters[key] = btn.dataset.value
       popup.hidePopover()
-      reload()
+      applyFilters()
       $('[data-menu=' + key + ']').focus({ preventScroll: true })
     })
     popup.addEventListener('change', (e) => {
@@ -1204,7 +1265,7 @@
       if (input.checked) excluded.delete(input.value)
       else excluded.add(input.value)
       populateMenus()
-      reload()
+      applyFilters()
       opener = $('[data-menu=library]')
       opener.setAttribute('aria-expanded', true)
       positionMenu()
@@ -1373,7 +1434,7 @@
     const mobile = window.matchMedia('(max-width: 760px)')
 
     function details(work, libs) {
-      const meta = [work.language, work.publisher, work.published].filter(Boolean).join(' · ')
+      const meta = [work.languages[0]?.name, work.publisher, work.published].filter(Boolean).join(' · ')
       const author = mobile.matches ? authorButton(work) : esc(work.authors.join(', '))
       const narration = work.narrators.length ? 'Read by ' + esc(work.narrators.join(', ')) : ''
       const links = libs
@@ -1462,19 +1523,22 @@
 
     // Catalogue state and pagination
     let works, holdings, nextPages, errors, pending, expanded, controller
+    let shelfError = false
     let loading,
       limited,
       lastCheck = 0
     function render() {
       const libs = active()
-      const books = visibleWorks(works, holdings, filters.available)
-      $('#count').textContent = loading && !books.length ? 'Searching…' : books.length + ' shown'
+      const books = visibleWorks(libs)
+      const checking = filters.toRead && loading
+      $('#count').textContent = checking ? 'Checking availability…'
+        : loading && !books.length ? 'Searching…' : books.length + ' shown'
       $('#refresh').classList.toggle('spinning', loading)
-      $('#alerts').innerHTML = errors.size
-        ? `<span>${[...errors]
-            .map(([key, message]) => esc(libraries.find((l) => l.key === key)?.name + ' · ' + message))
-            .join(' &nbsp; ')}</span>
-                <button class="link" data-retry>Retry</button>`
+      const alerts = libs.filter(lib => errors.has(lib.key))
+        .map(lib => esc(lib.name + ' · ' + errors.get(lib.key)))
+      if (shelfError) alerts.push('Couldn’t load the Goodreads shelf.')
+      $('#alerts').innerHTML = alerts.length
+        ? `<span>${alerts.join(' &nbsp; ')}</span><button class="link" data-retry>Retry</button>`
         : ''
       $('#columns').innerHTML =
         `<tr><th>Title</th><th class="writer">Author</th><th class="narrator">Narrator</th>
@@ -1506,7 +1570,7 @@
           ? '<p>No libraries selected</p><button class="primary" data-manage>Add a library</button>'
           : loading
             ? ''
-            : errors.size
+            : alerts.length
               ? '<p>Couldn’t load all results. Try again.</p>'
               : '<p>No matching audiobooks</p><button class="link" data-reset>Reset filters</button>'
       $('#more').hidden = !nextPages.size || (!books.length && loading)
@@ -1537,7 +1601,42 @@
         limited ||= page.limited
         for (const id of mergePage(works, holdings, page)) pending.add(id)
       })
-      if (pending.size && holdings.size > 1) {
+      await finishLoading(signal, holdings.size > 1)
+    }
+
+    async function loadShelf() {
+      const signal = controller.signal
+      loading = true
+      render()
+      try {
+        const editions = await get('resources/bookwave-shelf.json', signal)
+        if (signal.aborted) return
+        const genres = new Map()
+        const languages = new Map()
+        editions.forEach((edition, rank) => {
+          if (!/^\d+$/.test(edition.id) || !edition.title || !Array.isArray(edition.subjects)) {
+            throw new Error('Invalid shelf edition')
+          }
+          addEdition(works, edition, rank)
+          pending.add(edition.id)
+          for (const subject of edition.subjects) genres.set(subject.id, subject.name)
+          for (const language of edition.languages) languages.set(language.id, language.name)
+        })
+        menus.genre[2] = Object.fromEntries(genres)
+        menus.language[2] = Object.fromEntries(languages)
+        updateMenuChoices()
+      } catch (error) {
+        if (signal.aborted) return
+        console.error(error)
+        works.clear()
+        pending.clear()
+        shelfError = true
+      }
+      await finishLoading(signal, true)
+    }
+
+    async function finishLoading(signal, checkAvailability) {
+      if (pending.size && checkAvailability) {
         render()
         const ids = [...pending]
         // Keep requests small, including when a user adds many libraries.
@@ -1568,42 +1667,60 @@
 
     // Search and keyboard controls
     let debounce
+    function applyFilters() {
+      if (!filters.toRead || active().some(lib => !holdings.has(lib.key))) return reload()
+      expanded = null
+      save('filters', filters)
+      controls()
+      render()
+      if (!popup.matches(':popover-open')) window.scrollTo(0, 0)
+    }
+
     function reload() {
       clearTimeout(debounce)
       controller?.abort()
       controller = new AbortController()
       loading = limited = false
+      shelfError = false
       expanded = null
       works = new Map()
       holdings = new Map(active().map((lib) => [lib.key, new Map()]))
-      nextPages = new Map(active().map((lib) => [lib.key, 1]))
+      nextPages = new Map(filters.toRead ? [] : active().map(lib => [lib.key, 1]))
       errors = new Map()
       pending = new Set()
       save('filters', filters)
       controls()
       $('#catalogue').scrollTo(0, 0)
       if (!dialog.open && !popup.matches(':popover-open')) window.scrollTo(0, 0)
-      if (nextPages.size) loadPage()
-      else render()
+      if (!holdings.size) render()
+      else if (filters.toRead) loadShelf()
+      else loadPage()
     }
     function reset() {
-      Object.assign(filters, DEFAULT_FILTERS)
+      const { toRead, sort, shelfSort } = filters
+      Object.assign(filters, DEFAULT_FILTERS, toRead ? { toRead, sort } : { shelfSort })
       $('#query').value = ''
       excluded.clear()
       populateMenus()
-      reload()
+      applyFilters()
     }
     $('#query').addEventListener('input', () => {
+      if (filters.toRead) return applyFilters()
       clearTimeout(debounce)
       controller.abort()
       debounce = setTimeout(reload, 330)
     })
     $('#query').addEventListener('keydown', (e) => {
-      if (e.key === 'Enter') reload()
+      if (e.key === 'Enter') applyFilters()
     })
     $('#available').addEventListener('change', (e) => {
       filters.available = e.target.checked
+      applyFilters()
+    })
+    $('#to-read').addEventListener('change', (e) => {
+      filters.toRead = e.target.checked
       reload()
+      populateMenus()
     })
     $('#refresh').addEventListener('click', () => {
       reload()
@@ -1618,12 +1735,12 @@
       if (btn?.hasAttribute('data-retry')) return reload()
       if (btn?.dataset.genre) {
         filters.genre = btn.dataset.genre
-        return reload()
+        return applyFilters()
       }
       if (btn?.dataset.search) {
         $('#query').value = btn.dataset.search
-        filters.sort = 'relevance'
-        return reload()
+        if (!filters.toRead) filters.sort = 'relevance'
+        return applyFilters()
       }
       const id = e.target.closest('.book')?.dataset.id
       if (id) expand(id)

@@ -1,0 +1,4741 @@
+[
+  {
+    "id": "12047914",
+    "title": "There Is No Antimemetics Division",
+    "authors": [
+      "qntm"
+    ],
+    "narrators": [
+      "Rebecca Calder"
+    ],
+    "edition": "Unabridged",
+    "duration": "08:49:47",
+    "cover": "https://img2.od-cdn.com/ImageType-150/0211-1/{F9FFF4E3-6998-4A3B-A537-B2DB54A5206B}IMG150.JPG",
+    "publisher": "Cornerstone",
+    "published": "2025-11-11",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "38",
+        "name": "Horror"
+      },
+      {
+        "id": "80",
+        "name": "Science Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11842272",
+    "title": "Wolf Worm",
+    "authors": [
+      "T. Kingfisher"
+    ],
+    "narrators": [
+      "Mary Robinette Kowal"
+    ],
+    "edition": "Unabridged",
+    "duration": "09:14:25",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1493-1/{774EE90A-5571-4D07-AC96-D35BECC9D623}IMG150.JPG",
+    "publisher": "Macmillan Audio",
+    "published": "2026-03-24",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "38",
+        "name": "Horror"
+      },
+      {
+        "id": "115",
+        "name": "Historical Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "12251293",
+    "title": "Mad Mabel",
+    "authors": [
+      "Sally Hepworth"
+    ],
+    "narrators": [
+      "Hannah Fredrickson",
+      "Jenny Seedsman"
+    ],
+    "edition": "Unabridged",
+    "duration": "09:24:46",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1567-1/{A64AEDB1-C356-40A2-90FC-D1BB388E31E4}IMG150.JPG",
+    "publisher": "Pan Macmillan",
+    "published": "2026-07-09",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "57",
+        "name": "Mystery"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11918030",
+    "title": "Mad Mabel",
+    "subtitle": "A Novel",
+    "authors": [
+      "Sally Hepworth"
+    ],
+    "narrators": [
+      "Hannah Fredericksen",
+      "Jenny Seedsman"
+    ],
+    "edition": "Unabridged",
+    "duration": "09:19:40",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1493-1/{0BCD4CA1-ACA0-4D25-A9D5-3FF8B57F8962}IMG150.JPG",
+    "publisher": "Macmillan Audio",
+    "published": "2026-04-21",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "13098295",
+    "title": "Der Sohn des Oligarchen",
+    "subtitle": "Über die globale Macht der Superreichen und den Niedergang einer Weltstadt",
+    "authors": [
+      "Patrick Radden Keefe"
+    ],
+    "narrators": [
+      "Jakob Seel"
+    ],
+    "edition": "Unabridged",
+    "duration": "12:45:17",
+    "cover": "https://img3.od-cdn.com/ImageType-150/15105-1/{18EA4AA4-44C2-4D09-B695-5170AEA672F0}IMG150.JPG",
+    "publisher": "John von RBmedia Verlag",
+    "published": "2026-05-21",
+    "subjects": [
+      {
+        "id": "7",
+        "name": "Biography & Autobiography"
+      },
+      {
+        "id": "92",
+        "name": "True Crime"
+      },
+      {
+        "id": "111",
+        "name": "Nonfiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "12087625",
+    "title": "The Score",
+    "subtitle": "How to Stop Playing Someone Else's Game",
+    "authors": [
+      "C. Thi Nguyen"
+    ],
+    "narrators": [
+      "C. Thi Nguyen"
+    ],
+    "edition": "Unabridged",
+    "duration": "09:41:10",
+    "cover": "https://img2.od-cdn.com/ImageType-150/0211-1/{024B73F5-7472-4ED0-A9B3-7CB9B0994868}IMG150.JPG",
+    "publisher": "Penguin Books Ltd",
+    "published": "2026-01-13",
+    "subjects": [
+      {
+        "id": "52",
+        "name": "Mathematics"
+      },
+      {
+        "id": "64",
+        "name": "Philosophy"
+      },
+      {
+        "id": "81",
+        "name": "Self-Improvement"
+      },
+      {
+        "id": "111",
+        "name": "Nonfiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "3994890",
+    "title": "Atomic Habits",
+    "subtitle": "An Easy & Proven Way to Build Good Habits & Break Bad Ones",
+    "authors": [
+      "James Clear"
+    ],
+    "narrators": [
+      "James Clear"
+    ],
+    "edition": "Unabridged",
+    "duration": "05:35:17",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1191-1/7AD/5ED/FA/{7AD5EDFA-C544-4B69-80A2-9356BB99E131}Img150.jpg",
+    "publisher": "Books on Tape",
+    "published": "2018-10-16",
+    "subjects": [
+      {
+        "id": "8",
+        "name": "Business"
+      },
+      {
+        "id": "71",
+        "name": "Psychology"
+      },
+      {
+        "id": "81",
+        "name": "Self-Improvement"
+      },
+      {
+        "id": "111",
+        "name": "Nonfiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11439886",
+    "title": "Empire of AI",
+    "subtitle": "Dreams and Nightmares in Sam Altman's OpenAI",
+    "authors": [
+      "Karen Hao"
+    ],
+    "narrators": [
+      "Karen Hao"
+    ],
+    "edition": "Unabridged",
+    "duration": "17:50:04",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1191-1/{B7145367-4213-49BF-905A-457FE5D2791C}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2025-05-20",
+    "subjects": [
+      {
+        "id": "8",
+        "name": "Business"
+      },
+      {
+        "id": "67",
+        "name": "Politics"
+      },
+      {
+        "id": "87",
+        "name": "Technology"
+      },
+      {
+        "id": "111",
+        "name": "Nonfiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "4596624",
+    "title": "Die 4-Stunden-Woche. Mehr Zeit, mehr Geld, mehr Leben",
+    "authors": [
+      "Timothy Ferriss"
+    ],
+    "narrators": [
+      "Dietmar Wunder"
+    ],
+    "edition": "Unabridged",
+    "duration": "08:49:55",
+    "cover": "https://img2.od-cdn.com/ImageType-150/5518-1/{E21AE4AF-19FE-42DF-B1E2-F6FBC96D176A}IMG150.JPG",
+    "publisher": "Der Audio Verlag",
+    "published": "2018-10-26",
+    "subjects": [
+      {
+        "id": "81",
+        "name": "Self-Improvement"
+      },
+      {
+        "id": "111",
+        "name": "Nonfiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "12095046",
+    "title": "The Ending Writes Itself",
+    "subtitle": "A Novel",
+    "authors": [
+      "Evelyn Clarke"
+    ],
+    "narrators": [
+      "Fiona Hardingham"
+    ],
+    "edition": "Unabridged",
+    "duration": "11:43:45",
+    "cover": "https://img3.od-cdn.com/ImageType-150/0293-1/{1309352A-B44E-42B5-A897-5931C2C89331}IMG150.JPG",
+    "publisher": "HarperCollins",
+    "published": "2026-04-07",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "57",
+        "name": "Mystery"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "611419",
+    "title": "Thinking, Fast and Slow",
+    "authors": [
+      "Daniel Kahneman"
+    ],
+    "narrators": [
+      "Patrick Egan"
+    ],
+    "edition": "Unabridged",
+    "duration": "20:02:05",
+    "cover": "https://img1.od-cdn.com/ImageType-150/1191-1/D63/4F1/A6/{D634F1A6-E460-4147-B12D-5CD7E73DE26E}Img150.jpg",
+    "publisher": "Books on Tape",
+    "published": "2011-10-25",
+    "subjects": [
+      {
+        "id": "8",
+        "name": "Business"
+      },
+      {
+        "id": "71",
+        "name": "Psychology"
+      },
+      {
+        "id": "111",
+        "name": "Nonfiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "5402139",
+    "title": "Die Mars-Chroniken",
+    "subtitle": "Roman in Erzählungen",
+    "authors": [
+      "Ray Bradbury"
+    ],
+    "narrators": [
+      "Rufus Beck"
+    ],
+    "edition": "Unabridged",
+    "duration": "10:20:07",
+    "cover": "https://img1.od-cdn.com/ImageType-150/6251-1/{C4C21778-5046-497C-B0C9-8F5091CBE47E}IMG150.JPG",
+    "publisher": "Diogenes Verlag",
+    "published": "2014-12-01",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "80",
+        "name": "Science Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11249213",
+    "title": "Not Quite Dead Yet",
+    "authors": [
+      "Holly Jackson"
+    ],
+    "narrators": [
+      "Alex McKenna"
+    ],
+    "edition": "Unabridged",
+    "duration": "14:26:56",
+    "cover": "https://img2.od-cdn.com/ImageType-150/0211-1/{CE4CC4A3-9D2E-4B06-99EE-A8AF0CCE429B}IMG150.JPG",
+    "publisher": "Penguin Books Ltd",
+    "published": "2025-07-17",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "57",
+        "name": "Mystery"
+      },
+      {
+        "id": "86",
+        "name": "Suspense"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "12070074",
+    "title": "Not Quite Dead Yet",
+    "authors": [
+      "Holly Jackson"
+    ],
+    "narrators": [
+      "Vera Teltz",
+      "Nicolás Artajo"
+    ],
+    "edition": "Unabridged",
+    "duration": "12:20:36",
+    "cover": "https://img3.od-cdn.com/ImageType-150/7552-1/{D4352920-B889-44B1-8E3A-5C6FB6A91B1F}IMG150.JPG",
+    "publisher": "Lübbe Audio",
+    "published": "2025-07-17",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11256089",
+    "title": "Not Quite Dead Yet",
+    "subtitle": "A Novel",
+    "authors": [
+      "Holly Jackson"
+    ],
+    "narrators": [
+      "Alex McKenna"
+    ],
+    "edition": "Unabridged",
+    "duration": "14:26:43",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1191-1/{0E78DAB6-242E-4DA5-BB99-67E4D9CA9F7E}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2025-07-22",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "57",
+        "name": "Mystery"
+      },
+      {
+        "id": "86",
+        "name": "Suspense"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11137469",
+    "title": "The New Age of Sexism",
+    "subtitle": "How the AI Revolution is Reinventing Misogyny",
+    "authors": [
+      "Laura Bates"
+    ],
+    "narrators": [
+      "Laura Bates"
+    ],
+    "edition": "Unabridged",
+    "duration": "08:35:35",
+    "cover": "https://img3.od-cdn.com/ImageType-150/5054-1/{AB390B03-0840-4848-B04F-7DC9042282DD}IMG150.JPG",
+    "publisher": "Simon & Schuster UK",
+    "published": "2025-05-15",
+    "subjects": [
+      {
+        "id": "83",
+        "name": "Sociology"
+      },
+      {
+        "id": "87",
+        "name": "Technology"
+      },
+      {
+        "id": "96",
+        "name": "Women's Studies"
+      },
+      {
+        "id": "111",
+        "name": "Nonfiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11530719",
+    "title": "Of Monsters and Mainframes",
+    "authors": [
+      "Barbara Truelove"
+    ],
+    "narrators": [
+      "Chris Devon",
+      "Emana Rachelle",
+      "Charlie Albers",
+      "Eve Passeltiner",
+      "Zura Johnson",
+      "Cary Hite",
+      "Gail Shalan"
+    ],
+    "edition": "Unabridged",
+    "duration": "12:52:42",
+    "cover": "https://img3.od-cdn.com/ImageType-150/2343-1/{1E419647-DFDA-4566-9765-EAEEACD47FD8}IMG150.JPG",
+    "publisher": "Dreamscape Lore",
+    "published": "2025-06-10",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "38",
+        "name": "Horror"
+      },
+      {
+        "id": "80",
+        "name": "Science Fiction"
+      },
+      {
+        "id": "123",
+        "name": "Humor (Fiction)"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11220599",
+    "title": "The Compound",
+    "subtitle": "A Novel",
+    "authors": [
+      "Aisling Rawle"
+    ],
+    "narrators": [
+      "Lucy Boynton"
+    ],
+    "edition": "Unabridged",
+    "duration": "10:04:26",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1191-1/{0BC83645-6457-4DBF-926D-F7EA40D9728E}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2025-06-24",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11090981",
+    "title": "Automatic Noodle",
+    "authors": [
+      "Annalee Newitz"
+    ],
+    "narrators": [
+      "Em Grosland"
+    ],
+    "edition": "Unabridged",
+    "duration": "04:13:07",
+    "cover": "https://img1.od-cdn.com/ImageType-150/1493-1/{0BF2D93D-D4A1-4470-B151-52AF4CC1476A}IMG150.JPG",
+    "publisher": "Macmillan Audio",
+    "published": "2025-08-05",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "80",
+        "name": "Science Fiction"
+      },
+      {
+        "id": "123",
+        "name": "Humor (Fiction)"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "12642868",
+    "title": "The Secret of Secrets",
+    "authors": [
+      "Dan Brown"
+    ],
+    "narrators": [
+      "David Nathan"
+    ],
+    "edition": "Abridged",
+    "series": "Robert Langdon",
+    "position": "6",
+    "duration": "20:39:54",
+    "cover": "https://img2.od-cdn.com/ImageType-150/7552-1/{40459C90-933F-4218-B578-EAAA56431E4A}IMG150.JPG",
+    "publisher": "Lübbe Audio",
+    "published": "2026-01-15",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11568379",
+    "title": "The Secret of Secrets",
+    "authors": [
+      "Dan Brown"
+    ],
+    "narrators": [
+      "Paul Michael"
+    ],
+    "edition": "Unabridged",
+    "series": "Robert Langdon",
+    "position": "6",
+    "duration": "22:51:02",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1191-1/{DBF83B26-6D4C-41C7-9B9A-C15466F04FA4}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2025-09-09",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "86",
+        "name": "Suspense"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11730307",
+    "title": "Dunkle Sühne",
+    "authors": [
+      "Karin Slaughter"
+    ],
+    "narrators": [
+      "Nina Petri"
+    ],
+    "edition": "Unabridged",
+    "series": "North Falls",
+    "position": "1",
+    "duration": "19:55:24",
+    "cover": "https://img1.od-cdn.com/ImageType-150/6251-1/{76E7F721-1AA7-415D-B5FC-2F61303E017F}IMG150.JPG",
+    "publisher": "HarperCollins",
+    "published": "2025-07-29",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "13145530",
+    "title": "Rapport",
+    "subtitle": "Friendship, Solidarity, Communion, Empathy",
+    "authors": [
+      "Martha Wells"
+    ],
+    "narrators": [
+      "Kevin R. Free"
+    ],
+    "edition": "Unabridged",
+    "series": "The Murderbot Diaries",
+    "position": "2.5",
+    "duration": "00:53:09",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1493-1/{0607160F-54AE-4DB9-B847-8647E1827369}IMG150.JPG",
+    "publisher": "Macmillan Audio",
+    "published": "2026-09-01",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "57",
+        "name": "Mystery"
+      },
+      {
+        "id": "80",
+        "name": "Science Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "5712231",
+    "title": "Slow Horses",
+    "authors": [
+      "Mick Herron"
+    ],
+    "narrators": [
+      "Konstantin Marsch"
+    ],
+    "edition": "Unabridged",
+    "series": "Slough House",
+    "position": "1",
+    "duration": "12:09:42",
+    "cover": "https://img2.od-cdn.com/ImageType-150/6251-1/{3293EDDE-6D39-4C7C-A3C9-A947C38E4925}IMG150.JPG",
+    "publisher": "Diogenes Verlag",
+    "published": "2020-09-23",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11256195",
+    "title": "Everything Is Tuberculosis",
+    "subtitle": "The History and Persistence of Our Deadliest Infection",
+    "authors": [
+      "John Green"
+    ],
+    "narrators": [
+      "John Green"
+    ],
+    "edition": "Unabridged",
+    "duration": "05:36:01",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1191-1/{8D0209DE-0879-47D5-AEE0-AF95D5AC67E2}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2025-03-18",
+    "subjects": [
+      {
+        "id": "36",
+        "name": "History"
+      },
+      {
+        "id": "79",
+        "name": "Science"
+      },
+      {
+        "id": "83",
+        "name": "Sociology"
+      },
+      {
+        "id": "111",
+        "name": "Nonfiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "10714425",
+    "title": "The River Has Roots",
+    "authors": [
+      "Amal El-Mohtar"
+    ],
+    "narrators": [
+      "Gem Carmella"
+    ],
+    "edition": "Unabridged",
+    "duration": "03:53:21",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1493-1/{3D8071EA-6EAC-4588-9B78-920AC9E6C474}IMG150.JPG",
+    "publisher": "Macmillan Audio",
+    "published": "2025-03-04",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "58",
+        "name": "Mythology"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "5553661",
+    "title": "The Handmaid's Tale",
+    "authors": [
+      "Margaret Atwood"
+    ],
+    "narrators": [
+      "Betty Harris"
+    ],
+    "edition": "Unabridged",
+    "duration": "11:13:51",
+    "cover": "https://img1.od-cdn.com/ImageType-150/1694-1/156/903/CB/{156903CB-63A4-451D-9348-DA92C5D9E762}Img150.jpg",
+    "publisher": "Recorded Books, Inc.",
+    "published": "2019-01-29",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "564480",
+    "title": "The Handmaid's Tale",
+    "authors": [
+      "Margaret Atwood"
+    ],
+    "narrators": [
+      "Joanna David"
+    ],
+    "edition": "Unabridged",
+    "series": "The Handmaid's Tale",
+    "position": "1",
+    "duration": "10:23:28",
+    "cover": "https://img2.od-cdn.com/ImageType-150/0211-1/DA2/7F8/63/{DA27F863-6F61-4D43-801F-94E33A8967FE}Img150.jpg",
+    "publisher": "Random House",
+    "published": "2011-06-02",
+    "subjects": [
+      {
+        "id": "10",
+        "name": "Classic Literature"
+      },
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "10908540",
+    "title": "I Who Have Never Known Men",
+    "authors": [
+      "Jacqueline Harpman"
+    ],
+    "narrators": [
+      "Nikki Massoud"
+    ],
+    "edition": "Unabridged",
+    "duration": "06:10:35",
+    "cover": "https://img2.od-cdn.com/ImageType-150/2343-1/{07413E2A-5DF3-4070-88E4-610E28F9A0C4}IMG150.JPG",
+    "publisher": "Echo Point Books & Media, LLC",
+    "published": "2024-06-24",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "6337843",
+    "title": "I Who Have Never Known Men",
+    "subtitle": "The heart-breaking post-apocalyptic TikTok sensation",
+    "authors": [
+      "Jacqueline Harpman"
+    ],
+    "narrators": [
+      "Sarah Lambie"
+    ],
+    "edition": "Unabridged",
+    "duration": "06:46:16",
+    "cover": "https://img2.od-cdn.com/ImageType-150/0211-1/{26A99A94-E355-4FC6-80AA-67F79D097EB0}IMG150.JPG",
+    "publisher": "Random House",
+    "published": "2021-07-22",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "80",
+        "name": "Science Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "9508801",
+    "title": "The Unmaking of June Farrow",
+    "subtitle": "A Novel",
+    "authors": [
+      "Adrienne Young"
+    ],
+    "narrators": [
+      "Brittany Pressley"
+    ],
+    "edition": "Unabridged",
+    "duration": "10:07:23",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1191-1/{BFB2148B-7223-4864-8D6B-F72D5819B3F1}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2023-10-17",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "9322738",
+    "title": "Never Lie",
+    "authors": [
+      "Freida McFadden"
+    ],
+    "narrators": [
+      "Leslie Howard"
+    ],
+    "edition": "Unabridged",
+    "duration": "07:20:58",
+    "cover": "https://img2.od-cdn.com/ImageType-150/2343-1/{2DB8F891-B7F5-4B50-9263-2080BDA63DDA}IMG150.JPG",
+    "publisher": "Hollywood Upstairs Press",
+    "published": "2022-11-08",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "9674513",
+    "title": "The Frozen River",
+    "authors": [
+      "Ariel Lawhon"
+    ],
+    "narrators": [
+      "Jane Oppenheimer",
+      "Ariel Lawhon"
+    ],
+    "edition": "Unabridged",
+    "duration": "15:05:51",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1191-1/{F5CC8E03-7585-4098-B52F-29DF4E965653}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2023-12-05",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "57",
+        "name": "Mystery"
+      },
+      {
+        "id": "115",
+        "name": "Historical Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "8960337",
+    "title": "Demon Copperhead",
+    "authors": [
+      "Barbara Kingsolver"
+    ],
+    "narrators": [
+      "Charlie Thurston"
+    ],
+    "duration": "21:03:25",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1515-1/{BB28E9F9-DFD7-4705-8F51-204E1718BAF8}IMG150.JPG",
+    "publisher": "Faber & Faber",
+    "published": "2022-10-18",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11505353",
+    "title": "Demon Copperhead",
+    "authors": [
+      "Barbara Kingsolver"
+    ],
+    "narrators": [
+      "Fabian Busch"
+    ],
+    "edition": "Unabridged",
+    "duration": "20:39:49",
+    "cover": "https://img1.od-cdn.com/ImageType-150/5518-1/{D7C56688-6A9A-45E1-8311-9F69E72B8071}IMG150.JPG",
+    "publisher": "argon",
+    "published": "2024-02-15",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "10442906",
+    "title": "Demon Copperhead",
+    "authors": [
+      "Barbara Kingsolver"
+    ],
+    "narrators": [
+      "Fabian Busch"
+    ],
+    "edition": "Abridged",
+    "duration": "18:34:22",
+    "cover": "https://img2.od-cdn.com/ImageType-150/5518-1/{0A80EB29-3AE4-4705-A93D-CC35E341B0EE}IMG150.JPG",
+    "publisher": "argon",
+    "published": "2024-02-15",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "8673808",
+    "title": "Demon Copperhead",
+    "subtitle": "A Novel",
+    "authors": [
+      "Barbara Kingsolver"
+    ],
+    "narrators": [
+      "Charlie Thurston"
+    ],
+    "edition": "Unabridged",
+    "duration": "21:03:16",
+    "cover": "https://img3.od-cdn.com/ImageType-150/0293-1/{E2A22A3D-FC40-49DB-AB38-511D7B53FD6B}IMG150.JPG",
+    "publisher": "HarperCollins",
+    "published": "2022-10-18",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11457625",
+    "title": "The Tenant",
+    "authors": [
+      "Freida McFadden"
+    ],
+    "narrators": [
+      "Will Damron",
+      "Christine Lakin"
+    ],
+    "edition": "Unabridged",
+    "duration": "08:50:47",
+    "cover": "https://img3.od-cdn.com/ImageType-150/2343-1/{021EC750-6449-47E6-906C-7D4725C81C77}IMG150.JPG",
+    "publisher": "Dreamscape Media",
+    "published": "2025-05-06",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "86",
+        "name": "Suspense"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "10870028",
+    "title": "The Devils",
+    "authors": [
+      "Joe Abercrombie"
+    ],
+    "narrators": [
+      "Steven Pacey"
+    ],
+    "edition": "Unabridged",
+    "series": "The Devils",
+    "position": "1",
+    "duration": "25:06:38",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1493-1/{049C0232-19C4-4CC9-A9F5-FCFAE5F351FA}IMG150.JPG",
+    "publisher": "Macmillan Audio",
+    "published": "2025-05-13",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11526902",
+    "title": "Careless People",
+    "subtitle": "A Cautionary Tale of Power, Greed, and Lost Idealism",
+    "authors": [
+      "Sarah Wynn-Williams"
+    ],
+    "narrators": [
+      "Sarah Wynn-Williams"
+    ],
+    "edition": "Unabridged",
+    "duration": "13:16:05",
+    "cover": "https://img1.od-cdn.com/ImageType-150/1493-1/{67E99F63-1846-4747-AEBC-13E0194D8522}IMG150.JPG",
+    "publisher": "Macmillan Audio",
+    "published": "2025-03-11",
+    "subjects": [
+      {
+        "id": "7",
+        "name": "Biography & Autobiography"
+      },
+      {
+        "id": "83",
+        "name": "Sociology"
+      },
+      {
+        "id": "87",
+        "name": "Technology"
+      },
+      {
+        "id": "111",
+        "name": "Nonfiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "4463344",
+    "title": "Alibi",
+    "subtitle": "Der Mord an Roger Ackroyd--Ein Fall für Hercule Poirot",
+    "authors": [
+      "Agatha Christie"
+    ],
+    "narrators": [
+      "Martin Maria Schwarz"
+    ],
+    "edition": "Unabridged",
+    "duration": "07:14:00",
+    "cover": "https://img2.od-cdn.com/ImageType-150/3363-1/16E/0EB/C1/{16E0EBC1-E24E-469E-97C2-6251703B8682}Img150.jpg",
+    "publisher": "der Hörverlag",
+    "published": "2018-12-03",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "57",
+        "name": "Mystery"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "10819550",
+    "title": "You Are Fatally Invited",
+    "subtitle": "A Novel",
+    "authors": [
+      "Ande Pliego"
+    ],
+    "narrators": [
+      "Alejandro Ruiz",
+      "Dawn Harvey",
+      "Jeremy Carlisle Parker",
+      "John Lee",
+      "Will Damron",
+      "Victoria Villarreal",
+      "Mia Hutchinson-Shaw",
+      "Feodor Chin"
+    ],
+    "edition": "Unabridged",
+    "duration": "11:02:20",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1191-1/{3B659A23-C017-49D6-82B9-BBD930149259}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2025-02-11",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "57",
+        "name": "Mystery"
+      },
+      {
+        "id": "86",
+        "name": "Suspense"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11035831",
+    "title": "Beautiful Ugly",
+    "authors": [
+      "Alice Feeney"
+    ],
+    "narrators": [
+      "Richard Armitage",
+      "Tuppence Middleton"
+    ],
+    "edition": "Unabridged",
+    "duration": "09:19:36",
+    "cover": "https://img1.od-cdn.com/ImageType-150/1567-1/{157C3D63-0A75-488E-999A-29D0069BA325}IMG150.JPG",
+    "publisher": "Pan Macmillan",
+    "published": "2025-01-30",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "57",
+        "name": "Mystery"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "10714386",
+    "title": "Beautiful Ugly",
+    "subtitle": "A Novel",
+    "authors": [
+      "Alice Feeney"
+    ],
+    "narrators": [
+      "Richard Armitage",
+      "Tuppence Middleton"
+    ],
+    "edition": "Unabridged",
+    "duration": "09:23:52",
+    "cover": "https://img1.od-cdn.com/ImageType-150/1493-1/{39E73F7C-36F5-4B49-B481-FF09D89E9DC7}IMG150.JPG",
+    "publisher": "Macmillan Audio",
+    "published": "2025-01-14",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "9091304",
+    "title": "Vera Wong's Unsolicited Advice for Murderers",
+    "authors": [
+      "Jesse Q. Sutanto"
+    ],
+    "narrators": [
+      "Eunice Wong"
+    ],
+    "edition": "Unabridged",
+    "series": "Vera Wong",
+    "position": "1",
+    "duration": "10:41:31",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1191-1/{CFF21362-807E-4DD2-A8C5-DA7C397E9A6B}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2023-03-14",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "57",
+        "name": "Mystery"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "10870041",
+    "title": "Sunrise on the Reaping",
+    "authors": [
+      "Suzanne Collins"
+    ],
+    "narrators": [
+      "Jefferson White"
+    ],
+    "edition": "Unabridged",
+    "series": "The Hunger Games",
+    "position": ".5",
+    "duration": "12:48:08",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1837-1/{C6EC0581-A7CE-4F38-8327-0AEC1893E876}IMG150.JPG",
+    "publisher": "Scholastic Inc.",
+    "published": "2025-03-18",
+    "subjects": [
+      {
+        "id": "98",
+        "name": "Science Fiction & Fantasy"
+      },
+      {
+        "id": "127",
+        "name": "Young Adult Fiction"
+      },
+      {
+        "id": "129",
+        "name": "Young Adult Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "youngadult"
+  },
+  {
+    "id": "11387470",
+    "title": "Katabasis",
+    "subtitle": "A Novel",
+    "authors": [
+      "R. F. Kuang"
+    ],
+    "narrators": [
+      "Morag Sims",
+      "Will Watt"
+    ],
+    "edition": "Unabridged",
+    "duration": "18:34:17",
+    "cover": "https://img1.od-cdn.com/ImageType-150/0293-1/{0D171B54-CD8D-46F9-B7FD-C008B5B55597}IMG150.JPG",
+    "publisher": "HarperCollins",
+    "published": "2025-08-26",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "58",
+        "name": "Mythology"
+      },
+      {
+        "id": "115",
+        "name": "Historical Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11119794",
+    "title": "Katabasis",
+    "authors": [
+      "R.F. Kuang"
+    ],
+    "narrators": [
+      "to be announced"
+    ],
+    "edition": "Unabridged",
+    "duration": "18:33:56",
+    "cover": "https://img3.od-cdn.com/ImageType-150/0292-1/{10C7199B-8E94-48E0-BF49-7D7BE7F5EECF}IMG150.JPG",
+    "publisher": "HarperCollins Publishers",
+    "published": "2025-08-26",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "77",
+        "name": "Romance"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "10908682",
+    "title": "Bury Our Bones in the Midnight Soil",
+    "authors": [
+      "V. E. Schwab"
+    ],
+    "narrators": [
+      "Julia Whelan",
+      "Katie Leung",
+      "Marisa Calin"
+    ],
+    "edition": "Unabridged",
+    "duration": "18:26:08",
+    "cover": "https://img1.od-cdn.com/ImageType-150/1493-1/{D316FDC7-2D0C-4879-984A-7D11AFC3D8D5}IMG150.JPG",
+    "publisher": "Macmillan Audio",
+    "published": "2025-06-10",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "115",
+        "name": "Historical Fiction"
+      },
+      {
+        "id": "1224",
+        "name": "LGBTQIA+ (Fiction)"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11035845",
+    "title": "Bury Our Bones in the Midnight Soil",
+    "authors": [
+      "V. E. Schwab"
+    ],
+    "narrators": [
+      "Marisa Calin",
+      "Katie Leung",
+      "Julia Whelan"
+    ],
+    "edition": "Unabridged",
+    "duration": "18:24:31",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1567-1/{7DD4AB24-6AF3-4F64-AFA6-2E66C37728EA}IMG150.JPG",
+    "publisher": "Pan Macmillan",
+    "published": "2025-06-10",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "38",
+        "name": "Horror"
+      },
+      {
+        "id": "115",
+        "name": "Historical Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "12030789",
+    "title": "Bury Our Bones in the Midnight Soil",
+    "authors": [
+      "V. E. Schwab"
+    ],
+    "narrators": [
+      "Viola Müller"
+    ],
+    "edition": "Unabridged",
+    "duration": "20:05:46",
+    "cover": "https://img1.od-cdn.com/ImageType-150/5518-1/{F0B89E22-B15C-4CF1-A584-E2B1B728D1D3}IMG150.JPG",
+    "publisher": "argon",
+    "published": "2025-07-11",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "77",
+        "name": "Romance"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11291258",
+    "title": "Atmosphere",
+    "authors": [
+      "Taylor Jenkins Reid"
+    ],
+    "narrators": [
+      "Kristen DiMercurio",
+      "Julia Whelan",
+      "Taylor Jenkins Reid"
+    ],
+    "edition": "Unabridged",
+    "duration": "09:52:18",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1191-1/{A53FDC7C-CA8D-49F7-BC83-B20478144AB0}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2025-06-03",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "12522964",
+    "title": "Atmosphere",
+    "authors": [
+      "Taylor Jenkins Reid"
+    ],
+    "narrators": [
+      "Sandra Voss"
+    ],
+    "edition": "Unabridged",
+    "duration": "11:47:34",
+    "cover": "https://img1.od-cdn.com/ImageType-150/6251-1/{F1E8ED9D-419E-43F6-B28A-5FA66B772304}IMG150.JPG",
+    "publisher": "Audio Verlag München",
+    "published": "2025-05-30",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "77",
+        "name": "Romance"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11987617",
+    "title": "Das Beste sind die Augen",
+    "subtitle": "Der Sunday-Times-Bestseller",
+    "authors": [
+      "Monika Kim"
+    ],
+    "narrators": [
+      "Christiane Marx"
+    ],
+    "edition": "Unabridged",
+    "duration": "08:31:13",
+    "cover": "https://img2.od-cdn.com/ImageType-150/5518-1/{D5EE7204-BB2C-4771-85FC-DF5706E71BB3}IMG150.JPG",
+    "publisher": "argon",
+    "published": "2025-07-01",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "38",
+        "name": "Horror"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "10395464",
+    "title": "We Used to Live Here",
+    "subtitle": "A Novel",
+    "authors": [
+      "Marcus Kliewer"
+    ],
+    "narrators": [
+      "Jeremy Carlisle Parker",
+      "Corey Brill"
+    ],
+    "edition": "Unabridged",
+    "duration": "10:17:15",
+    "cover": "https://img3.od-cdn.com/ImageType-150/5054-1/{56404FD1-F904-4DC6-B4F3-63DAD469F91B}IMG150.JPG",
+    "publisher": "Simon & Schuster Audio",
+    "published": "2024-06-18",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "38",
+        "name": "Horror"
+      },
+      {
+        "id": "86",
+        "name": "Suspense"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "10154910",
+    "title": "The Family Experiment",
+    "authors": [
+      "John Marrs"
+    ],
+    "narrators": [
+      "Clare Corbett",
+      "Clifford Samuel",
+      "Eilidh Beaton",
+      "Joshua Riley",
+      "Justin Avoth",
+      "Nneka Okoye",
+      "Thomas Judd"
+    ],
+    "edition": "Unabridged",
+    "series": "Dark Future",
+    "position": "5",
+    "duration": "10:59:02",
+    "cover": "https://img1.od-cdn.com/ImageType-150/1567-1/{F87E8C8F-01A3-4241-912B-51A1EAEF8B3C}IMG150.JPG",
+    "publisher": "Pan Macmillan",
+    "published": "2024-05-09",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "80",
+        "name": "Science Fiction"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "12799596",
+    "title": "Das Ministerium der Zeit",
+    "subtitle": "Roman",
+    "authors": [
+      "Kaliane Bradley"
+    ],
+    "narrators": [
+      "Vanida Karun",
+      "Vincent Fallow"
+    ],
+    "edition": "Unabridged",
+    "duration": "10:31:11",
+    "cover": "https://img3.od-cdn.com/ImageType-150/3363-1/{69D3E437-3CB1-4697-A518-551DE5C138D0}IMG150.JPG",
+    "publisher": "der Hörverlag",
+    "published": "2025-04-21",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "57",
+        "name": "Mystery"
+      },
+      {
+        "id": "80",
+        "name": "Science Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "8854100",
+    "title": "Emily Wilde's Encyclopaedia of Faeries",
+    "authors": [
+      "Heather Fawcett"
+    ],
+    "narrators": [
+      "Ell Potter",
+      "Michael Dodds"
+    ],
+    "edition": "Unabridged",
+    "series": "Emily Wilde",
+    "position": "1",
+    "duration": "12:05:30",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1191-1/{4C2B7D11-0361-45C0-975C-B707E3759B16}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2023-01-10",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "58",
+        "name": "Mythology"
+      },
+      {
+        "id": "77",
+        "name": "Romance"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "4946976",
+    "title": "The House in the Cerulean Sea",
+    "authors": [
+      "TJ Klune"
+    ],
+    "narrators": [
+      "Daniel Henning"
+    ],
+    "edition": "Unabridged",
+    "series": "Cerulean Chronicles",
+    "position": "1",
+    "duration": "12:12:19",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1493-1/{92C63301-D9D7-48B6-8A98-D60D35CDF6F5}IMG150.JPG",
+    "publisher": "Macmillan Audio",
+    "published": "2020-03-17",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "123",
+        "name": "Humor (Fiction)"
+      },
+      {
+        "id": "1224",
+        "name": "LGBTQIA+ (Fiction)"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "7715688",
+    "title": "The House in the Cerulean Sea",
+    "authors": [
+      "TJ Klune"
+    ],
+    "narrators": [
+      "Daniel Henning"
+    ],
+    "edition": "Unabridged",
+    "series": "Cerulean Chronicles",
+    "position": "1",
+    "duration": "12:11:27",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1567-1/2D7/49D/78/{2D749D78-C760-4418-B353-BE7A88FE77EE}Img150.jpg",
+    "publisher": "Pan Macmillan",
+    "published": "2021-07-08",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "77",
+        "name": "Romance"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "12118479",
+    "title": "Das Buch der tausend Türen",
+    "authors": [
+      "Gareth Brown"
+    ],
+    "narrators": [
+      "Josefine Hoffmann"
+    ],
+    "edition": "Unabridged",
+    "duration": "13:25:11",
+    "cover": "https://img3.od-cdn.com/ImageType-150/5518-1/{FB7AE762-4525-45D3-AE30-BFFCCBE8F41B}IMG150.JPG",
+    "publisher": "Ronin-Hörverlag",
+    "published": "2026-05-10",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "9805952",
+    "title": "The Familiar",
+    "authors": [
+      "Leigh Bardugo"
+    ],
+    "narrators": [],
+    "edition": "Unabridged",
+    "duration": "12:57:50",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1493-1/{2ABA9AD5-C588-4530-A748-8DE3A5F1133E}IMG150.JPG",
+    "publisher": "Macmillan Audio",
+    "published": "2024-04-09",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "115",
+        "name": "Historical Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "10260501",
+    "title": "The Anxious Generation",
+    "subtitle": "How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness",
+    "authors": [
+      "Jonathan Haidt"
+    ],
+    "narrators": [
+      "Sean Pratt"
+    ],
+    "edition": "Unabridged",
+    "duration": "10:32:22",
+    "cover": "https://img3.od-cdn.com/ImageType-150/0211-1/{4498EB74-E51D-4229-A2BB-C2629C831316}IMG150.JPG",
+    "publisher": "Penguin Books Ltd",
+    "published": "2024-03-26",
+    "subjects": [
+      {
+        "id": "23",
+        "name": "Family & Relationships"
+      },
+      {
+        "id": "71",
+        "name": "Psychology"
+      },
+      {
+        "id": "83",
+        "name": "Sociology"
+      },
+      {
+        "id": "111",
+        "name": "Nonfiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "9951400",
+    "title": "The Anxious Generation",
+    "subtitle": "How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness",
+    "authors": [
+      "Jonathan Haidt"
+    ],
+    "narrators": [
+      "Sean Pratt",
+      "Jonathan Haidt"
+    ],
+    "edition": "Unabridged",
+    "duration": "10:32:23",
+    "cover": "https://img1.od-cdn.com/ImageType-150/1191-1/{8467046D-A399-4D1C-BF73-89D1FE2874D0}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2024-03-26",
+    "subjects": [
+      {
+        "id": "23",
+        "name": "Family & Relationships"
+      },
+      {
+        "id": "71",
+        "name": "Psychology"
+      },
+      {
+        "id": "81",
+        "name": "Self-Improvement"
+      },
+      {
+        "id": "111",
+        "name": "Nonfiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11608254",
+    "title": "Quicksilver",
+    "authors": [
+      "Callie Hart"
+    ],
+    "narrators": [
+      "Stella Bloom",
+      "Anthony Palmini"
+    ],
+    "edition": "Unabridged",
+    "series": "Fae & Alchemy",
+    "position": "1",
+    "duration": "20:41:56",
+    "cover": "https://img3.od-cdn.com/ImageType-150/16561-1/{6C2405AD-4534-43F7-AEDE-BB6C26BBD099}IMG150.JPG",
+    "publisher": "Podium Audio",
+    "published": "2024-10-29",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "77",
+        "name": "Romance"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "10193977",
+    "title": "The Teacher",
+    "authors": [
+      "Freida McFadden"
+    ],
+    "narrators": [
+      "Leslie Howard",
+      "Danny Montooth"
+    ],
+    "edition": "Unabridged",
+    "duration": "09:35:36",
+    "cover": "https://img2.od-cdn.com/ImageType-150/2343-1/{15610205-6E69-4350-8639-DFCD398EBAB4}IMG150.JPG",
+    "publisher": "Hollywood Upstairs Press",
+    "published": "2024-02-06",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "86",
+        "name": "Suspense"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "10218223",
+    "title": "The God of the Woods",
+    "subtitle": "A Novel",
+    "authors": [
+      "Liz Moore"
+    ],
+    "narrators": [
+      "Saskia Maarleveld"
+    ],
+    "edition": "Unabridged",
+    "duration": "14:35:11",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1191-1/{B4277480-685A-446C-BF27-CCD51D6D2EB7}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2024-07-02",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "10159034",
+    "title": "I Hope This Finds You Well",
+    "authors": [
+      "Natalie Sue"
+    ],
+    "narrators": [
+      "Nasim Pedrad"
+    ],
+    "edition": "Unabridged",
+    "duration": "12:03:56",
+    "cover": "https://img1.od-cdn.com/ImageType-150/0293-1/{1F67C538-EE2E-4722-9C4C-4D9692552DB9}IMG150.JPG",
+    "publisher": "HarperCollins",
+    "published": "2024-05-21",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "77",
+        "name": "Romance"
+      },
+      {
+        "id": "123",
+        "name": "Humor (Fiction)"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "10013077",
+    "title": "I Hope This Finds You Well",
+    "authors": [
+      "Natalie Sue"
+    ],
+    "narrators": [
+      "Nasim Pedrad"
+    ],
+    "edition": "Unabridged",
+    "duration": "12:03:07",
+    "cover": "https://img2.od-cdn.com/ImageType-150/0292-1/{896CF2B8-3330-4B7E-A53C-5A9695696124}IMG150.JPG",
+    "publisher": "HarperCollins Publishers",
+    "published": "2024-05-23",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "57",
+        "name": "Mystery"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "10513220",
+    "title": "Here One Moment",
+    "authors": [
+      "Liane Moriarty"
+    ],
+    "narrators": [
+      "Caroline Lee",
+      "Geraldine Hakewill"
+    ],
+    "edition": "Unabridged",
+    "duration": "15:53:35",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1191-1/{72EE9B37-8909-4370-BD40-2A906C334F75}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2024-09-10",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "10146383",
+    "title": "The Wedding People",
+    "subtitle": "A Novel",
+    "authors": [
+      "Alison Espach"
+    ],
+    "narrators": [
+      "Helen Laser"
+    ],
+    "edition": "Unabridged",
+    "duration": "12:13:11",
+    "cover": "https://img1.od-cdn.com/ImageType-150/1493-1/{AD9BFF9F-097A-4DBB-8E45-D9415989C0AF}IMG150.JPG",
+    "publisher": "Macmillan Audio",
+    "published": "2024-07-30",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "123",
+        "name": "Humor (Fiction)"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "4824364",
+    "title": "To Be Taught, If Fortunate",
+    "authors": [
+      "Becky Chambers"
+    ],
+    "narrators": [
+      "Brittany Pressley"
+    ],
+    "edition": "Unabridged",
+    "duration": "04:30:28",
+    "cover": "https://img1.od-cdn.com/ImageType-150/0293-1/C7A/6A1/B1/{C7A6A1B1-8845-4E65-A85C-ADF28262FD19}Img150.jpg",
+    "publisher": "HarperCollins",
+    "published": "2019-09-03",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "80",
+        "name": "Science Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "5513873",
+    "title": "The Empress of Salt and Fortune",
+    "authors": [
+      "Nghi Vo"
+    ],
+    "narrators": [
+      "Cindy Kay"
+    ],
+    "edition": "Unabridged",
+    "series": "The Singing Hills Cycle",
+    "position": "1",
+    "duration": "02:25:23",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1219-1/0FB/5F8/B3/{0FB5F8B3-37BF-4227-B60C-C69ADB69DAA4}Img150.jpg",
+    "publisher": "Tantor Media, Inc",
+    "published": "2020-07-31",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "1224",
+        "name": "LGBTQIA+ (Fiction)"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "97543",
+    "title": "Jonathan Strange & Mr Norrell",
+    "authors": [
+      "Susanna Clarke"
+    ],
+    "narrators": [
+      "Simon Prebble"
+    ],
+    "edition": "Unabridged",
+    "duration": "32:30:42",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1493-1/{294C1064-4948-4776-B737-C9C207FF4E7B}IMG150.JPG",
+    "publisher": "Macmillan Audio",
+    "published": "2004-11-01",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "115",
+        "name": "Historical Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "3682209",
+    "title": "Spinning Silver",
+    "subtitle": "A Novel",
+    "authors": [
+      "Naomi Novik"
+    ],
+    "narrators": [
+      "Lisa Flanagan"
+    ],
+    "edition": "Unabridged",
+    "duration": "17:56:48",
+    "cover": "https://img1.od-cdn.com/ImageType-150/1191-1/922/E69/4C/{922E694C-77FA-4457-BCD5-FF9CBA99659D}Img150.jpg",
+    "publisher": "Books on Tape",
+    "published": "2018-07-10",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "58",
+        "name": "Mythology"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "6320985",
+    "title": "Piranesi",
+    "authors": [
+      "Susanna Clarke"
+    ],
+    "narrators": [
+      "Chiwetel Ejiofor"
+    ],
+    "edition": "Unabridged",
+    "duration": "06:58:41",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1559-1/{15A4C6E7-DA68-4CF0-A92D-2440C29E641B}IMG150.JPG",
+    "publisher": "Bloomsbury Publishing",
+    "published": "2020-09-15",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "114464",
+    "title": "Lord of the Flies",
+    "authors": [
+      "William Golding"
+    ],
+    "narrators": [
+      "William Golding"
+    ],
+    "edition": "Unabridged",
+    "duration": "06:35:01",
+    "cover": "https://img1.od-cdn.com/ImageType-150/1191-1/{20D10A58-A649-46BC-8870-6549D3DC0E8A}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2006-10-17",
+    "subjects": [
+      {
+        "id": "10",
+        "name": "Classic Literature"
+      },
+      {
+        "id": "127",
+        "name": "Young Adult Fiction"
+      },
+      {
+        "id": "129",
+        "name": "Young Adult Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "youngadult"
+  },
+  {
+    "id": "2828562",
+    "title": "Neuromancer",
+    "authors": [
+      "William Gibson"
+    ],
+    "narrators": [
+      "Michael Hansonis"
+    ],
+    "edition": "Unabridged",
+    "series": "Sprawl Trilogy",
+    "position": "1",
+    "duration": "09:51:51",
+    "cover": "https://img3.od-cdn.com/ImageType-150/3363-1/A68/6AC/38/{A686AC38-5386-465F-9D90-D6035B83205C}Img150.jpg",
+    "publisher": "Random House Audio",
+    "published": "2016-06-06",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "80",
+        "name": "Science Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "6223239",
+    "title": "Neuromancer",
+    "authors": [
+      "William Gibson"
+    ],
+    "narrators": [
+      "Jason Flemyng"
+    ],
+    "edition": "Unabridged",
+    "series": "Sprawl Trilogy",
+    "position": "1",
+    "duration": "08:32:40",
+    "cover": "https://img2.od-cdn.com/ImageType-150/7723-1/E00/C4C/69/{E00C4C69-D314-45E0-B31E-99B078F04570}Img150.jpg",
+    "publisher": "W. F. Howes Ltd",
+    "published": "2021-08-01",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "80",
+        "name": "Science Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11021570",
+    "title": "Don't Let the Forest In",
+    "authors": [
+      "CG Drews"
+    ],
+    "narrators": [
+      "Michael Crouch"
+    ],
+    "edition": "Unabridged",
+    "duration": "08:23:37",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1694-1/{C11EAF71-CF7A-46DB-A16B-659C3E28300F}IMG150.JPG",
+    "publisher": "Recorded Books, Inc.",
+    "published": "2024-10-29",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "38",
+        "name": "Horror"
+      },
+      {
+        "id": "127",
+        "name": "Young Adult Fiction"
+      },
+      {
+        "id": "1224",
+        "name": "LGBTQIA+ (Fiction)"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "youngadult"
+  },
+  {
+    "id": "12273324",
+    "title": "Don't Let the Forest In",
+    "authors": [
+      "CG Drews"
+    ],
+    "narrators": [
+      "Timo Weisschnur"
+    ],
+    "edition": "Unabridged",
+    "duration": "10:16:16",
+    "cover": "https://img3.od-cdn.com/ImageType-150/5518-1/{D3E316B0-3BDE-43DE-96F6-1044C5C2FF58}IMG150.JPG",
+    "publisher": "argon Kinder- und Jugendhörbuch",
+    "published": "2025-09-24",
+    "subjects": [
+      {
+        "id": "38",
+        "name": "Horror"
+      },
+      {
+        "id": "86",
+        "name": "Suspense"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      },
+      {
+        "id": "127",
+        "name": "Young Adult Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "youngadult"
+  },
+  {
+    "id": "858758",
+    "title": "The Shining",
+    "authors": [
+      "Stephen King"
+    ],
+    "narrators": [
+      "Campbell Scott"
+    ],
+    "edition": "Unabridged",
+    "series": "The Shining",
+    "position": "1",
+    "duration": "15:50:33",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1191-1/{970AE6F8-8A83-4D0B-BD99-1907DBF12645}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2012-08-07",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "38",
+        "name": "Horror"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "13641055",
+    "title": "Protocols",
+    "subtitle": "Die Gebrauchsanweisung für den menschlichen Körper | Deutsche Ausgabe. Erfolgs-Routinen für mentale Stärke und maximale Energie",
+    "authors": [
+      "Andrew Huberman"
+    ],
+    "narrators": [
+      "Mark Bremer"
+    ],
+    "edition": "Unabridged",
+    "duration": "23:01:14",
+    "cover": "https://img2.od-cdn.com/ImageType-150/5518-1/{1F484682-F497-4706-8941-A91FFEF22551}IMG150.JPG",
+    "publisher": "argon balance",
+    "published": "2027-01-01",
+    "subjects": [
+      {
+        "id": "35",
+        "name": "Health & Fitness"
+      },
+      {
+        "id": "81",
+        "name": "Self-Improvement"
+      },
+      {
+        "id": "111",
+        "name": "Nonfiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "9475693",
+    "title": "The Heaven & Earth Grocery Store",
+    "subtitle": "A Novel",
+    "authors": [
+      "James McBride"
+    ],
+    "narrators": [
+      "Dominic Hoffman"
+    ],
+    "edition": "Unabridged",
+    "duration": "12:21:41",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1191-1/{E32C5B38-E2B3-4F46-A1A3-FA61D52E3AEF}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2023-08-08",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "41",
+        "name": "African American Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "115",
+        "name": "Historical Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "9830579",
+    "title": "First Lie Wins",
+    "authors": [
+      "Ashley Elston"
+    ],
+    "narrators": [
+      "Saskia Maarleveld"
+    ],
+    "edition": "Unabridged",
+    "duration": "09:16:47",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1191-1/{F66297AD-4E74-4D86-8B8A-7AE5D4DDD096}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2024-01-02",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "86",
+        "name": "Suspense"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "9820185",
+    "title": "Listen for the Lie",
+    "subtitle": "A Novel",
+    "authors": [
+      "Amy Tintera"
+    ],
+    "narrators": [
+      "January LaVoy",
+      "Will Damron"
+    ],
+    "edition": "Unabridged",
+    "duration": "09:18:34",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1493-1/{E9BA8D80-B515-4F66-BE6F-0EC0886273E3}IMG150.JPG",
+    "publisher": "Macmillan Audio",
+    "published": "2024-03-05",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "57",
+        "name": "Mystery"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "10335089",
+    "title": "Die Vorhersage",
+    "authors": [
+      "Nikki Erlick"
+    ],
+    "narrators": [
+      "Vanida Karun"
+    ],
+    "edition": "Unabridged",
+    "duration": "11:33:37",
+    "cover": "https://img2.od-cdn.com/ImageType-150/3363-1/{A78C529F-DE43-401C-8909-0BCCB462DCBC}IMG150.JPG",
+    "publisher": "Random House Audio",
+    "published": "2022-12-12",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "80",
+        "name": "Science Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "4414481",
+    "title": "This Is How You Lose the Time War",
+    "authors": [
+      "Amal El-Mohtar",
+      "Max Gladstone"
+    ],
+    "narrators": [
+      "Cynthia Farrell",
+      "Emily Woo Zeller"
+    ],
+    "edition": "Unabridged",
+    "duration": "04:16:01",
+    "cover": "https://img2.od-cdn.com/ImageType-150/5054-1/C15/407/C5/{C15407C5-BEF3-4F55-8B3E-A7EB40F6C316}Img150.jpg",
+    "publisher": "Simon & Schuster Audio",
+    "published": "2019-07-16",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "77",
+        "name": "Romance"
+      },
+      {
+        "id": "80",
+        "name": "Science Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "8999330",
+    "title": "Der Astronaut",
+    "authors": [
+      "Andy Weir"
+    ],
+    "narrators": [
+      "Richard Barenberg"
+    ],
+    "edition": "Unabridged",
+    "duration": "18:16:38",
+    "cover": "https://img2.od-cdn.com/ImageType-150/3363-1/{358E01FF-DCCF-444C-9508-2A068C1AEC05}IMG150.JPG",
+    "publisher": "Random House Audio",
+    "published": "2021-05-24",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "80",
+        "name": "Science Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "9582074",
+    "title": "Bookshops & Bonedust",
+    "authors": [
+      "Travis Baldree"
+    ],
+    "narrators": [
+      "Travis Baldree"
+    ],
+    "edition": "Unabridged",
+    "series": "Legends & Lattes",
+    "position": "0",
+    "duration": "08:24:08",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1493-1/{91724500-1859-4EDF-BE70-C244BB7BD755}IMG150.JPG",
+    "publisher": "Macmillan Audio",
+    "published": "2023-11-07",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "77",
+        "name": "Romance"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "9814285",
+    "title": "Bookshops & Bonedust",
+    "authors": [
+      "Travis Baldree"
+    ],
+    "narrators": [
+      "Travis Baldree"
+    ],
+    "edition": "Unabridged",
+    "series": "Legends & Lattes",
+    "position": "0",
+    "duration": "08:01:47",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1567-1/{D1FC4B57-A396-47C6-A349-DC06B8F2B32E}IMG150.JPG",
+    "publisher": "Pan Macmillan",
+    "published": "2023-11-09",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "77",
+        "name": "Romance"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "3758478",
+    "title": "Circe",
+    "authors": [
+      "Madeline Miller"
+    ],
+    "narrators": [
+      "Perdita Weeks"
+    ],
+    "edition": "Unabridged",
+    "duration": "12:08:28",
+    "cover": "https://img3.od-cdn.com/ImageType-150/4575-1/{75B621EF-53F5-431F-9D57-6D431855A579}IMG150.JPG",
+    "publisher": "Hachette Audio",
+    "published": "2018-04-10",
+    "subjects": [
+      {
+        "id": "10",
+        "name": "Classic Literature"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "115",
+        "name": "Historical Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "778961",
+    "title": "The Song of Achilles",
+    "subtitle": "A Novel",
+    "authors": [
+      "Madeline Miller"
+    ],
+    "narrators": [
+      "Frazer Douglas"
+    ],
+    "edition": "Unabridged",
+    "duration": "11:15:04",
+    "cover": "https://img1.od-cdn.com/ImageType-150/0293-1/FE3/EEE/7F/{FE3EEE7F-2DDD-4E12-998A-38C5A43B948D}Img150.jpg",
+    "publisher": "HarperCollins",
+    "published": "2012-03-06",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "115",
+        "name": "Historical Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "6442184",
+    "title": "Lessons in Chemistry",
+    "authors": [
+      "Bonnie Garmus"
+    ],
+    "narrators": [
+      "Miranda Raison"
+    ],
+    "edition": "Unabridged",
+    "duration": "11:56:37",
+    "cover": "https://img2.od-cdn.com/ImageType-150/0211-1/{4EC48AD8-B475-456A-978C-0C5BEE71AA90}IMG150.JPG",
+    "publisher": "Transworld",
+    "published": "2022-04-05",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "77",
+        "name": "Romance"
+      },
+      {
+        "id": "123",
+        "name": "Humor (Fiction)"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "13614822",
+    "title": "Kein Hauch von Wahrheit",
+    "authors": [
+      "Lisa Jewell"
+    ],
+    "narrators": [
+      "Laura Maire"
+    ],
+    "edition": "Unabridged",
+    "duration": "11:08:22",
+    "cover": "https://img1.od-cdn.com/ImageType-150/5518-1/{A38DFCBD-6B57-4971-86C6-315AE6C8351E}IMG150.JPG",
+    "publisher": "Ronin-Hörverlag",
+    "published": "2026-07-19",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "57",
+        "name": "Mystery"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "7976126",
+    "title": "Babel",
+    "subtitle": "Or the Necessity of Violence: An Arcane History of the Oxford Translators' Revolution",
+    "authors": [
+      "R.F. Kuang"
+    ],
+    "narrators": [
+      "Chris Lew Kum Hoi",
+      "Billie Fulford-Brown"
+    ],
+    "edition": "Unabridged",
+    "duration": "21:45:59",
+    "cover": "https://img1.od-cdn.com/ImageType-150/0292-1/{0F2F8CC8-4065-47F0-B739-E0B6E3E54405}IMG150.JPG",
+    "publisher": "HarperCollins Publishers",
+    "published": "2022-09-01",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "115",
+        "name": "Historical Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "7872863",
+    "title": "Babel",
+    "subtitle": "Or the Necessity of Violence: An Arcane History of The Oxford Translators' Revolution",
+    "authors": [
+      "R. F. Kuang"
+    ],
+    "narrators": [
+      "Chris Lew Kum Hoi",
+      "Billie Fulford-Brown"
+    ],
+    "edition": "Unabridged",
+    "duration": "21:46:25",
+    "cover": "https://img2.od-cdn.com/ImageType-150/0293-1/{90177922-EBC4-443A-B780-937E44C6FF99}IMG150.JPG",
+    "publisher": "HarperCollins",
+    "published": "2022-08-23",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "115",
+        "name": "Historical Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11529032",
+    "title": "Das Geheimnis der unglaublichen Wesen",
+    "authors": [
+      "Katherine Rundell"
+    ],
+    "narrators": [
+      "Markus J. Bachmann"
+    ],
+    "edition": "Unabridged",
+    "series": "Impossible Creatures",
+    "position": "1",
+    "duration": "09:26:38",
+    "cover": "https://img1.od-cdn.com/ImageType-150/5518-1/{3BF7A6FC-CFDD-428B-A603-B41824950126}IMG150.JPG",
+    "publisher": "argon Kinder- und Jugendhörbuch",
+    "published": "2025-02-26",
+    "subjects": [
+      {
+        "id": "43",
+        "name": "Juvenile Fiction"
+      },
+      {
+        "id": "44",
+        "name": "Juvenile Literature"
+      },
+      {
+        "id": "58",
+        "name": "Mythology"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "juvenile"
+  },
+  {
+    "id": "5528911",
+    "title": "The Inheritance Games",
+    "authors": [
+      "Jennifer Lynn Barnes"
+    ],
+    "narrators": [
+      "Christie Moreau"
+    ],
+    "edition": "Unabridged",
+    "series": "The Inheritance Games",
+    "position": "1",
+    "duration": "10:44:20",
+    "cover": "https://img3.od-cdn.com/ImageType-150/0211-1/{2A5D45B8-0A1A-48A4-B1B5-E38C3C6F957F}IMG150.JPG",
+    "publisher": "Penguin Random House Children's UK",
+    "published": "2020-09-03",
+    "subjects": [
+      {
+        "id": "57",
+        "name": "Mystery"
+      },
+      {
+        "id": "86",
+        "name": "Suspense"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      },
+      {
+        "id": "127",
+        "name": "Young Adult Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "youngadult"
+  },
+  {
+    "id": "5428309",
+    "title": "The Inheritance Games",
+    "authors": [
+      "Jennifer Lynn Barnes"
+    ],
+    "narrators": [
+      "Christie Moreau"
+    ],
+    "edition": "Unabridged",
+    "series": "The Inheritance Games",
+    "position": "1",
+    "duration": "10:45:37",
+    "cover": "https://img3.od-cdn.com/ImageType-150/4575-1/{5CA2EC00-2A78-4083-B294-EAA6774A3FDE}IMG150.JPG",
+    "publisher": "Hachette Audio",
+    "published": "2020-09-01",
+    "subjects": [
+      {
+        "id": "57",
+        "name": "Mystery"
+      },
+      {
+        "id": "77",
+        "name": "Romance"
+      },
+      {
+        "id": "127",
+        "name": "Young Adult Fiction"
+      },
+      {
+        "id": "129",
+        "name": "Young Adult Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "youngadult"
+  },
+  {
+    "id": "10546337",
+    "title": "The Inheritance Games",
+    "authors": [
+      "Jennifer Lynn Barnes"
+    ],
+    "narrators": [
+      "Leonie Landa"
+    ],
+    "edition": "Unabridged",
+    "series": "The Inheritance Games",
+    "position": "1",
+    "duration": "11:29:12",
+    "cover": "https://img1.od-cdn.com/ImageType-150/5518-1/{61C5264A-1A5A-4767-BF76-B79A03428C23}IMG150.JPG",
+    "publisher": "LAUSCH Phantastische Hörbücher",
+    "published": "2024-03-22",
+    "subjects": [
+      {
+        "id": "127",
+        "name": "Young Adult Fiction"
+      },
+      {
+        "id": "129",
+        "name": "Young Adult Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "youngadult"
+  },
+  {
+    "id": "2001573",
+    "title": "The Three-Body Problem",
+    "authors": [
+      "Cixin Liu"
+    ],
+    "narrators": [
+      "Luke Daniels"
+    ],
+    "edition": "Unabridged",
+    "series": "Remembrance of Earth's Past",
+    "position": "1",
+    "duration": "13:26:08",
+    "cover": "https://img1.od-cdn.com/ImageType-150/1493-1/{E865FBC4-6E05-4F87-B780-728E64158A2C}IMG150.JPG",
+    "publisher": "Macmillan Audio",
+    "published": "2014-11-11",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "80",
+        "name": "Science Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "8700461",
+    "title": "Die Mitternachtsbibliothek",
+    "authors": [
+      "Matt Haig"
+    ],
+    "narrators": [
+      "Annette Frier"
+    ],
+    "edition": "Unabridged",
+    "series": "The Midnight World",
+    "position": "1",
+    "duration": "08:21:36",
+    "cover": "https://img2.od-cdn.com/ImageType-150/5518-1/{66DD85CF-1007-4D71-9C09-45A1ADD25489}IMG150.JPG",
+    "publisher": "argon",
+    "published": "2021-02-01",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "9173419",
+    "title": "Nettle & Bone",
+    "authors": [
+      "T. Kingfisher"
+    ],
+    "narrators": [
+      "Amara Jasper"
+    ],
+    "edition": "Unabridged",
+    "duration": "09:03:06",
+    "cover": "https://img1.od-cdn.com/ImageType-150/7723-1/{225FD589-CC80-474F-88E1-00A3EE29ABFE}IMG150.JPG",
+    "publisher": "W. F. Howes Ltd",
+    "published": "2022-12-01",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "5151862",
+    "title": "Feuer und Blut",
+    "subtitle": "Aufstieg und Fall des Hauses Targaryen von Westeros",
+    "authors": [
+      "George R.R. Martin"
+    ],
+    "narrators": [
+      "Reinhard Kuhnert"
+    ],
+    "edition": "Unabridged",
+    "series": "History of House Targaryen Westeros",
+    "position": "1",
+    "duration": "30:23:06",
+    "cover": "https://img1.od-cdn.com/ImageType-150/3363-1/7F6/AAF/97/{7F6AAF97-1BB8-4904-8248-E4FD398FC0D3}Img150.jpg",
+    "publisher": "Random House Audio",
+    "published": "2018-11-20",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "12025610",
+    "title": "The Housemaid",
+    "authors": [
+      "Freida McFadden"
+    ],
+    "narrators": [
+      "Lauryn Allman"
+    ],
+    "edition": "Unabridged",
+    "series": "The Housemaid",
+    "position": "1",
+    "duration": "09:41:48",
+    "cover": "https://img1.od-cdn.com/ImageType-150/2343-1/{FCE59C2E-00A2-4183-AA83-CE4FA08B7B95}IMG150.JPG",
+    "publisher": "Bookouture",
+    "published": "2025-07-01",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "86",
+        "name": "Suspense"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11943606",
+    "title": "Powerless",
+    "authors": [
+      "Lauren Roberts"
+    ],
+    "narrators": [
+      "Dagmar Bittner",
+      "Louis Friedemann Thiele",
+      "Nicolás Artajo"
+    ],
+    "edition": "Abridged",
+    "series": "Powerless Trilogy",
+    "position": "1",
+    "duration": "18:09:46",
+    "cover": "https://img1.od-cdn.com/ImageType-150/3363-1/{01E25853-8437-4204-A1E8-E2EC5C0BC4A0}IMG150.JPG",
+    "publisher": "Random House Audio",
+    "published": "2024-08-26",
+    "subjects": [
+      {
+        "id": "77",
+        "name": "Romance"
+      },
+      {
+        "id": "127",
+        "name": "Young Adult Fiction"
+      },
+      {
+        "id": "129",
+        "name": "Young Adult Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "youngadult"
+  },
+  {
+    "id": "6312361",
+    "title": "Throne of Glass",
+    "authors": [
+      "Sarah J. Maas"
+    ],
+    "narrators": [
+      "Elizabeth Evans"
+    ],
+    "edition": "Unabridged",
+    "series": "Throne of Glass",
+    "position": "1",
+    "duration": "13:03:52",
+    "cover": "https://img3.od-cdn.com/ImageType-150/2183-1/{0B4CA6C9-5DC9-4D2B-870A-B071E7732B35}IMG150.JPG",
+    "publisher": "Bloomsbury Publishing",
+    "published": "2021-01-28",
+    "subjects": [
+      {
+        "id": "127",
+        "name": "Young Adult Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "youngadult"
+  },
+  {
+    "id": "6321534",
+    "title": "Throne of Glass",
+    "authors": [
+      "Sarah J. Maas"
+    ],
+    "narrators": [
+      "Elizabeth Evans"
+    ],
+    "edition": "Unabridged",
+    "series": "Throne of Glass",
+    "position": "1",
+    "duration": "13:03:52",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1559-1/{143B1AA5-F3EC-4999-AECC-AFCD52D05ECF}IMG150.JPG",
+    "publisher": "Bloomsbury Publishing",
+    "published": "2021-01-28",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "77",
+        "name": "Romance"
+      },
+      {
+        "id": "127",
+        "name": "Young Adult Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "youngadult"
+  },
+  {
+    "id": "11431974",
+    "title": "Throne of Glass",
+    "authors": [
+      "Sarah J. Maas"
+    ],
+    "narrators": [
+      "Full Cast"
+    ],
+    "edition": "Unabridged, Adapted, Dramatized",
+    "series": "Throne of Glass",
+    "position": "1",
+    "duration": "00:00:00",
+    "cover": "https://img2.od-cdn.com/ImageType-150/10433-1/{9076ACC7-A4A3-461A-A99A-C09CCC4E946F}IMG150.JPG",
+    "publisher": "GraphicAudio",
+    "published": "2027-12-10",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "77",
+        "name": "Romance"
+      },
+      {
+        "id": "127",
+        "name": "Young Adult Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "youngadult"
+  },
+  {
+    "id": "4853504",
+    "title": "Ich bin viele",
+    "subtitle": "Roman",
+    "authors": [
+      "Dennis E. Taylor"
+    ],
+    "narrators": [
+      "Simon Jäger"
+    ],
+    "edition": "Unabridged",
+    "series": "Bobiverse",
+    "position": "1",
+    "duration": "11:14:44",
+    "cover": "https://img2.od-cdn.com/ImageType-150/3363-1/975/946/BB/{975946BB-9077-4FB9-9599-00B5A7CBD9CC}Img150.jpg",
+    "publisher": "Random House Audio",
+    "published": "2018-07-09",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "80",
+        "name": "Science Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "9864648",
+    "title": "The Mystery Guest",
+    "authors": [
+      "Nita Prose"
+    ],
+    "narrators": [
+      "Lauren Ambrose"
+    ],
+    "edition": "Unabridged",
+    "series": "Molly the Maid",
+    "position": "2",
+    "duration": "08:23:55",
+    "cover": "https://img1.od-cdn.com/ImageType-150/0292-1/{FE0BE720-4C12-4662-AB4A-5DE36FE36AA2}IMG150.JPG",
+    "publisher": "HarperCollins Publishers",
+    "published": "2024-01-18",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "57",
+        "name": "Mystery"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "9295927",
+    "title": "The Art Thief",
+    "subtitle": "A True Story of Love, Crime, and a Dangerous Obsession",
+    "authors": [
+      "Michael Finkel"
+    ],
+    "narrators": [
+      "Edoardo Ballerini",
+      "Michael Finkel"
+    ],
+    "edition": "Unabridged",
+    "duration": "05:39:35",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1191-1/{06B01C40-659B-43BE-93D0-220F0CDCA380}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2023-06-27",
+    "subjects": [
+      {
+        "id": "6",
+        "name": "Art"
+      },
+      {
+        "id": "7",
+        "name": "Biography & Autobiography"
+      },
+      {
+        "id": "92",
+        "name": "True Crime"
+      },
+      {
+        "id": "111",
+        "name": "Nonfiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "8958972",
+    "title": "In the Lives of Puppets",
+    "authors": [
+      "TJ Klune"
+    ],
+    "narrators": [
+      "Daniel Henning"
+    ],
+    "edition": "Unabridged",
+    "duration": "15:22:57",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1493-1/{6764FC8E-FF84-4D06-BE72-DBAE6D3E9679}IMG150.JPG",
+    "publisher": "Macmillan Audio",
+    "published": "2023-04-25",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "123",
+        "name": "Humor (Fiction)"
+      },
+      {
+        "id": "1224",
+        "name": "LGBTQIA+ (Fiction)"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "10546252",
+    "title": "Divine Rivals",
+    "authors": [
+      "Rebecca Ross"
+    ],
+    "narrators": [
+      "Melinda Rachfahl"
+    ],
+    "edition": "Unabridged",
+    "series": "Letters of Enchantment",
+    "position": "1",
+    "duration": "12:58:05",
+    "cover": "https://img1.od-cdn.com/ImageType-150/7552-1/{1C77BDF1-FD22-47BA-91C0-83813A3073AD}IMG150.JPG",
+    "publisher": "LYX.audio",
+    "published": "2024-03-19",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "77",
+        "name": "Romance"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "8916743",
+    "title": "Divine Rivals",
+    "authors": [
+      "Rebecca Ross"
+    ],
+    "narrators": [
+      "Alex Wingfield",
+      "Rebecca Norfolk"
+    ],
+    "edition": "Unabridged",
+    "series": "Letters of Enchantment",
+    "position": "1",
+    "duration": "10:50:08",
+    "cover": "https://img1.od-cdn.com/ImageType-150/1493-1/{71D10654-E9A5-4857-842D-2B8BC3AF54A2}IMG150.JPG",
+    "publisher": "Macmillan Audio",
+    "published": "2023-04-04",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "77",
+        "name": "Romance"
+      },
+      {
+        "id": "115",
+        "name": "Historical Fiction"
+      },
+      {
+        "id": "127",
+        "name": "Young Adult Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "youngadult"
+  },
+  {
+    "id": "11326798",
+    "title": "The Silent Patient",
+    "subtitle": "Book Summary & Analysis",
+    "authors": [
+      "Alex Michaelides"
+    ],
+    "narrators": [
+      "Bill Hathey"
+    ],
+    "edition": "Abridged",
+    "duration": "00:13:44",
+    "cover": "https://img2.od-cdn.com/ImageType-150/7552-1/{37188D75-55A2-4C3C-BEF9-290FC407FEB5}IMG150.JPG",
+    "publisher": "Loudly",
+    "published": "2024-11-05",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "2097034",
+    "title": "The Nightingale",
+    "subtitle": "A Novel",
+    "authors": [
+      "Kristin Hannah"
+    ],
+    "narrators": [
+      "Polly Stone"
+    ],
+    "edition": "Unabridged",
+    "duration": "17:37:53",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1493-1/{59B535E0-213A-4587-8E65-8E2C28EA8C2E}IMG150.JPG",
+    "publisher": "Macmillan Audio",
+    "published": "2015-02-03",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      },
+      {
+        "id": "115",
+        "name": "Historical Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "7351331",
+    "title": "Tomorrow, and Tomorrow, and Tomorrow",
+    "subtitle": "A novel",
+    "authors": [
+      "Gabrielle Zevin"
+    ],
+    "narrators": [
+      "Jennifer Kim",
+      "Julian Cihi"
+    ],
+    "edition": "Unabridged",
+    "duration": "13:52:23",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1191-1/{A38E1A4D-0B91-4832-8892-0C4E517C6926}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2022-07-05",
+    "subjects": [
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "49",
+        "name": "Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "4387326",
+    "title": "Das Lied der Krähen",
+    "authors": [
+      "Leigh Bardugo"
+    ],
+    "narrators": [
+      "Frank Stieren"
+    ],
+    "edition": "Unabridged",
+    "series": "Six of Crows",
+    "position": "1",
+    "duration": "16:41:34",
+    "cover": "https://img3.od-cdn.com/ImageType-150/8788-1/D16/AD5/C9/{D16AD5C9-C26A-4A20-BF24-C9ACE0617C0C}Img150.jpg",
+    "publisher": "AUDIOBUCH",
+    "published": "2017-10-02",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "8902687",
+    "title": "Nona the Ninth",
+    "authors": [
+      "Tamsyn Muir"
+    ],
+    "narrators": [
+      "Moira Quirk"
+    ],
+    "edition": "Unabridged",
+    "series": "Locked Tomb",
+    "position": "3",
+    "duration": "17:46:28",
+    "cover": "https://img3.od-cdn.com/ImageType-150/1694-1/{4C282FED-6A60-4B8A-9067-4217B972B912}IMG150.JPG",
+    "publisher": "Recorded Books, Inc.",
+    "published": "2022-09-13",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      },
+      {
+        "id": "1224",
+        "name": "LGBTQIA+ (Fiction)"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11604920",
+    "title": "The Shadow of What Was Lost",
+    "authors": [
+      "James Islington"
+    ],
+    "narrators": [
+      "Michael Kramer"
+    ],
+    "edition": "Unabridged",
+    "series": "Licanius Trilogy",
+    "position": "1",
+    "duration": "25:29:05",
+    "cover": "https://img3.od-cdn.com/ImageType-150/16561-1/{41A53FEF-3E9A-4F29-A3B2-03616608196C}IMG150.JPG",
+    "publisher": "Podium Audio",
+    "published": "2015-02-10",
+    "subjects": [
+      {
+        "id": "24",
+        "name": "Fantasy"
+      },
+      {
+        "id": "26",
+        "name": "Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "generalcontent"
+  },
+  {
+    "id": "11045830",
+    "title": "The Reappearance of Rachel Price",
+    "authors": [
+      "Holly Jackson"
+    ],
+    "narrators": [
+      "Pia-Rhona Saxe"
+    ],
+    "edition": "Unabridged",
+    "duration": "14:40:01",
+    "cover": "https://img2.od-cdn.com/ImageType-150/7552-1/{3932A3CE-618B-4BA6-A474-32546A1AA063}IMG150.JPG",
+    "publisher": "Lübbe Audio",
+    "published": "2024-08-20",
+    "subjects": [
+      {
+        "id": "86",
+        "name": "Suspense"
+      },
+      {
+        "id": "127",
+        "name": "Young Adult Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "youngadult"
+  },
+  {
+    "id": "9970943",
+    "title": "The Reappearance of Rachel Price",
+    "authors": [
+      "Holly Jackson"
+    ],
+    "narrators": [
+      "Sophie Amoss"
+    ],
+    "edition": "Unabridged",
+    "duration": "16:34:03",
+    "cover": "https://img1.od-cdn.com/ImageType-150/1191-1/{19828A96-4ED6-4EA9-891A-C0D9C35D4152}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2024-04-02",
+    "subjects": [
+      {
+        "id": "86",
+        "name": "Suspense"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      },
+      {
+        "id": "127",
+        "name": "Young Adult Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "youngadult"
+  },
+  {
+    "id": "8904796",
+    "title": "Five Survive",
+    "authors": [
+      "Holly Jackson"
+    ],
+    "narrators": [
+      "Emma Galvin"
+    ],
+    "edition": "Unabridged",
+    "duration": "10:33:00",
+    "cover": "https://img2.od-cdn.com/ImageType-150/1191-1/{3EDD8860-5BA3-4C22-B232-7C8807BA41B8}IMG150.JPG",
+    "publisher": "Books on Tape",
+    "published": "2022-11-29",
+    "subjects": [
+      {
+        "id": "86",
+        "name": "Suspense"
+      },
+      {
+        "id": "100",
+        "name": "Thriller"
+      },
+      {
+        "id": "127",
+        "name": "Young Adult Fiction"
+      },
+      {
+        "id": "129",
+        "name": "Young Adult Literature"
+      }
+    ],
+    "languages": [
+      {
+        "id": "en",
+        "name": "English"
+      }
+    ],
+    "audience": "youngadult"
+  },
+  {
+    "id": "10115230",
+    "title": "Gleanings",
+    "authors": [
+      "Neal Shusterman"
+    ],
+    "narrators": [
+      "Torsten Michaelis"
+    ],
+    "edition": "Unabridged",
+    "series": "Arc of a Scythe",
+    "position": "3.5",
+    "duration": "16:32:44",
+    "cover": "https://img2.od-cdn.com/ImageType-150/5518-1/{9C47C7F4-A507-420C-A9F0-3DB790834515}IMG150.JPG",
+    "publisher": "argon Kinder- und Jugendhörbuch",
+    "published": "2023-09-27",
+    "subjects": [
+      {
+        "id": "80",
+        "name": "Science Fiction"
+      },
+      {
+        "id": "98",
+        "name": "Science Fiction & Fantasy"
+      },
+      {
+        "id": "127",
+        "name": "Young Adult Fiction"
+      }
+    ],
+    "languages": [
+      {
+        "id": "de",
+        "name": "German"
+      }
+    ],
+    "audience": "youngadult"
+  }
+]
