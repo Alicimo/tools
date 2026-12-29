@@ -378,7 +378,7 @@
         background: var(--tool-subtle);
       }
 
-      .book-title:hover, .author:hover, .genre:hover, .links a:hover {
+      .book-title:hover .book-name, .author:hover, .genre:hover, .links a:hover {
         text-decoration: underline;
         text-underline-offset: 3px;
       }
@@ -394,66 +394,118 @@
         width: 100%;
       }
 
-      thead, .expand, .narrator, .subject {
+      thead {
         display: none;
-      }
-
-      .book {
-        display: flex;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: 0 4px;
-        padding: 8px 0;
-        border-bottom: 1px solid var(--tool-border);
       }
 
       .data-table .book td {
         padding: 0;
-        border: 0;
       }
 
-      .data-table .book .title, .data-table .book .writer {
-        padding-left: 66px;
-      }
-
-      .title {
-        position: relative;
-        width: calc(100% - 70px);
+      /* Use one large disclosure target so the three lines can sit close together. */
+      .book-title {
+        display: grid;
+        grid-template-columns: 42px minmax(0, 1fr) auto;
+        align-items: center;
+        gap: 9px;
+        width: 100%;
+        padding: 7px 0;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        line-height: 19px;
       }
 
       .cover {
-        position: absolute;
-        left: 0;
-        top: 6px;
-        width: 54px;
-        height: 72px;
+        width: 42px;
+        height: 56px;
       }
 
-      .book-title, .author {
+      .byline {
+        display: block;
+        margin-top: 2px;
+        color: var(--tool-accent);
+        font: 400 14px/18px var(--tool-font);
+      }
+
+      .book-meta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 3px 7px;
+        margin-top: 3px;
+        font-size: 12px;
+        font-weight: 400;
+        line-height: 16px;
+      }
+
+      .book-meta .duration {
+        white-space: nowrap;
+      }
+
+      /* Separate genre labels from the green and amber availability counts. */
+      .genre-label {
+        padding: 1px 6px;
+        border-radius: 3px;
+        font-weight: 500;
+        color: #435975;
+        background: #eaf0f7;
+      }
+
+      .genre-label[data-genre="Romance"] {
+        color: #8b385d;
+        background: #faeaf0;
+      }
+
+      .genre-label[data-genre="Fantasy"] {
+        color: #614591;
+        background: #efeafa;
+      }
+
+      .genre-label[data-genre="Thriller"] {
+        color: #265d66;
+        background: #e2f1f3;
+      }
+
+      .library-grid {
+        display: grid;
+        grid-template-columns: repeat(min(2, var(--libraries)), 60px);
+        gap: 3px;
+      }
+
+      .library-grid .badge {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0 3px;
+        padding: 2px;
+        min-height: 23px;
+        font-size: 11px;
+        font-weight: 400;
+        line-height: 13px;
+      }
+
+      .detail-body .author {
+        display: inline-block;
         white-space: normal;
         overflow-wrap: anywhere;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+    }
+
+    @media (max-width: 350px) {
+      .book-title {
+        gap: 6px;
+        font-size: 14px;
+        line-height: 18px;
       }
 
-      .duration {
-        font-size: 12px;
-        line-height: 44px;
-        width: auto;
-        margin-left: auto;
-        order: 1;
-        align-self: flex-start;
+      .library-grid {
+        grid-template-columns: repeat(min(2, var(--libraries)), 53px);
       }
 
-      .book .holding {
-        display: contents;
-      }
-
-      .writer {
-        order: 2;
-      }
-
-      .holding .badge {
-        order: 3;
-        margin-top: 4px;
+      .library-grid .badge {
+        flex-direction: column;
+        min-height: 30px;
       }
     }
 
@@ -1259,11 +1311,17 @@
       return `<button class="genre" data-genre="${esc(subject.id)}"
               title="${esc(subject.name)}">${esc(subject.name)}</button>`
     }
-    function genre(work) {
+    function primaryGenre(work) {
       const generic =
         /^(fiction|nonfiction|literature|young adult fiction|juvenile fiction|young adult nonfiction|juvenile nonfiction)$/i
-      const first = work.subjects.find((x) => !generic.test(x.name)) || work.subjects[0]
-      return first ? genreTag(first) : '—'
+      return work.subjects.find((x) => !generic.test(x.name)) || work.subjects[0]
+    }
+
+    function authorButton(work) {
+      if (!work.authors.length) return 'Unknown author'
+      const authors = esc(work.authors.join(', '))
+      return `<button class="author" data-search="${esc(work.authors[0])}"
+                title="${authors}">${authors}</button>`
     }
     function holdingText(copy) {
       if (copy.unlimited) return 'Unlimited copies'
@@ -1307,10 +1365,17 @@
         text = '…'
       }
       const title = esc(lib.name + ' · ' + label)
-      return `<td class="holding"><span class="badge ${state}" aria-label="${title}" title="${title}"><b>${esc(code(lib))}</b>${esc(text)}</span></td>`
+      return `<span class="badge ${state}" role="img" aria-label="${title}" title="${title}">
+                <b>${esc(code(lib))}</b><span>${esc(text)}</span>
+              </span>`
     }
+
+    const mobile = window.matchMedia('(max-width: 760px)')
+
     function details(work, libs) {
       const meta = [work.language, work.publisher, work.published].filter(Boolean).join(' · ')
+      const author = mobile.matches ? authorButton(work) : esc(work.authors.join(', '))
+      const narration = work.narrators.length ? 'Read by ' + esc(work.narrators.join(', ')) : ''
       const links = libs
         .map((lib) =>
           copies(work, holdings.get(lib.key))
@@ -1326,7 +1391,7 @@
       return `<tr class="details"><td colspan="${libs.length + 6}"><div class="detail-body">
               <div><h2>${esc(work.title)}${work.subtitle ? ' · ' + esc(work.subtitle) : ''}</h2>
               ${work.series ? `<button class="link" data-search="${esc(work.series)}">${esc(work.series)} ${work.position ? ' #' + esc(work.position) : ''}</button>` : ''}
-              <div>${esc(work.authors.join(', '))}${work.narrators.length ? ' · Read by ' + esc(work.narrators.join(', ')) : ''}</div>
+              <div>${[author, narration].filter(Boolean).join(' · ')}</div>
               <small>${esc(meta)}</small><p>${description(work.description)}</p>
               <div class="tags">${work.subjects.map(genreTag).join('')}</div></div>
               <div class="links"><strong>Open in Libby</strong>${links}</div>
@@ -1349,27 +1414,50 @@
         // The short description from search remains usable without the detail endpoint.
       }
     }
-    function row(work, libs) {
-      const open = expanded === work.id
-      const cover = /^https:\/\/[a-z0-9.-]+\.od-cdn\.com\//i.test(work.cover)
+
+    function bookCells(work, libs, open) {
+      const image = /^https:\/\/[a-z0-9.-]+\.od-cdn\.com\//i.test(work.cover)
         ? `<img src="${esc(work.cover)}" width="36" height="48" loading="lazy" alt="">`
         : ''
-      const authors = work.authors.join(', ')
-      const narrators = work.narrators.join(', ')
+      const cover = `<span class="cover">${image}</span>`
+      const name = `<span class="book-name">${esc(work.title)}</span>`
+      const genre = primaryGenre(work)
+      const duration = formatDuration(work.duration)
+      const badges = libs.map((lib) => status(lib, work))
+
+      if (mobile.matches) {
+        const label = esc(genre?.name)
+        const tag = label ? `<span class="genre-label" data-genre="${label}">${label}</span>` : ''
+        return `<td colspan="${libs.length + 6}">
+          <button class="book-title" aria-expanded="${open}">
+            ${cover}
+            <span>
+              ${name}
+              <span class="byline">${esc(work.authors.join(', ')) || 'Unknown author'}</span>
+              <span class="book-meta">${tag}<span class="duration">${duration}</span></span>
+            </span>
+            <span class="library-grid">${badges.join('')}</span>
+          </button>
+        </td>`
+      }
+
+      const narrators = esc(work.narrators.join(', '))
+      return `<td class="title"><div>${cover}
+          <button class="book-title" aria-expanded="${open}" title="${esc(work.title)}">${name}</button>
+        </div></td>
+        <td class="writer">${authorButton(work)}</td>
+        <td class="narrator" title="${narrators}">${narrators || '—'}</td>
+        <td class="duration">${duration}</td>
+        <td class="subject">${genre ? genreTag(genre) : '—'}</td>
+        ${badges.map(badge => `<td class="holding">${badge}</td>`).join('')}
+        <td class="expand">${icon('chevron')}</td>`
+    }
+
+    function row(work, libs) {
+      const open = expanded === work.id
       return `<tr class="book ${open ? 'expanded' : ''}" data-id="${esc(work.id)}">
-              <td class="title"><div><div class="cover">${cover}</div>
-                <button class="book-title" aria-expanded="${open}" title="${esc(work.title)}">${esc(work.title)}</button>
-              </div></td>
-              <td class="writer">
-                ${authors ? `<button class="author" data-search="${esc(work.authors[0])}"
-                  title="${esc(authors)}">${esc(authors)}</button>` : 'Unknown author'}
-              </td>
-              <td class="narrator" title="${esc(narrators)}">${esc(narrators) || '—'}</td>
-              <td class="duration">${formatDuration(work.duration)}</td>
-              <td class="subject">${genre(work)}</td>
-              ${libs.map((lib) => status(lib, work)).join('')}
-              <td class="expand">${icon('chevron')}</td>
-              </tr>${open ? details(work, libs) : ''}`
+        ${bookCells(work, libs, open)}
+      </tr>${open ? details(work, libs) : ''}`
     }
 
     // Catalogue state and pagination
@@ -1395,19 +1483,20 @@
               <th class="expand"></th></tr>`
       const focus = document.activeElement
       const focused = focus.closest('.book')?.dataset.id
-      const detailIndex = [...document.querySelectorAll('.details a, .details button')].indexOf(focus)
+      const inDetails = focus.closest('.details')
       $('#results').innerHTML = books.map((w) => row(w, libs)).join('')
       if (focused) {
-        const target = focus.matches('.author')
-          ? '.author'
-          : focus.matches('.genre')
-            ? '.genre'
-            : '.book-title'
-        $(`[data-id="${CSS.escape(focused)}"] ${target}`)?.focus({ preventScroll: true })
-      } else if (detailIndex >= 0) {
-        document
-          .querySelectorAll('.details a, .details button')
-          [detailIndex]?.focus({ preventScroll: true })
+        const book = $(`[data-id="${CSS.escape(focused)}"]`)
+        const action = focus.matches('.author') ? '.author' : focus.matches('.genre') ? '.genre' : '.book-title'
+        const target = book?.querySelector(mobile.matches ? '.book-title' : action)
+        target?.focus({ preventScroll: true })
+      } else if (inDetails) {
+        const controls = document.querySelectorAll('.details a, .details button')
+        const target = [...controls].find(el => focus.href
+          ? el.href === focus.href
+          : el.className === focus.className && el.textContent === focus.textContent
+        ) || $('.expanded .author') || $('.expanded .book-title')
+        target?.focus({ preventScroll: true })
       }
       $('#catalogue').classList.toggle('wide', libs.length > 4)
       $('#catalogue').style.setProperty('--libraries', libs.length)
@@ -1573,6 +1662,7 @@
         reload()
       }
     })
+    mobile.addEventListener('change', render)
     reload()
     populateMenus()
     if (!libraries.length) manage()
